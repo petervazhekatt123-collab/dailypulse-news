@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="DailyPulse: Bilingual English & Malayalam daily briefing for ECE studies, Nilambur, Kottayam, Kerala, India, and World news." />
+  <title>DailyPulse — ECE, Kerala & World Brief</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-top">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1>DailyPulse</h1>
+          <p id="last-updated" class="subtitle">Loading daily brief…</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark or light theme" title="Toggle theme">
+          🌙
+        </button>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <div class="search-wrap">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search headlines, VLSI, Nilambur, Kottayam…"
+          aria-label="Search news"
+        />
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language filter">
+        <button class="lang-btn active" data-lang="all" type="button">All</button>
+        <button class="lang-btn" data-lang="en" type="button">EN</button>
+        <button class="lang-btn" data-lang="ml" type="button">മലയാളം</button>
+      </div>
+    </div>
+
+    <nav id="category-tabs" class="category-tabs" aria-label="News categories"></nav>
+  </header>
+
+  <main class="container">
+    <div id="status-banner" class="status-banner hidden"></div>
+    <section id="articles-grid" class="articles-grid" aria-live="polite"></section>
+  </main>
+
+  <!-- Deep Dive Modal -->
+  <div id="deep-dive-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div id="modal-badges" class="badges"></div>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="Close">✕</button>
+      </div>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <p id="modal-meta" class="modal-meta"></p>
+      <p id="modal-summary" class="modal-summary"></p>
+
+      <div class="modal-actions">
+        <a id="modal-read-link" class="primary-btn" href="#" target="_blank" rel="noopener noreferrer">
+          Read Original Article ↗
+        </a>
+        <button id="modal-save-btn" class="secondary-btn" type="button">
+          Save
+        </button>
+      </div>
+
+      <div id="modal-corroboration" class="modal-section hidden">
+        <h3>Corroborated By Other Sources</h3>
+        <ul id="modal-corrob-list" class="corrob-list"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h3>Dig Deeper</h3>
+        <div id="modal-dig-links" class="dig-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

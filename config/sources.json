@@ -1,0 +1,207 @@
+{
+  "categories": [
+    {
+      "id": "studies_ece",
+      "label": "ECE & Studies",
+      "icon": "cpu",
+      "feeds": [
+        {
+          "name": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/feeds/feed.rss",
+          "lang": "en",
+          "trust_tier": "academic",
+          "max_items": 8
+        },
+        {
+          "name": "Hackaday",
+          "url": "https://hackaday.com/blog/feed/",
+          "lang": "en",
+          "trust_tier": "academic",
+          "max_items": 6
+        },
+        {
+          "name": "Electronics Weekly",
+          "url": "https://www.electronicsweekly.com/feed/",
+          "lang": "en",
+          "trust_tier": "academic",
+          "max_items": 6
+        },
+        {
+          "name": "arXiv Signal & Systems (eess.SY)",
+          "url": "https://export.arxiv.org/rss/eess.SY",
+          "lang": "en",
+          "trust_tier": "academic",
+          "max_items": 5
+        },
+        {
+          "name": "Google News (ECE & Semiconductors)",
+          "url": "https://news.google.com/rss/search?q=(semiconductor+OR+VLSI+OR+%22embedded+systems%22+OR+ISRO+OR+5G+OR+6G)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "label": "Local (Nilambur & Kottayam)",
+      "icon": "map-pin",
+      "feeds": [
+        {
+          "name": "Google News (Nilambur - EN)",
+          "url": "https://news.google.com/rss/search?q=Nilambur+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (നിലമ്പൂർ - ML)",
+          "url": "https://news.google.com/rss/search?q=%E0%B4%A8%E0%B4%BF%E0%B4%B2%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%82%E0%B5%BC+OR+Nilambur+when:7d&hl=ml&gl=IN&ceid=IN:ml",
+          "lang": "ml",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (Kottayam - EN)",
+          "url": "https://news.google.com/rss/search?q=Kottayam+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (കോട്ടയം - ML)",
+          "url": "https://news.google.com/rss/search?q=%E0%B4%95%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AF%E0%B4%82+OR+Kottayam+when:7d&hl=ml&gl=IN&ceid=IN:ml",
+          "lang": "ml",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        }
+      ]
+    },
+    {
+      "id": "kerala",
+      "label": "Kerala",
+      "icon": "compass",
+      "feeds": [
+        {
+          "name": "The Hindu (Kerala)",
+          "url": "https://www.thehindu.com/news/national/kerala/feeder/default.rss",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 10
+        },
+        {
+          "name": "New Indian Express (Kerala)",
+          "url": "https://news.google.com/rss/search?q=site:newindianexpress.com+Kerala+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (Kerala - ML)",
+          "url": "https://news.google.com/rss/search?q=%E0%B4%95%E0%B5%87%E0%B4%B0%E0%B4%B3%E0%B4%82+when:2d&hl=ml&gl=IN&ceid=IN:ml",
+          "lang": "ml",
+          "trust_tier": "mainstream",
+          "max_items": 10
+        },
+        {
+          "name": "Google News (KTU & Kerala Engg)",
+          "url": "https://news.google.com/rss/search?q=(KTU+OR+%22APJ+Abdul+Kalam+Technological+University%22+OR+%22Kerala+engineering%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 5
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "label": "India",
+      "icon": "flag",
+      "feeds": [
+        {
+          "name": "The Hindu (National)",
+          "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 10
+        },
+        {
+          "name": "Indian Express (India)",
+          "url": "https://indianexpress.com/section/india/feed/",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "PIB India (Official)",
+          "url": "https://news.google.com/rss/search?q=site:pib.gov.in+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "official",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (India - ML)",
+          "url": "https://news.google.com/rss/search?q=%E0%B4%87%E0%B4%A8%E0%B5%8D%E0%B4%A4%E0%B5%8D%E0%B4%AF+when:2d&hl=ml&gl=IN&ceid=IN:ml",
+          "lang": "ml",
+          "trust_tier": "mainstream",
+          "max_items": 6
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "label": "World",
+      "icon": "globe",
+      "feeds": [
+        {
+          "name": "BBC News (World)",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 10
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (World)",
+          "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        }
+      ]
+    },
+    {
+      "id": "factcheck",
+      "label": "Fact Check",
+      "icon": "shield-check",
+      "feeds": [
+        {
+          "name": "BOOM Live",
+          "url": "https://news.google.com/rss/search?q=site:boomlive.in+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "factcheck",
+          "max_items": 6
+        },
+        {
+          "name": "Alt News",
+          "url": "https://www.altnews.in/feed/",
+          "lang": "en",
+          "trust_tier": "factcheck",
+          "max_items": 6
+        },
+        {
+          "name": "Google News (PIB Fact Check)",
+          "url": "https://news.google.com/rss/search?q=%22PIB+Fact+Check%22+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "factcheck",
+          "max_items": 5
+        }
+      ]
+    }
+  ]
+}
