@@ -331,6 +331,15 @@ def fetch_with_retry(url: str, session: requests.Session, retries: int = 2) -> r
     return resp
 
 
+def detect_article_lang(title: str, default_lang: str = "en") -> str:
+    """Detect whether an article title contains Malayalam script."""
+    if re.search(r"[\u0d00-\u0d7f]", title or ""):
+        return "ml"
+    if re.search(r"[a-zA-Z]", title or ""):
+        return "en"
+    return default_lang
+
+
 def fetch_feed_articles(
     feed_cfg: dict[str, Any],
     category_id: str,
@@ -379,7 +388,7 @@ def fetch_feed_articles(
                 "link": link,
                 "source": source_name,
                 "category": category_id,
-                "lang": feed_cfg.get("lang", "en"),
+                "lang": detect_article_lang(title, feed_cfg.get("lang", "en")),
                 "trust_tier": feed_cfg.get("trust_tier", "mainstream"),
                 "published_at": parse_published_iso(entry),
             }

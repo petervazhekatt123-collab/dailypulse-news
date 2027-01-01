@@ -26,6 +26,7 @@ const tts = {
   audioUrl: null,
   queue: [],
   index: 0,
+  sessionToken: 0,
   includeSummary: false,
   prefetched: new Map(),
   gapTimer: null,
@@ -318,6 +319,13 @@ function getSpokenText(article) {
     : article.title;
 }
 
+function getEffectiveLang(article, text) {
+  if (/[\u0D00-\u0D7F]/.test(text || article.title || "")) {
+    return "ml";
+  }
+  return "en";
+}
+
 function clearGapTimer() {
   if (tts.gapTimer !== null) {
     clearTimeout(tts.gapTimer);
@@ -356,14 +364,15 @@ function prefetchPiperIndex(idx) {
   if (!tts.active || !tts.piperReady) return;
   if (idx < 0 || idx >= tts.queue.length) return;
   const article = tts.queue[idx];
-  if (!article || article.lang !== "ml") return;
+  const text = article ? getSpokenText(article) : "";
+  if (!article || getEffectiveLang(article, text) !== "ml") return;
   if (tts.prefetched.has(idx)) return;
 
   const entry = { url: null, promise: null };
   entry.promise = fetch(`${LOCAL_PIPER_BASE}/api/tts`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ text: getSpokenText(article) }),
+    body: JSON.stringify({ text }),
   }).then(async (res) => {
     if (!res.ok) throw new Error(`Piper HTTP ${res.status}`);
     const blob = await res.blob();
@@ -375,6 +384,8 @@ function prefetchPiperIndex(idx) {
     entry.url = url;
     return url;
   });
+  // Prevent unhandled rejection warnings during background lookahead
+  entry.promise.catch(() => {});
   tts.prefetched.set(idx, entry);
 }
 
@@ -431,17 +442,30 @@ function updateTTSUI() {
   highlightSpeakingCard();
 }
 
-async function speakWithPiperAt(idx) {
+async function speakWithPiperAt(idx, token) {
   prefetchPiperIndex(idx);
   const entry = tts.prefetched.get(idx);
-  const url = entry.url || (await entry.promise);
-  if (!tts.active || tts.index !== idx) return;
+  let url = entry && (entry.url || (await entry.promise));
+  if (!url) {
+    tts.prefetched.delete(idx);
+    prefetchPiperIndex(idx);
+    const retryEntry = tts.prefetched.get(idx);
+    url = retryEntry && (retryEntry.url || (await retryEntry.promise));
+  }
+  if (!url) throw new Error("Empty Piper URL");
+  if (!tts.active || tts.index !== idx || token !== tts.sessionToken) return;
 
   clearAudioPlayback();
   tts.audioUrl = url;
   tts.audio = new Audio(url);
-  tts.audio.onended = () => advanceAfterGap();
-  tts.audio.onerror = () => advanceAfterGap();
+  tts.audio.onended = () => {
+    if (token !== tts.sessionToken || !tts.active) return;
+    advanceAfterGap();
+  };
+  tts.audio.onerror = () => {
+    if (token !== tts.sessionToken || !tts.active) return;
+    advanceAfterGap();
+  };
 
   // Start synthesizing the next headlines into RAM while this one plays
   prefetchUpcoming(idx);
@@ -458,22 +482,32 @@ async function speakCurrentIndex() {
   }
 
   const idx = tts.index;
+  const token = ++tts.sessionToken;
   if (tts.speechSupported) window.speechSynthesis.cancel();
   clearAudioPlayback();
 
   const article = tts.queue[idx];
   const text = getSpokenText(article);
+  const lang = getEffectiveLang(article, text);
   tts.paused = false;
   updateTTSUI();
 
-  if (article.lang === "ml" && tts.piperReady) {
-    try {
-      await speakWithPiperAt(idx);
-      return;
-    } catch {
-      tts.piperReady = false;
+  if (lang === "ml") {
+    if (!tts.piperReady) {
+      await checkLocalPiper();
+    }
+    if (tts.piperReady) {
+      try {
+        await speakWithPiperAt(idx, token);
+        return;
+      } catch {
+        // Re-check health instead of permanently disabling Malayalam voice
+        await checkLocalPiper();
+      }
     }
   }
+
+  if (token !== tts.sessionToken || !tts.active) return;
 
   // Also prefetch upcoming Malayalam headlines if queue mixes EN & ML
   prefetchUpcoming(idx);
@@ -484,27 +518,38 @@ async function speakCurrentIndex() {
   }
 
   const utter = new SpeechSynthesisUtterance(text);
-  utter.lang = article.lang === "ml" ? "ml-IN" : "en-IN";
-  const voice = pickVoice(article.lang);
+  utter.lang = lang === "ml" ? "ml-IN" : "en-IN";
+  const voice = pickVoice(lang);
   if (voice) utter.voice = voice;
   utter.rate = 1.0;
 
-  utter.onend = () => advanceAfterGap();
-  utter.onerror = () => advanceAfterGap();
+  utter.onend = () => {
+    if (token !== tts.sessionToken || !tts.active) return;
+    advanceAfterGap();
+  };
+  utter.onerror = () => {
+    if (token !== tts.sessionToken || !tts.active) return;
+    advanceAfterGap();
+  };
 
   window.speechSynthesis.speak(utter);
 }
 
-function speakQueue(articles, startIndex = 0, includeSummary = false) {
+async function speakQueue(articles, startIndex = 0, includeSummary = false) {
   if (!tts.supported || !articles.length) return;
   clearGapTimer();
   clearAudioPlayback();
   clearPrefetchCache();
+  tts.sessionToken += 1;
   tts.queue = articles;
   tts.index = startIndex;
   tts.includeSummary = includeSummary;
   tts.active = true;
   tts.paused = false;
+  if (!tts.piperReady) {
+    await checkLocalPiper();
+  }
+  if (!tts.active) return;
   speakCurrentIndex();
 }
 
