@@ -46,6 +46,17 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   padding-bottom: 3rem;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("assets/bg-logo.png") center center / min(72vw, 560px) no-repeat;
+  opacity: 0.08;
+  pointer-events: none;
+  z-index: 0;
 }
 
 .app-header {
@@ -191,6 +202,8 @@ body {
 }
 
 .container {
+  position: relative;
+  z-index: 1;
   max-width: 1100px;
   margin: 1rem auto 0;
   padding: 0 1rem;
