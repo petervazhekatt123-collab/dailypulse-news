@@ -1,5 +1,6 @@
 const STORAGE_SAVED = "dailypulse_saved_v1";
 const STORAGE_THEME = "dailypulse_theme_v1";
+const STORAGE_AUTOREAD = "dailypulse_autoread_v1";
 
 const state = {
   articles: [],
@@ -9,6 +10,15 @@ const state = {
   search: "",
   savedIds: new Set(JSON.parse(localStorage.getItem(STORAGE_SAVED) || "[]")),
   selectedArticle: null,
+  autoRead: localStorage.getItem(STORAGE_AUTOREAD) === "true",
+};
+
+const tts = {
+  supported: "speechSynthesis" in window,
+  queue: [],
+  index: 0,
+  active: false,
+  paused: false,
 };
 
 const els = {
@@ -26,10 +36,19 @@ const els = {
   modalMeta: document.getElementById("modal-meta"),
   modalSummary: document.getElementById("modal-summary"),
   modalReadLink: document.getElementById("modal-read-link"),
+  modalSpeakBtn: document.getElementById("modal-speak-btn"),
   modalSaveBtn: document.getElementById("modal-save-btn"),
   modalCorrobWrap: document.getElementById("modal-corroboration"),
   modalCorrobList: document.getElementById("modal-corrob-list"),
   modalDigLinks: document.getElementById("modal-dig-links"),
+  ttsPlayAll: document.getElementById("tts-play-all"),
+  ttsAutoToggle: document.getElementById("tts-auto-toggle"),
+  ttsBar: document.getElementById("tts-bar"),
+  ttsNowPlaying: document.getElementById("tts-now-playing"),
+  ttsPrev: document.getElementById("tts-prev"),
+  ttsPause: document.getElementById("tts-pause"),
+  ttsNext: document.getElementById("tts-next"),
+  ttsStop: document.getElementById("tts-stop"),
 };
 
 function initTheme() {
@@ -156,6 +175,10 @@ function renderArticles() {
   for (const article of list) {
     const card = document.createElement("article");
     card.className = "card";
+    card.dataset.articleId = article.id;
+    if (tts.active && tts.queue[tts.index] && tts.queue[tts.index].id === article.id) {
+      card.classList.add("speaking");
+    }
     const isSaved = state.savedIds.has(article.id);
     card.innerHTML = `
       <div class="badges">${buildBadges(article)}</div>
@@ -189,6 +212,7 @@ function openModal(article) {
   els.modalMeta.textContent = `${article.source} · ${formatTime(article.published_at)}`;
   els.modalSummary.textContent = article.summary;
   els.modalReadLink.href = article.link;
+  els.modalSpeakBtn.onclick = () => speakSingle(article);
   els.modalSaveBtn.textContent = state.savedIds.has(article.id) ? "Saved ★" : "Save ☆";
   els.modalSaveBtn.onclick = () => {
     toggleSave(article.id);
@@ -240,6 +264,132 @@ function closeModal() {
   state.selectedArticle = null;
 }
 
+function pickVoice(lang) {
+  if (!tts.supported) return null;
+  const voices = window.speechSynthesis.getVoices();
+  if (!voices.length) return null;
+  if (lang === "ml") {
+    return (
+      voices.find((v) => v.lang.toLowerCase().startsWith("ml-in")) ||
+      voices.find((v) => v.lang.toLowerCase().startsWith("ml")) ||
+      null
+    );
+  }
+  return (
+    voices.find((v) => v.lang.toLowerCase() === "en-in") ||
+    voices.find((v) => v.lang.toLowerCase().startsWith("en")) ||
+    null
+  );
+}
+
+function highlightSpeakingCard() {
+  document.querySelectorAll(".card.speaking").forEach((el) => el.classList.remove("speaking"));
+  const current = tts.queue[tts.index];
+  if (!tts.active || !current) return;
+  const card = document.querySelector(`.card[data-article-id="${current.id}"]`);
+  if (card) {
+    card.classList.add("speaking");
+    card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+}
+
+function updateTTSUI() {
+  if (!tts.supported) {
+    els.ttsPlayAll.classList.add("hidden");
+    els.ttsAutoToggle.classList.add("hidden");
+    return;
+  }
+  els.ttsAutoToggle.textContent = state.autoRead ? "🔔" : "🔇";
+  els.ttsAutoToggle.title = `Auto-read on open: ${state.autoRead ? "ON" : "OFF"}`;
+  els.ttsPlayAll.classList.toggle("active", tts.active);
+  els.ttsPlayAll.textContent = tts.active ? "⏹ Stop" : "🔊 Listen";
+  els.ttsBar.classList.toggle("hidden", !tts.active);
+  els.ttsPause.textContent = tts.paused ? "▶" : "⏸";
+  if (tts.active && tts.queue[tts.index]) {
+    els.ttsNowPlaying.textContent = `${tts.index + 1}/${tts.queue.length}: ${tts.queue[tts.index].title}`;
+  }
+  highlightSpeakingCard();
+}
+
+function speakCurrentIndex() {
+  if (!tts.supported || !tts.active) return;
+  if (tts.index < 0) tts.index = 0;
+  if (tts.index >= tts.queue.length) {
+    stopSpeech();
+    return;
+  }
+
+  window.speechSynthesis.cancel();
+  const article = tts.queue[tts.index];
+  const text = `${article.title}. ${article.summary}`;
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = article.lang === "ml" ? "ml-IN" : "en-IN";
+  const voice = pickVoice(article.lang);
+  if (voice) utter.voice = voice;
+  utter.rate = 1.0;
+
+  utter.onend = () => {
+    if (!tts.active) return;
+    tts.index += 1;
+    speakCurrentIndex();
+  };
+  utter.onerror = () => {
+    if (!tts.active) return;
+    tts.index += 1;
+    speakCurrentIndex();
+  };
+
+  tts.paused = false;
+  updateTTSUI();
+  window.speechSynthesis.speak(utter);
+}
+
+function speakQueue(articles, startIndex = 0) {
+  if (!tts.supported || !articles.length) return;
+  tts.queue = articles;
+  tts.index = startIndex;
+  tts.active = true;
+  tts.paused = false;
+  speakCurrentIndex();
+}
+
+function speakSingle(article) {
+  speakQueue([article], 0);
+}
+
+function stopSpeech() {
+  if (tts.supported) window.speechSynthesis.cancel();
+  tts.active = false;
+  tts.paused = false;
+  tts.queue = [];
+  tts.index = 0;
+  updateTTSUI();
+}
+
+function togglePauseSpeech() {
+  if (!tts.supported || !tts.active) return;
+  if (tts.paused) {
+    window.speechSynthesis.resume();
+    tts.paused = false;
+  } else {
+    window.speechSynthesis.pause();
+    tts.paused = true;
+  }
+  updateTTSUI();
+}
+
+function nextSpeech() {
+  if (!tts.active) return;
+  tts.index += 1;
+  speakCurrentIndex();
+}
+
+function prevSpeech() {
+  if (!tts.active) return;
+  tts.index = Math.max(0, tts.index - 1);
+  speakCurrentIndex();
+}
+
 async function loadNews() {
   try {
     const res = await fetch("data/news.json", { cache: "no-store" });
@@ -250,6 +400,21 @@ async function loadNews() {
     els.lastUpdated.textContent = `Updated ${formatTime(data.generated_at)} IST · ${data.total_articles} stories`;
     renderTabs();
     renderArticles();
+    updateTTSUI();
+
+    if (state.autoRead && tts.supported) {
+      const list = getFilteredArticles();
+      if (list.length) {
+        speakQueue(list, 0);
+        // Fallback for browsers that block speechSynthesis until first user tap
+        const resumeOnGesture = () => {
+          if (state.autoRead && !window.speechSynthesis.speaking && tts.active) {
+            speakCurrentIndex();
+          }
+        };
+        document.addEventListener("pointerdown", resumeOnGesture, { once: true });
+      }
+    }
   } catch (err) {
     els.statusBanner.classList.remove("hidden");
     els.statusBanner.textContent =
@@ -272,6 +437,29 @@ function initEvents() {
     state.search = e.target.value;
     renderArticles();
   });
+
+  els.ttsPlayAll.addEventListener("click", () => {
+    if (tts.active) {
+      stopSpeech();
+    } else {
+      speakQueue(getFilteredArticles(), 0);
+    }
+  });
+
+  els.ttsAutoToggle.addEventListener("click", () => {
+    state.autoRead = !state.autoRead;
+    localStorage.setItem(STORAGE_AUTOREAD, String(state.autoRead));
+    updateTTSUI();
+  });
+
+  els.ttsPrev.addEventListener("click", prevSpeech);
+  els.ttsPause.addEventListener("click", togglePauseSpeech);
+  els.ttsNext.addEventListener("click", nextSpeech);
+  els.ttsStop.addEventListener("click", stopSpeech);
+
+  if (tts.supported) {
+    window.speechSynthesis.onvoiceschanged = () => {};
+  }
 
   els.modalBackdrop.addEventListener("click", closeModal);
   els.modalClose.addEventListener("click", closeModal);
