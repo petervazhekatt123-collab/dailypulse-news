@@ -125,7 +125,7 @@ function buildBadges(article) {
   } else if (article.trust_tier === "factcheck") {
     parts.push(`<span class="badge factcheck">Fact Check</span>`);
   } else if (article.trust_tier === "academic") {
-    parts.push(`<span class="badge">ECE / Tech</span>`);
+    parts.push(`<span class="badge">EEE / Tech</span>`);
   }
   return parts.join("");
 }
@@ -256,7 +256,7 @@ function openModal(article) {
       url: `https://scholar.google.com/scholar?q=${encodedQuery}`,
     },
   ];
-  if (article.category === "studies_ece") {
+  if (article.category === "studies_eee") {
     digLinks.unshift({
       label: "IEEE Xplore ↗",
       url: `https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=${encodedQuery}`,

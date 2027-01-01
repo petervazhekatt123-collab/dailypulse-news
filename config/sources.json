@@ -1,8 +1,8 @@
 {
   "categories": [
     {
-      "id": "studies_ece",
-      "label": "ECE & Studies",
+      "id": "studies_eee",
+      "label": "EEE & Studies",
       "icon": "cpu",
       "feeds": [
         {
@@ -27,18 +27,25 @@
           "max_items": 6
         },
         {
-          "name": "arXiv Signal & Systems (eess.SY)",
+          "name": "arXiv Systems & Control (eess.SY)",
           "url": "https://export.arxiv.org/rss/eess.SY",
           "lang": "en",
           "trust_tier": "academic",
           "max_items": 5
         },
         {
-          "name": "Google News (ECE & Semiconductors)",
-          "url": "https://news.google.com/rss/search?q=(semiconductor+OR+VLSI+OR+%22embedded+systems%22+OR+ISRO+OR+5G+OR+6G)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+          "name": "Google News (EEE, Power & EV)",
+          "url": "https://news.google.com/rss/search?q=(%22power+electronics%22+OR+%22electric+vehicle%22+OR+%22smart+grid%22+OR+%22renewable+energy%22+OR+semiconductor+OR+%22embedded+systems%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
           "max_items": 8
+        },
+        {
+          "name": "Google News (KSEB, Kerala Power & KTU)",
+          "url": "https://news.google.com/rss/search?q=(KSEB+OR+%22Kerala+power%22+OR+%22solar+Kerala%22+OR+KTU+OR+%22APJ+Abdul+Kalam+Technological+University%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 6
         }
       ]
     },

@@ -1,11 +1,11 @@
-# DailyPulse — Bilingual ECE, Kerala & World Brief
+# DailyPulse — Bilingual EEE, Kerala & World Brief
 
 A zero-cost, API-key-free daily news & engineering briefing Progressive Web App (PWA) built for **mobile phones** and **GitHub Pages**.
 
 ## Features
 - **Bilingual (English + Malayalam):** Filter by `All`, `EN`, or `മലയാളം`.
 - **Tailored Categories:**
-  - **ECE & Studies:** IEEE Spectrum, Hackaday, Electronics Weekly, arXiv (`eess.SY`), Semiconductor/VLSI/ISRO/5G/6G news.
+  - **EEE & Studies:** IEEE Spectrum, Hackaday, Electronics Weekly, arXiv (`eess.SY`), Power Electronics / EV / Smart Grid / Renewable Energy, KSEB & KTU updates.
   - **Local:** **Nilambur** and **Kottayam** (English + Malayalam).
   - **Kerala:** State news & KTU / Kerala engineering updates.
   - **India:** National news + official PIB releases.
