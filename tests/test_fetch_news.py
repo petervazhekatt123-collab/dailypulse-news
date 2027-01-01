@@ -212,6 +212,27 @@ class TestFetchNews(unittest.TestCase):
         counts = sorted(r["source_count"] for r in result)
         self.assertEqual(counts, [2, 4])
 
+    def test_rejects_redundant_title_summary_and_paywall_boilerplate(self):
+        self.assertTrue(
+            fetch_news.is_summary_redundant(
+                "Voluntary Carbon Markets GK Today",
+                "Voluntary Carbon Markets",
+                "GK Today",
+            )
+        )
+        self.assertTrue(
+            fetch_news.is_boilerplate_text(
+                "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more."
+            )
+        )
+        self.assertFalse(
+            fetch_news.is_summary_redundant(
+                "The Union Cabinet approved ₹15,000 crore for semiconductor plants.",
+                "India approves new semiconductor fabrication plant",
+                "PIB",
+            )
+        )
+
     @patch("fetch_news.requests.Session.get")
     def test_fetch_feed_graceful_failure(self, mock_get):
         mock_get.side_effect = RuntimeError("Network down")

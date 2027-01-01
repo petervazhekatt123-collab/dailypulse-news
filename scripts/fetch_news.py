@@ -1,4 +1,4 @@
-"""DailyPulse news collector and extractive lead-sentence summarizer."""
+"""DailyPulse news collector, URL resolver, and extractive lead-sentence summarizer."""
 
 from __future__ import annotations
 
@@ -7,6 +7,7 @@ import html
 import json
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -21,11 +22,15 @@ DEFAULT_CONFIG_PATH = ROOT_DIR / "config" / "sources.json"
 DEFAULT_OUTPUT_PATH = ROOT_DIR / "docs" / "data" / "news.json"
 
 USER_AGENT = (
-    "Mozilla/5.0 (compatible; DailyPulseBot/1.0; +https://github.com/dailypulse)"
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
-REQUEST_TIMEOUT = 10
-MIN_SNIPPET_LENGTH = 100
-MAX_SUMMARY_CHARS = 420
+REQUEST_TIMEOUT = (4, 8)
+ENRICH_TIMEOUT = (3, 6)
+MAX_ENRICH_BYTES = 786432
+MIN_SNIPPET_LENGTH = 85
+MAX_SUMMARY_CHARS = 380
+MAX_AGE_DAYS = 7
 EN_STEM_JACCARD = 0.34
 EN_STEM_OVERLAP = 0.55
 EN_BODY_JACCARD = 0.28
@@ -42,6 +47,33 @@ CHILLU_MAP = {
     "\u0d15\u0d4d\u200d": "\u0d7f",  # ക് -> ൿ
 }
 
+BOILERPLATE_PHRASES = (
+    "subscribe",
+    "subscription",
+    "account subscription benefits",
+    "unlock these",
+    "sign up",
+    "sign in",
+    "log in",
+    "copyright",
+    "all rights reserved",
+    "advertisement",
+    "accept cookies",
+    "cookie policy",
+    "enable javascript",
+    "javascript is disabled",
+    "please disable your ad blocker",
+    "read full coverage",
+    "loading...",
+    "the view from india",
+    "first day first show",
+    "today's cache",
+    "science for all",
+    "health matters",
+    "looking at world affairs from the indian perspective",
+    "news and reviews from the world of cinema",
+)
+
 STOPWORDS = {
     "the", "and", "for", "with", "from", "that", "this", "its", "will", "over",
     "after", "amid", "into", "new", "says", "said", "news", "here", "what",
@@ -55,8 +87,16 @@ STOPWORDS = {
 }
 
 
+def normalize_malayalam_text(text: str) -> str:
+    """Normalize legacy ZWJ chillu sequences into atomic Unicode chillus."""
+    s = text or ""
+    for seq, chillu in CHILLU_MAP.items():
+        s = s.replace(seq, chillu)
+    return re.sub(r"[\u200c\u200d]", "", s)
+
+
 def clean_html_text(raw_html: str) -> str:
-    """Strip HTML tags, unescape entities, and normalize whitespace."""
+    """Strip HTML tags, unescape entities, and normalize whitespace/Malayalam."""
     if not raw_html:
         return ""
     soup = BeautifulSoup(raw_html, "html.parser")
@@ -64,8 +104,8 @@ def clean_html_text(raw_html: str) -> str:
         tag.decompose()
     text = soup.get_text(" ", strip=True)
     text = html.unescape(text)
+    text = normalize_malayalam_text(text)
     text = re.sub(r"\s+", " ", text).strip()
-    # Remove common trailing boilerplate
     text = re.sub(
         r"\s*(Read more|Continue reading|Click here|View full coverage)\s*\.{0,3}$",
         "",
@@ -75,20 +115,45 @@ def clean_html_text(raw_html: str) -> str:
     return text.strip()
 
 
+def is_boilerplate_text(text: str) -> bool:
+    """Return True when text looks like a paywall, cookie, or login banner."""
+    low = (text or "").strip().lower()
+    if not low or len(low) < 25:
+        return True
+    return any(phrase in low for phrase in BOILERPLATE_PHRASES)
+
+
+def is_summary_redundant(summary: str, title: str, source: str = "") -> bool:
+    """Detect whether a summary merely repeats the headline (with optional source)."""
+    if not summary:
+        return True
+    s_norm = re.sub(r"[^\w\s]", "", normalize_malayalam_text(summary).lower()).strip()
+    t_norm = re.sub(r"[^\w\s]", "", normalize_malayalam_text(title).lower()).strip()
+    src_norm = re.sub(r"[^\w\s]", "", normalize_malayalam_text(source).lower()).strip()
+    if not s_norm:
+        return True
+    if src_norm and s_norm.endswith(src_norm):
+        s_norm = s_norm[: -len(src_norm)].strip()
+    if s_norm == t_norm or t_norm.startswith(s_norm):
+        return True
+    if s_norm.startswith(t_norm) and len(s_norm) - len(t_norm) < 25:
+        return True
+    return False
+
+
 def extract_lead_sentences(text: str, max_sentences: int = 3) -> str:
     """Return the first `max_sentences` complete sentences from cleaned text."""
     cleaned = clean_html_text(text)
     if not cleaned:
         return ""
 
-    # Split on sentence-ending punctuation followed by whitespace.
     parts = re.split(r"(?<=[.!?।])\s+", cleaned)
     selected: list[str] = []
     total_len = 0
 
     for part in parts:
         sentence = part.strip()
-        if not sentence:
+        if not sentence or is_boilerplate_text(sentence):
             continue
         selected.append(sentence)
         total_len += len(sentence)
@@ -101,36 +166,118 @@ def extract_lead_sentences(text: str, max_sentences: int = 3) -> str:
     return summary
 
 
-def fetch_article_lead(url: str, session: requests.Session) -> str:
-    """Fetch an article page and extract the first few meaningful <p> tags."""
+def _read_limited_html(url: str, session: requests.Session) -> tuple[str, str]:
+    """Fetch up to MAX_ENRICH_BYTES of an HTML response cleanly."""
+    with session.get(
+        url, timeout=ENRICH_TIMEOUT, allow_redirects=True, stream=True
+    ) as resp:
+        resp.raise_for_status()
+        ctype = resp.headers.get("Content-Type", "")
+        if "text/html" not in ctype and "application/xhtml" not in ctype:
+            return "", ""
+        chunks: list[bytes] = []
+        total = 0
+        for chunk in resp.iter_content(chunk_size=16384):
+            if not chunk:
+                break
+            chunks.append(chunk)
+            total += len(chunk)
+            if total >= MAX_ENRICH_BYTES:
+                break
+        encoding = resp.encoding or "utf-8"
+        return b"".join(chunks).decode(encoding, errors="replace"), resp.url
+
+
+def resolve_google_news_url(url: str, session: requests.Session) -> str:
+    """Resolve a Google News RSS redirect URL to the underlying publisher URL."""
+    if not url or "news.google.com/rss/articles" not in url:
+        return url
+    try:
+        html_text, _ = _read_limited_html(url, session)
+        if not html_text:
+            return url
+        soup = BeautifulSoup(html_text, "html.parser")
+        c_wiz = soup.select_one("c-wiz[data-p]")
+        if not c_wiz:
+            return url
+        data_p = c_wiz.get("data-p", "")
+        obj = json.loads(data_p.replace("%.@.", '["garturlreq",'))
+        payload = {
+            "f.req": json.dumps([[["Fbv4je", json.dumps(obj[:-6] + obj[-2:]), "null", "generic"]]])
+        }
+        decode_resp = session.post(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            data=payload,
+            timeout=ENRICH_TIMEOUT,
+        )
+        match = re.search(r'\\"garturlres\\",\\"([^\\"]+)', decode_resp.text)
+        if match:
+            return match.group(1)
+    except Exception:
+        return url
+    return url
+
+
+def fetch_article_lead(
+    url: str, session: requests.Session, title: str = "", source: str = ""
+) -> str:
+    """Fetch a public article page and extract clean lead sentences or meta description."""
     if not url or "news.google.com/rss/articles" in url:
         return ""
     try:
-        resp = session.get(url, timeout=REQUEST_TIMEOUT, allow_redirects=True)
-        resp.raise_for_status()
-        if "text/html" not in resp.headers.get("Content-Type", ""):
+        html_text, _ = _read_limited_html(url, session)
+        if not html_text:
             return ""
-        soup = BeautifulSoup(resp.text, "html.parser")
-        paragraphs: list[str] = []
-        for p in soup.find_all("p"):
-            text = clean_html_text(str(p))
-            if len(text) >= 45 and not text.lower().startswith(
-                ("subscribe", "sign up", "copyright", "all rights reserved", "advertisement")
-            ):
+        soup = BeautifulSoup(html_text, "html.parser")
+        for noisy in soup(["script", "style", "noscript", "header", "nav", "footer", "aside", "form"]):
+            noisy.decompose()
+
+        # Check structured article body first
+        container = (
+            soup.find(attrs={"itemprop": "articleBody"})
+            or soup.find(class_=re.compile(r"articlebody|story-body|entry-content|post-content", re.I))
+            or soup.find("article")
+            or soup.find("main")
+        )
+        lead = ""
+        if container is not None:
+            paragraphs: list[str] = []
+            for p in container.find_all("p"):
+                text = clean_html_text(str(p))
+                if len(text) < 45 or is_boilerplate_text(text):
+                    continue
+                if title and is_summary_redundant(text, title, source):
+                    continue
                 paragraphs.append(text)
-            if sum(len(x) for x in paragraphs) >= MAX_SUMMARY_CHARS:
-                break
-        return extract_lead_sentences(" ".join(paragraphs), max_sentences=3)
+                if sum(len(x) for x in paragraphs) >= MAX_SUMMARY_CHARS:
+                    break
+            lead = extract_lead_sentences(" ".join(paragraphs), max_sentences=3)
+            if lead and not is_summary_redundant(lead, title, source):
+                return lead
+
+        # Fallback to og:description / meta description
+        for attr in (
+            {"property": "og:description"},
+            {"name": "description"},
+            {"name": "twitter:description"},
+        ):
+            meta = soup.find("meta", attrs=attr)
+            if meta and meta.get("content"):
+                candidate = extract_lead_sentences(meta["content"], max_sentences=3)
+                if (
+                    candidate
+                    and not is_boilerplate_text(candidate)
+                    and not is_summary_redundant(candidate, title, source)
+                ):
+                    return candidate
+        return ""
     except Exception:
         return ""
 
 
 def normalize_for_similarity(text: str) -> str:
-    """Normalize numbers, Malayalam chillus, ZWJ/ZWNJ, and trailing outlet labels."""
-    s = text or ""
-    for seq, chillu in CHILLU_MAP.items():
-        s = s.replace(seq, chillu)
-    s = re.sub(r"[\u200c\u200d]", "", s)
+    """Normalize numbers, Malayalam chillus, and trailing outlet labels."""
+    s = normalize_malayalam_text(text)
     s = re.sub(r"(\d),(\d)", r"\1\2", s)
     s = re.sub(r"(\s*[-|]\s*[^-|]{2,45})+$", "", s)
     return re.sub(r"[^\w\s]", " ", s.lower(), flags=re.UNICODE).strip()
@@ -210,13 +357,12 @@ def is_similar_features(f1: dict[str, Any], f2: dict[str, Any]) -> bool:
     )
 
 
-def parse_published_iso(entry: Any) -> str:
-    """Convert a feedparser entry timestamp into an IST ISO-8601 string."""
+def parse_published_dt(entry: Any) -> datetime:
+    """Convert a feedparser entry timestamp into an IST datetime."""
     parsed = entry.get("published_parsed") or entry.get("updated_parsed")
     if parsed:
-        dt = datetime.fromtimestamp(time.mktime(parsed), tz=timezone.utc).astimezone(IST)
-        return dt.isoformat()
-    return datetime.now(IST).isoformat()
+        return datetime.fromtimestamp(time.mktime(parsed), tz=timezone.utc).astimezone(IST)
+    return datetime.now(IST)
 
 
 def clean_google_news_title(title: str, entry: Any, default_source: str) -> tuple[str, str]:
@@ -226,12 +372,15 @@ def clean_google_news_title(title: str, entry: Any, default_source: str) -> tupl
     if isinstance(source_obj, dict) and source_obj.get("title"):
         source_name = source_obj["title"].strip()
 
-    if " - " in title and (default_source.startswith("Google News") or isinstance(source_obj, dict)):
-        head, tail = title.rsplit(" - ", 1)
+    cleaned_title = normalize_malayalam_text(title)
+    if " - " in cleaned_title and (
+        default_source.startswith("Google News") or isinstance(source_obj, dict)
+    ):
+        head, tail = cleaned_title.rsplit(" - ", 1)
         if len(tail) < 45:
             cleaned_head = re.sub(r"\s*\|\s*[^|]{2,30}$", "", head).strip()
             return cleaned_head, tail.strip()
-    return title.strip(), source_name
+    return cleaned_title.strip(), source_name
 
 
 def make_article_id(url: str, title: str) -> str:
@@ -271,7 +420,6 @@ def deduplicate_and_corroborate(
         else:
             primary = matched_cluster["primary"]
             incoming_refs = list(article.get("corroborated_by", []))
-            # Prefer the entry with a longer, richer summary as primary
             if len(article["summary"]) > len(primary["summary"]) + 40:
                 old_ref = {
                     "source": primary["source"],
@@ -322,8 +470,7 @@ def fetch_with_retry(url: str, session: requests.Session, retries: int = 2) -> r
     for attempt in range(retries + 1):
         resp = session.get(url, timeout=REQUEST_TIMEOUT)
         if resp.status_code == 429 and attempt < retries:
-            wait_sec = 3 * (attempt + 1)
-            time.sleep(wait_sec)
+            time.sleep(3 * (attempt + 1))
             continue
         resp.raise_for_status()
         return resp
@@ -338,6 +485,26 @@ def detect_article_lang(title: str, default_lang: str = "en") -> str:
     if re.search(r"[a-zA-Z]", title or ""):
         return "en"
     return default_lang
+
+
+def _enrich_article(article: dict[str, Any]) -> dict[str, Any]:
+    """Resolve Google News links and extract clean article lead summary."""
+    session = requests.Session()
+    session.headers.update({"User-Agent": USER_AGENT})
+    link = article["link"]
+    if "news.google.com/rss/articles" in link:
+        resolved = resolve_google_news_url(link, session)
+        if resolved and resolved != link:
+            article["link"] = resolved
+            link = resolved
+
+    if len(article["summary"]) < MIN_SNIPPET_LENGTH:
+        lead = fetch_article_lead(
+            link, session, title=article["title"], source=article["source"]
+        )
+        if lead and len(lead) > len(article["summary"]):
+            article["summary"] = lead
+    return article
 
 
 def fetch_feed_articles(
@@ -355,30 +522,32 @@ def fetch_feed_articles(
         print(f"[WARN] Failed feed {feed_cfg['name']}: {exc}")
         return articles
 
+    cutoff = datetime.now(IST) - timedelta(days=MAX_AGE_DAYS)
     max_items = int(feed_cfg.get("max_items", 8))
-    for entry in parsed.entries[:max_items]:
+
+    for entry in parsed.entries[: max_items * 2]:
+        if len(articles) >= max_items:
+            break
         raw_title = clean_html_text(entry.get("title", ""))
         link = (entry.get("link") or "").strip()
         if not raw_title or not link:
             continue
 
+        pub_dt = parse_published_dt(entry)
+        if pub_dt < cutoff:
+            continue
+
         title, source_name = clean_google_news_title(
             raw_title, entry, feed_cfg["name"]
         )
-        raw_desc = entry.get("summary") or entry.get("description") or ""
+        content_val = ""
+        if entry.get("content"):
+            content_val = entry["content"][0].get("value", "")
+        raw_desc = entry.get("summary") or content_val or entry.get("description") or ""
         summary = extract_lead_sentences(raw_desc, max_sentences=3)
 
-        # Avoid repeating the exact headline if RSS description is just the title
-        if summary.lower().rstrip(".") == title.lower().rstrip("."):
+        if is_summary_redundant(summary, title, source_name) or is_boilerplate_text(summary):
             summary = ""
-
-        if enrich_from_page and len(summary) < MIN_SNIPPET_LENGTH:
-            page_lead = fetch_article_lead(link, session)
-            if len(page_lead) > len(summary):
-                summary = page_lead
-
-        if not summary:
-            summary = "Tap to open the full article from the publisher."
 
         articles.append(
             {
@@ -390,10 +559,36 @@ def fetch_feed_articles(
                 "category": category_id,
                 "lang": detect_article_lang(title, feed_cfg.get("lang", "en")),
                 "trust_tier": feed_cfg.get("trust_tier", "mainstream"),
-                "published_at": parse_published_iso(entry),
+                "published_at": pub_dt.isoformat(),
             }
         )
+    if enrich_from_page:
+        enrich_articles_batch(articles)
     return articles
+
+
+def enrich_articles_batch(articles: list[dict[str, Any]], max_workers: int = 10, timeout_sec: int = 60) -> None:
+    """Concurrently resolve Google News links and fetch missing lead summaries with a hard budget."""
+    targets = [a for a in articles if len(a["summary"]) < MIN_SNIPPET_LENGTH]
+    if not targets:
+        return
+    pool = ThreadPoolExecutor(max_workers=max_workers)
+    futures = [pool.submit(_enrich_article, a) for a in targets]
+    try:
+        for fut in as_completed(futures, timeout=timeout_sec):
+            try:
+                fut.result()
+            except Exception:
+                pass
+    except Exception:
+        pass
+    finally:
+        pool.shutdown(wait=False, cancel_futures=True)
+
+    for a in articles:
+        if is_summary_redundant(a["summary"], a["title"], a["source"]) or is_boilerplate_text(a["summary"]):
+            a["summary"] = ""
+        a["id"] = make_article_id(a["link"], a["title"])
 
 
 def build_news_payload(
@@ -417,11 +612,12 @@ def build_news_payload(
                     feed_cfg,
                     category_id=cat_id,
                     session=session,
-                    enrich_from_page=enrich_from_page,
+                    enrich_from_page=False,
                 )
             )
         deduped = deduplicate_and_corroborate(cat_articles)
         all_articles.extend(deduped)
+        print(f"[INFO] {cat_id}: {len(deduped)} articles")
         categories_meta.append(
             {
                 "id": cat_id,
@@ -435,6 +631,11 @@ def build_news_payload(
     all_articles = deduplicate_and_corroborate(
         all_articles, preserve_primary_category=True
     )
+
+    if enrich_from_page:
+        print(f"[INFO] Enriching summaries for {sum(1 for a in all_articles if len(a['summary']) < MIN_SNIPPET_LENGTH)} articles...")
+        enrich_articles_batch(all_articles)
+
     counts_by_cat: dict[str, int] = {}
     for item in all_articles:
         counts_by_cat[item["category"]] = counts_by_cat.get(item["category"], 0) + 1

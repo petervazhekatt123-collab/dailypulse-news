@@ -2,10 +2,15 @@ const STORAGE_SAVED = "dailypulse_saved_v1";
 const STORAGE_THEME = "dailypulse_theme_v1";
 const STORAGE_AUTOREAD = "dailypulse_autoread_v1";
 const STORAGE_LAST_READ = "dailypulse_last_read_v1";
+const STORAGE_SPEED = "dailypulse_speed_v1";
+const STORAGE_QN_HIDDEN = "dailypulse_qn_hidden_v1";
+
+const SPEED_OPTIONS = [1.0, 1.15, 1.25];
 
 const state = {
   articles: [],
   categories: [],
+  categoryLabels: {},
   activeCategory: "all",
   activeLang: "all",
   search: "",
@@ -13,6 +18,8 @@ const state = {
   selectedArticle: null,
   autoRead: localStorage.getItem(STORAGE_AUTOREAD) === "true",
   lastReadId: localStorage.getItem(STORAGE_LAST_READ) || null,
+  speed: parseFloat(localStorage.getItem(STORAGE_SPEED) || "1.0") || 1.0,
+  qnHidden: localStorage.getItem(STORAGE_QN_HIDDEN) === "true",
 };
 
 const LOCAL_PIPER_BASE =
@@ -24,7 +31,8 @@ const PREFETCH_AHEAD = 2;
 const tts = {
   supported: "speechSynthesis" in window || typeof Audio !== "undefined",
   speechSupported: "speechSynthesis" in window,
-  piperReady: false,
+  localReady: false,
+  localSupportsEn: false,
   audio: null,
   audioUrl: null,
   queue: [],
@@ -47,6 +55,12 @@ const els = {
   search: document.getElementById("search-input"),
   statusBanner: document.getElementById("status-banner"),
   themeToggle: document.getElementById("theme-toggle"),
+  qnPanel: document.getElementById("quick-notes-panel"),
+  qnSubtitle: document.getElementById("qn-subtitle"),
+  qnList: document.getElementById("quick-notes-list"),
+  qnListen: document.getElementById("qn-listen"),
+  qnCopy: document.getElementById("qn-copy"),
+  qnToggle: document.getElementById("qn-toggle"),
   modal: document.getElementById("deep-dive-modal"),
   modalBackdrop: document.getElementById("modal-backdrop"),
   modalClose: document.getElementById("modal-close"),
@@ -64,7 +78,9 @@ const els = {
   ttsPlayAll: document.getElementById("tts-play-all"),
   ttsAutoToggle: document.getElementById("tts-auto-toggle"),
   ttsBar: document.getElementById("tts-bar"),
+  ttsModeLabel: document.getElementById("tts-mode-label"),
   ttsNowPlaying: document.getElementById("tts-now-playing"),
+  ttsSpeed: document.getElementById("tts-speed"),
   ttsPrev: document.getElementById("tts-prev"),
   ttsPause: document.getElementById("tts-pause"),
   ttsNext: document.getElementById("tts-next"),
@@ -87,6 +103,15 @@ function initTheme() {
 function formatTime(iso) {
   try {
     const d = new Date(iso);
+    const diffMs = Date.now() - d.getTime();
+    const diffMin = Math.floor(diffMs / 60000);
+    if (diffMin >= 0 && diffMin < 60) {
+      return diffMin <= 1 ? "Just now" : `${diffMin}m ago`;
+    }
+    const diffHr = Math.floor(diffMin / 60);
+    if (diffHr >= 1 && diffHr < 12) {
+      return `${diffHr}h ago`;
+    }
     return d.toLocaleString("en-IN", {
       month: "short",
       day: "numeric",
@@ -122,6 +147,12 @@ function buildBadges(article) {
       article.lang === "ml" ? "മലയാളം" : "EN"
     }</span>`
   );
+  if (state.activeCategory === "all" || state.activeCategory === "saved") {
+    const catLabel = state.categoryLabels[article.category];
+    if (catLabel) {
+      parts.push(`<span class="badge cat">${catLabel}</span>`);
+    }
+  }
   if (article.source_count > 1) {
     parts.push(
       `<span class="badge verified">✓ ${article.source_count} sources</span>`
@@ -158,6 +189,7 @@ function renderTabs() {
     btn.addEventListener("click", () => {
       state.activeCategory = btn.dataset.cat;
       renderTabs();
+      renderQuickNotes();
       renderArticles();
       updateTTSUI();
     });
@@ -185,6 +217,63 @@ function getFilteredArticles() {
   });
 }
 
+function getQuickNoteArticles(list) {
+  if (!list.length) return [];
+  const scored = [...list].sort((a, b) => {
+    const tierScore = (x) =>
+      (x.source_count > 1 ? 30 : 0) +
+      (x.trust_tier === "official" ? 20 : 0) +
+      (x.summary ? 10 : 0);
+    const diff = tierScore(b) - tierScore(a);
+    if (diff !== 0) return diff;
+    return (b.published_at || "").localeCompare(a.published_at || "");
+  });
+  return scored.slice(0, 6);
+}
+
+function renderQuickNotes() {
+  const list = getFilteredArticles();
+  const notes = getQuickNoteArticles(list);
+  if (!notes.length || state.activeCategory === "saved") {
+    els.qnPanel.classList.add("hidden");
+    return;
+  }
+
+  els.qnPanel.classList.remove("hidden");
+  const catName =
+    state.activeCategory === "all"
+      ? "Top Highlights Across All Feeds"
+      : `${state.categoryLabels[state.activeCategory] || ""} Highlights`;
+  els.qnSubtitle.textContent = `${catName} (${notes.length})`;
+  els.qnToggle.textContent = state.qnHidden ? "Show" : "Hide";
+  els.qnList.classList.toggle("hidden", state.qnHidden);
+
+  if (state.qnHidden) {
+    els.qnList.innerHTML = "";
+    return;
+  }
+
+  els.qnList.innerHTML = "";
+  notes.forEach((article, idx) => {
+    const li = document.createElement("li");
+    li.className = "qn-item";
+    const snippet = article.summary
+      ? article.summary.split(/(?<=[.!?।])\s+/)[0]
+      : `${article.source} · ${formatTime(article.published_at)}`;
+    li.innerHTML = `
+      <span class="qn-num">${idx + 1}.</span>
+      <div class="qn-body">
+        <strong></strong>
+        <span></span>
+      </div>
+    `;
+    li.querySelector("strong").textContent = article.title;
+    li.querySelector("span").textContent = snippet;
+    li.addEventListener("click", () => openModal(article));
+    els.qnList.appendChild(li);
+  });
+}
+
 function renderArticles() {
   const list = getFilteredArticles();
   if (!list.length) {
@@ -201,10 +290,11 @@ function renderArticles() {
       card.classList.add("speaking");
     }
     const isSaved = state.savedIds.has(article.id);
+    const hasSummary = Boolean(article.summary && article.summary.trim());
     card.innerHTML = `
       <div class="badges">${buildBadges(article)}</div>
       <h2 class="card-title"></h2>
-      <p class="card-summary"></p>
+      ${hasSummary ? '<p class="card-summary"></p>' : ""}
       <div class="card-footer">
         <span></span>
         <div class="card-actions">
@@ -214,7 +304,9 @@ function renderArticles() {
       </div>
     `;
     card.querySelector(".card-title").textContent = article.title;
-    card.querySelector(".card-summary").textContent = article.summary;
+    if (hasSummary) {
+      card.querySelector(".card-summary").textContent = article.summary;
+    }
     card.querySelector(".card-footer span").textContent = `${article.source} · ${formatTime(article.published_at)}`;
 
     const playBtn = card.querySelector(".play-mini");
@@ -240,7 +332,7 @@ function openModal(article) {
   els.modalBadges.innerHTML = buildBadges(article);
   els.modalTitle.textContent = article.title;
   els.modalMeta.textContent = `${article.source} · ${formatTime(article.published_at)}`;
-  els.modalSummary.textContent = article.summary;
+  els.modalSummary.textContent = article.summary || "Open the original article below for full details.";
   els.modalReadLink.href = article.link;
   els.modalSpeakBtn.onclick = () => speakSingle(article);
   els.modalContinueBtn.onclick = () => {
@@ -316,7 +408,7 @@ function pickVoice(lang) {
   );
 }
 
-async function checkLocalPiper() {
+async function checkLocalTTS() {
   try {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 800);
@@ -326,15 +418,17 @@ async function checkLocalPiper() {
     clearTimeout(timer);
     if (res.ok) {
       const data = await res.json();
-      tts.piperReady = Boolean(data.ready);
+      tts.localReady = Boolean(data.ready);
+      tts.localSupportsEn = Boolean(data.supports_en);
     }
   } catch {
-    tts.piperReady = false;
+    tts.localReady = false;
+    tts.localSupportsEn = false;
   }
 }
 
 function getSpokenText(article) {
-  return tts.includeSummary
+  return tts.includeSummary && article.summary
     ? `${article.title}. ${article.summary}`
     : article.title;
 }
@@ -344,6 +438,16 @@ function getEffectiveLang(article, text) {
     return "ml";
   }
   return "en";
+}
+
+function shouldUseLocalServer(lang) {
+  if (!tts.localReady) return false;
+  return lang === "ml" || tts.localSupportsEn;
+}
+
+function getEdgeRateString() {
+  const pct = Math.round((state.speed - 1.0) * 100);
+  return pct >= 0 ? `+${pct}%` : `${pct}%`;
 }
 
 function clearGapTimer() {
@@ -380,21 +484,22 @@ function evictOldPrefetch(currentIdx) {
   }
 }
 
-function prefetchPiperIndex(idx) {
-  if (!tts.active || !tts.piperReady) return;
-  if (idx < 0 || idx >= tts.queue.length) return;
+function prefetchIndex(idx) {
+  if (!tts.active || idx < 0 || idx >= tts.queue.length) return;
   const article = tts.queue[idx];
-  const text = article ? getSpokenText(article) : "";
-  if (!article || getEffectiveLang(article, text) !== "ml") return;
+  if (!article) return;
+  const text = getSpokenText(article);
+  const lang = getEffectiveLang(article, text);
+  if (!shouldUseLocalServer(lang)) return;
   if (tts.prefetched.has(idx)) return;
 
   const entry = { url: null, promise: null };
   entry.promise = fetch(`${LOCAL_PIPER_BASE}/api/tts`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ text }),
+    body: JSON.stringify({ text, lang, rate: getEdgeRateString() }),
   }).then(async (res) => {
-    if (!res.ok) throw new Error(`Piper HTTP ${res.status}`);
+    if (!res.ok) throw new Error(`TTS HTTP ${res.status}`);
     const blob = await res.blob();
     const url = URL.createObjectURL(blob);
     if (!tts.active || !tts.prefetched.has(idx)) {
@@ -404,7 +509,6 @@ function prefetchPiperIndex(idx) {
     entry.url = url;
     return url;
   });
-  // Prevent unhandled rejection warnings during background lookahead
   entry.promise.catch(() => {});
   tts.prefetched.set(idx, entry);
 }
@@ -412,7 +516,7 @@ function prefetchPiperIndex(idx) {
 function prefetchUpcoming(fromIdx) {
   evictOldPrefetch(fromIdx);
   for (let offset = 1; offset <= PREFETCH_AHEAD; offset += 1) {
-    prefetchPiperIndex(fromIdx + offset);
+    prefetchIndex(fromIdx + offset);
   }
 }
 
@@ -491,23 +595,28 @@ function updateTTSUI() {
   }
   els.ttsBar.classList.toggle("hidden", !tts.active);
   els.ttsPause.textContent = tts.paused ? "▶" : "⏸";
+  els.ttsSpeed.textContent = `${state.speed}x`;
   if (tts.active && tts.queue[tts.index]) {
-    els.ttsNowPlaying.textContent = `${tts.index + 1}/${tts.queue.length}: ${tts.queue[tts.index].title}`;
+    const current = tts.queue[tts.index];
+    const effLang = getEffectiveLang(current, getSpokenText(current));
+    els.ttsModeLabel.textContent =
+      effLang === "ml" ? "🔊 Reading Brief · മലയാളം" : "🔊 Reading Brief · English";
+    els.ttsNowPlaying.textContent = `${tts.index + 1}/${tts.queue.length}: ${current.title}`;
   }
   highlightSpeakingCard();
 }
 
-async function speakWithPiperAt(idx, token) {
-  prefetchPiperIndex(idx);
+async function speakWithLocalAt(idx, token) {
+  prefetchIndex(idx);
   const entry = tts.prefetched.get(idx);
   let url = entry && (entry.url || (await entry.promise));
   if (!url) {
     tts.prefetched.delete(idx);
-    prefetchPiperIndex(idx);
+    prefetchIndex(idx);
     const retryEntry = tts.prefetched.get(idx);
     url = retryEntry && (retryEntry.url || (await retryEntry.promise));
   }
-  if (!url) throw new Error("Empty Piper URL");
+  if (!url) throw new Error("Empty local audio URL");
   if (!tts.active || tts.index !== idx || token !== tts.sessionToken) return;
 
   clearAudioPlayback();
@@ -522,7 +631,6 @@ async function speakWithPiperAt(idx, token) {
     advanceAfterGap();
   };
 
-  // Start synthesizing the next headlines into RAM while this one plays
   prefetchUpcoming(idx);
   await tts.audio.play();
 }
@@ -550,24 +658,20 @@ async function speakCurrentIndex() {
   tts.paused = false;
   updateTTSUI();
 
-  if (lang === "ml") {
-    if (!tts.piperReady) {
-      await checkLocalPiper();
-    }
-    if (tts.piperReady) {
-      try {
-        await speakWithPiperAt(idx, token);
-        return;
-      } catch {
-        // Re-check health instead of permanently disabling Malayalam voice
-        await checkLocalPiper();
-      }
+  if (!tts.localReady) {
+    await checkLocalTTS();
+  }
+
+  if (shouldUseLocalServer(lang)) {
+    try {
+      await speakWithLocalAt(idx, token);
+      return;
+    } catch {
+      await checkLocalTTS();
     }
   }
 
   if (token !== tts.sessionToken || !tts.active) return;
-
-  // Also prefetch upcoming Malayalam headlines if queue mixes EN & ML
   prefetchUpcoming(idx);
 
   if (!tts.speechSupported) {
@@ -579,7 +683,7 @@ async function speakCurrentIndex() {
   utter.lang = lang === "ml" ? "ml-IN" : "en-IN";
   const voice = pickVoice(lang);
   if (voice) utter.voice = voice;
-  utter.rate = 1.0;
+  utter.rate = state.speed;
 
   utter.onend = () => {
     if (token !== tts.sessionToken || !tts.active) return;
@@ -606,8 +710,8 @@ async function speakQueue(articles, startIndex = 0, includeSummary = false) {
   tts.active = true;
   tts.paused = false;
   tts.pausedDuringGap = false;
-  if (!tts.piperReady) {
-    await checkLocalPiper();
+  if (!tts.localReady) {
+    await checkLocalTTS();
   }
   if (!tts.active) return;
   speakCurrentIndex();
@@ -688,7 +792,6 @@ function jumpToStep(delta) {
     tts.index = target;
   }
 
-  // Stop any playing audio immediately without advancing extra items
   clearSkipDebounce();
   clearGapTimer();
   tts.sessionToken += 1;
@@ -704,7 +807,6 @@ function jumpToStep(delta) {
   updateTTSUI();
   prefetchUpcoming(tts.index - 1);
 
-  // Debounce playback so rapid Next/Prev clicks skip cleanly without playing snippets
   tts.skipDebounceTimer = setTimeout(() => {
     tts.skipDebounceTimer = null;
     if (tts.active) speakCurrentIndex();
@@ -719,16 +821,54 @@ function prevSpeech() {
   jumpToStep(-1);
 }
 
+function cycleSpeed() {
+  const curIdx = SPEED_OPTIONS.indexOf(state.speed);
+  state.speed = SPEED_OPTIONS[(curIdx + 1) % SPEED_OPTIONS.length];
+  localStorage.setItem(STORAGE_SPEED, String(state.speed));
+  clearPrefetchCache();
+  updateTTSUI();
+  if (tts.active && !tts.paused) {
+    speakCurrentIndex();
+  }
+}
+
+async function copyQuickNotes() {
+  const notes = getQuickNoteArticles(getFilteredArticles());
+  if (!notes.length) return;
+  const lines = notes.map((a, idx) => {
+    const firstSentence = a.summary
+      ? a.summary.split(/(?<=[.!?।])\s+/)[0]
+      : a.source;
+    return `${idx + 1}. ${a.title}\n   — ${firstSentence}\n   ${a.link}`;
+  });
+  const text = `DailyPulse Quick Notes\n\n${lines.join("\n\n")}`;
+  try {
+    await navigator.clipboard.writeText(text);
+    const old = els.qnCopy.textContent;
+    els.qnCopy.textContent = "✓ Copied";
+    setTimeout(() => {
+      els.qnCopy.textContent = old;
+    }, 1500);
+  } catch {
+    // Clipboard blocked in non-secure context
+  }
+}
+
 async function loadNews() {
   try {
-    await checkLocalPiper();
+    await checkLocalTTS();
     const res = await fetch("data/news.json", { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     state.articles = data.articles || [];
     state.categories = data.categories || [];
-    els.lastUpdated.textContent = `Updated ${formatTime(data.generated_at)} IST · ${data.total_articles} stories`;
+    state.categoryLabels = {};
+    for (const c of state.categories) {
+      state.categoryLabels[c.id] = c.label;
+    }
+    els.lastUpdated.textContent = `Updated ${formatTime(data.generated_at)} · ${data.total_articles} stories`;
     renderTabs();
+    renderQuickNotes();
     renderArticles();
     updateTTSUI();
 
@@ -736,7 +876,6 @@ async function loadNews() {
       const list = getFilteredArticles();
       if (list.length) {
         speakQueue(list, getResumeIndex(list), false);
-        // Fallback for browsers that block speechSynthesis until first user tap
         const resumeOnGesture = () => {
           const isSpeaking =
             (tts.speechSupported && window.speechSynthesis.speaking) ||
@@ -762,6 +901,7 @@ function initEvents() {
       document.querySelectorAll(".lang-btn").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       state.activeLang = btn.dataset.lang;
+      renderQuickNotes();
       renderArticles();
       updateTTSUI();
     });
@@ -769,8 +909,20 @@ function initEvents() {
 
   els.search.addEventListener("input", (e) => {
     state.search = e.target.value;
+    renderQuickNotes();
     renderArticles();
     updateTTSUI();
+  });
+
+  els.qnListen.addEventListener("click", () => {
+    const notes = getQuickNoteArticles(getFilteredArticles());
+    if (notes.length) speakQueue(notes, 0, false);
+  });
+  els.qnCopy.addEventListener("click", copyQuickNotes);
+  els.qnToggle.addEventListener("click", () => {
+    state.qnHidden = !state.qnHidden;
+    localStorage.setItem(STORAGE_QN_HIDDEN, String(state.qnHidden));
+    renderQuickNotes();
   });
 
   els.ttsPlayAll.addEventListener("click", () => {
@@ -788,6 +940,7 @@ function initEvents() {
     updateTTSUI();
   });
 
+  els.ttsSpeed.addEventListener("click", cycleSpeed);
   els.ttsPrev.addEventListener("click", prevSpeech);
   els.ttsPause.addEventListener("click", togglePauseSpeech);
   els.ttsNext.addEventListener("click", nextSpeech);

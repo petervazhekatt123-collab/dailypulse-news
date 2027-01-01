@@ -1,4 +1,4 @@
-const CACHE_NAME = "dailypulse-v9";
+const CACHE_NAME = "dailypulse-v10";
 const SHELL_ASSETS = [
   "./",
   "./index.html",

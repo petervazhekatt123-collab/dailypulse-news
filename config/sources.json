@@ -10,35 +10,49 @@
           "url": "https://spectrum.ieee.org/feeds/feed.rss",
           "lang": "en",
           "trust_tier": "academic",
-          "max_items": 8
+          "max_items": 7
         },
         {
-          "name": "Hackaday",
-          "url": "https://hackaday.com/blog/feed/",
+          "name": "The Hindu (Sci-Tech)",
+          "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
           "lang": "en",
-          "trust_tier": "academic",
+          "trust_tier": "mainstream",
           "max_items": 6
+        },
+        {
+          "name": "The Hindu (Energy & Env)",
+          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 5
         },
         {
           "name": "Electronics Weekly",
           "url": "https://www.electronicsweekly.com/feed/",
           "lang": "en",
           "trust_tier": "academic",
-          "max_items": 6
+          "max_items": 5
+        },
+        {
+          "name": "Hackaday",
+          "url": "https://hackaday.com/blog/feed/",
+          "lang": "en",
+          "trust_tier": "academic",
+          "max_items": 5
         },
         {
           "name": "arXiv Systems & Control (eess.SY)",
           "url": "https://export.arxiv.org/rss/eess.SY",
           "lang": "en",
           "trust_tier": "academic",
-          "max_items": 5
+          "max_items": 4
         },
         {
           "name": "Google News (EEE, Power & EV)",
           "url": "https://news.google.com/rss/search?q=(%22power+electronics%22+OR+%22electric+vehicle%22+OR+%22smart+grid%22+OR+%22renewable+energy%22+OR+semiconductor+OR+%22embedded+systems%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         },
         {
           "name": "Google News (KSEB, Kerala Power & KTU)",
@@ -52,7 +66,7 @@
           "url": "https://news.google.com/rss/search?q=(%E0%B4%95%E0%B5%86%E0%B4%8E%E0%B4%B8%E0%B5%8D%E0%B4%87%E0%B4%AC%E0%B4%BF+OR+KSEB)+when:7d&hl=ml&gl=IN&ceid=IN:ml",
           "lang": "ml",
           "trust_tier": "mainstream",
-          "max_items": 6
+          "max_items": 5
         }
       ]
     },
@@ -62,32 +76,53 @@
       "icon": "briefcase",
       "feeds": [
         {
+          "name": "LiveMint (Economy & Policy)",
+          "url": "https://www.livemint.com/rss/economy",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 6
+        },
+        {
+          "name": "The Hindu (Economy)",
+          "url": "https://www.thehindu.com/business/Economy/feeder/default.rss",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 6
+        },
+        {
+          "name": "Indian Express (Jobs)",
+          "url": "https://indianexpress.com/section/jobs/feed/",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 6
+        },
+        {
           "name": "Google News (Indian Railways & RRB)",
           "url": "https://news.google.com/rss/search?q=(%22Indian+Railways%22+recruitment+OR+%22RRB+JE%22+OR+%22RRB+NTPC%22+OR+%22RRB+ALP%22+OR+%22Railway+recruitment%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         },
         {
           "name": "Google News (KSEB, EEE, PSU & Kerala PSC)",
           "url": "https://news.google.com/rss/search?q=(%22KSEB+recruitment%22+OR+%22KSEB+Sub+Engineer%22+OR+%22KSEB+Assistant+Engineer%22+OR+%22Kerala+PSC%22+OR+%22SSC+JE%22+OR+GATE+PSU+OR+ISRO+recruitment+OR+DRDO+recruitment+OR+BHEL+recruitment)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         },
         {
           "name": "Google News (Current Affairs & Exams)",
           "url": "https://news.google.com/rss/search?q=(%22current+affairs%22+India+OR+%22UPSC+current+affairs%22+OR+%22SSC+current+affairs%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         },
         {
           "name": "Google News (തൊഴിൽ, കെഎസ്ഇബി & പിഎസ്‌സി - ML)",
           "url": "https://news.google.com/rss/search?q=(%22%E0%B4%95%E0%B5%86%E0%B4%8E%E0%B4%B8%E0%B5%8D%E0%B4%87%E0%B4%AC%E0%B4%BF+%E0%B4%A8%E0%B4%BF%E0%B4%AF%E0%B4%AE%E0%B4%A8%E0%B4%82%22+OR+%22%E0%B4%B1%E0%B5%86%E0%B4%AF%E0%B4%BF%E0%B5%BD%E0%B4%B5%E0%B5%87+%E0%B4%A8%E0%B4%BF%E0%B4%AF%E0%B4%AE%E0%B4%A8%E0%B4%82%22+OR+%22%E0%B4%B1%E0%B5%86%E0%B4%AF%E0%B4%BF%E0%B5%BD%E0%B4%B5%E0%B5%87+%E0%B4%9C%E0%B5%8B%E0%B4%B2%E0%B4%BF%22+OR+%22Kerala+PSC%22+OR+%E0%B4%AA%E0%B4%BF%E0%B4%8E%E0%B4%B8%E0%B5%8D%E2%80%8C%E0%B4%B8%E0%B4%BF+OR+%22%E0%B4%A4%E0%B5%8A%E0%B4%B4%E0%B4%BF%E0%B5%BD+%E0%B4%B5%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%22)+when:7d&hl=ml&gl=IN&ceid=IN:ml",
           "lang": "ml",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         }
       ]
     },
@@ -101,28 +136,28 @@
           "url": "https://news.google.com/rss/search?q=Nilambur+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         },
         {
           "name": "Google News (നിലമ്പൂർ - ML)",
           "url": "https://news.google.com/rss/search?q=%E0%B4%A8%E0%B4%BF%E0%B4%B2%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%82%E0%B5%BC+OR+Nilambur+when:7d&hl=ml&gl=IN&ceid=IN:ml",
           "lang": "ml",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         },
         {
           "name": "Google News (Kottayam - EN)",
           "url": "https://news.google.com/rss/search?q=Kottayam+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         },
         {
           "name": "Google News (കോട്ടയം - ML)",
           "url": "https://news.google.com/rss/search?q=%E0%B4%95%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AF%E0%B4%82+OR+Kottayam+when:7d&hl=ml&gl=IN&ceid=IN:ml",
           "lang": "ml",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         }
       ]
     },
@@ -136,21 +171,28 @@
           "url": "https://www.thehindu.com/news/national/kerala/feeder/default.rss",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 10
+          "max_items": 8
+        },
+        {
+          "name": "Asianet News (Kerala - ML)",
+          "url": "https://www.asianetnews.com/rss/kerala-news",
+          "lang": "ml",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Twentyfour News (ML)",
+          "url": "https://www.twentyfournews.com/feed",
+          "lang": "ml",
+          "trust_tier": "mainstream",
+          "max_items": 6
         },
         {
           "name": "New Indian Express (Kerala)",
           "url": "https://news.google.com/rss/search?q=site:newindianexpress.com+Kerala+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
-        },
-        {
-          "name": "Google News (Kerala - ML)",
-          "url": "https://news.google.com/rss/search?q=%E0%B4%95%E0%B5%87%E0%B4%B0%E0%B4%B3%E0%B4%82+when:2d&hl=ml&gl=IN&ceid=IN:ml",
-          "lang": "ml",
-          "trust_tier": "mainstream",
-          "max_items": 10
+          "max_items": 6
         },
         {
           "name": "Google News (KTU & Kerala Engg)",
@@ -171,27 +213,34 @@
           "url": "https://www.thehindu.com/news/national/feeder/default.rss",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 10
+          "max_items": 8
+        },
+        {
+          "name": "NDTV India",
+          "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Asianet News (India - ML)",
+          "url": "https://www.asianetnews.com/rss/india-news",
+          "lang": "ml",
+          "trust_tier": "mainstream",
+          "max_items": 6
         },
         {
           "name": "Indian Express (India)",
           "url": "https://indianexpress.com/section/india/feed/",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         },
         {
           "name": "PIB India (Official)",
           "url": "https://news.google.com/rss/search?q=site:pib.gov.in+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "official",
-          "max_items": 8
-        },
-        {
-          "name": "Google News (India - ML)",
-          "url": "https://news.google.com/rss/search?q=%E0%B4%87%E0%B4%A8%E0%B5%8D%E0%B4%A4%E0%B5%8D%E0%B4%AF+when:2d&hl=ml&gl=IN&ceid=IN:ml",
-          "lang": "ml",
-          "trust_tier": "mainstream",
           "max_items": 6
         }
       ]
@@ -220,7 +269,7 @@
           "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
-          "max_items": 8
+          "max_items": 6
         }
       ]
     },
@@ -230,15 +279,15 @@
       "icon": "shield-check",
       "feeds": [
         {
-          "name": "BOOM Live",
-          "url": "https://news.google.com/rss/search?q=site:boomlive.in+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
-          "lang": "en",
-          "trust_tier": "factcheck",
-          "max_items": 6
-        },
-        {
           "name": "Alt News",
           "url": "https://www.altnews.in/feed/",
+          "lang": "en",
+          "trust_tier": "factcheck",
+          "max_items": 7
+        },
+        {
+          "name": "BOOM Live",
+          "url": "https://news.google.com/rss/search?q=site:boomlive.in+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "factcheck",
           "max_items": 6

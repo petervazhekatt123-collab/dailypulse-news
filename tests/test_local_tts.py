@@ -74,7 +74,7 @@ class TestLocalTTSServer(unittest.TestCase):
         try:
             req = urllib.request.Request(
                 f"http://127.0.0.1:{port}/api/tts",
-                data=json.dumps({"text": "കേരള വാർത്ത"}).encode("utf-8"),
+                data=json.dumps({"text": "കേരള വാർത്ത", "lang": "ml"}).encode("utf-8"),
                 headers={"Content-Type": "application/json"},
                 method="POST",
             )
@@ -82,7 +82,17 @@ class TestLocalTTSServer(unittest.TestCase):
                 self.assertEqual(resp.status, 200)
                 self.assertEqual(resp.headers.get("Content-Type"), "audio/mpeg")
                 self.assertEqual(resp.read(), b"ID3FAKEAUDIO")
-                mock_edge.assert_called_once()
+
+            req_en = urllib.request.Request(
+                f"http://127.0.0.1:{port}/api/tts",
+                data=json.dumps({"text": "India approves semiconductor plan", "lang": "en"}).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            with urllib.request.urlopen(req_en) as resp_en:
+                self.assertEqual(resp_en.status, 200)
+                self.assertEqual(resp_en.headers.get("Content-Type"), "audio/mpeg")
+            self.assertEqual(mock_edge.call_count, 2)
         finally:
             server.shutdown()
             server.server_close()
