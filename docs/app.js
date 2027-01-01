@@ -80,6 +80,7 @@ const els = {
   ttsBar: document.getElementById("tts-bar"),
   ttsModeLabel: document.getElementById("tts-mode-label"),
   ttsNowPlaying: document.getElementById("tts-now-playing"),
+  ttsFull: document.getElementById("tts-full"),
   ttsSpeed: document.getElementById("tts-speed"),
   ttsPrev: document.getElementById("tts-prev"),
   ttsPause: document.getElementById("tts-pause"),
@@ -552,7 +553,9 @@ function clearSkipDebounce() {
 function advanceAfterGap() {
   if (!tts.active) return;
   if (tts.index + 1 >= tts.queue.length) {
-    saveLastReadId(null);
+    if (!tts.includeSummary) {
+      saveLastReadId(null);
+    }
     stopSpeech();
     return;
   }
@@ -666,7 +669,13 @@ async function speakCurrentIndex() {
     try {
       await speakWithLocalAt(idx, token);
       return;
-    } catch {
+    } catch (err) {
+      if (err && err.name === "NotAllowedError") {
+        tts.paused = true;
+        updateTTSUI();
+        return;
+      }
+      console.warn("Local TTS failed, checking health:", err);
       await checkLocalTTS();
     }
   }
@@ -940,6 +949,12 @@ function initEvents() {
     updateTTSUI();
   });
 
+  els.ttsFull.addEventListener("click", () => {
+    const current = tts.queue[tts.index];
+    if (!current) return;
+    openModal(current);
+    speakSingle(current);
+  });
   els.ttsSpeed.addEventListener("click", cycleSpeed);
   els.ttsPrev.addEventListener("click", prevSpeech);
   els.ttsPause.addEventListener("click", togglePauseSpeech);
