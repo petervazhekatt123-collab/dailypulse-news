@@ -280,7 +280,7 @@ def normalize_for_similarity(text: str) -> str:
     """Normalize numbers, Malayalam chillus, and trailing outlet labels."""
     s = normalize_malayalam_text(text)
     s = re.sub(r"(\d),(\d)", r"\1\2", s)
-    s = re.sub(r"(\s*[-|]\s*[^-|]{2,45})+$", "", s)
+    s = re.sub(r"(\s+[-|]\s+[^-|]{2,45})+$", "", s)
     return re.sub(r"[^\w\s]", " ", s.lower(), flags=re.UNICODE).strip()
 
 

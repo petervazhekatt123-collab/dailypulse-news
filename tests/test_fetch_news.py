@@ -239,6 +239,13 @@ class TestFetchNews(unittest.TestCase):
         self.assertEqual(cleaned, "കേരള വാർത്ത.")
         self.assertNotIn("<p>", cleaned)
 
+    def test_hyphenated_words_preserved_in_similarity(self):
+        feats = fetch_news.extract_title_features(
+            "How SIM-binding will change the way India messages", "en"
+        )
+        self.assertIn("bindi", feats["stems"])
+        self.assertIn("messa", feats["stems"])
+
     @patch("fetch_news.requests.Session.get")
     def test_fetch_feed_graceful_failure(self, mock_get):
         mock_get.side_effect = RuntimeError("Network down")

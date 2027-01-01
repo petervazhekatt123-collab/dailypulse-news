@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T13:25:30.773188+05:30",
-  "total_articles": 190,
+  "generated_at": "2027-01-01T14:32:58.121451+05:30",
+  "total_articles": 194,
   "categories": [
     {
       "id": "studies_eee",
@@ -12,13 +12,13 @@
       "id": "jobs_ca",
       "label": "Jobs & Current Affairs",
       "icon": "briefcase",
-      "count": 32
+      "count": 33
     },
     {
       "id": "local",
       "label": "Local (Nilambur & Kottayam)",
       "icon": "map-pin",
-      "count": 21
+      "count": 22
     },
     {
       "id": "kerala",
@@ -30,13 +30,13 @@
       "id": "india",
       "label": "India",
       "icon": "flag",
-      "count": 32
+      "count": 33
     },
     {
       "id": "world",
       "label": "World",
       "icon": "globe",
-      "count": 23
+      "count": 24
     },
     {
       "id": "factcheck",
@@ -46,6 +46,371 @@
     }
   ],
   "articles": [
+    {
+      "id": "6a98376addf8",
+      "title": "R Parthiban announces single-shot, single-actor film; first-look out",
+      "summary": "R Parthiban , the Tamil actor-filmmaker known for his ambitious and unconventional cinematic experiments, has announced a new film titled Audience-um Aavudaiyappanum . After helming the single-actor film Oththa Seruppu Size 7 and the single-shot film Iravin Nizhal , the director’s upcoming film is billed as a single-shot, single-actor film. The director unveiled a motion…",
+      "link": "https://www.thehindu.com/entertainment/movies/audience-um-aavudaiyappanum-r-parthiban-oththa-seruppu-size-7-iravin-nizhal/article71879607.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:58:09+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "afaded927a3e",
+      "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:56:52+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "51b9848d9d02",
+      "title": "നിലമ്പൂർ സ്വദേശി അബൂബക്കർ വാഹനാപകടത്തിൽ മരണപ്പെട്ടു",
+      "summary": "വാദിദവാസിർ: നജ്റാനിൽ നിന്ന് പുറപ്പെട്ട നിലമ്പൂർ ചോക്കാട് സ്വദേശി തെച്ചിയോടൻ അബൂബക്കർ (56 വയസ്സ്) വാഹനാപകടത്തിൽ മരണമടഞ്ഞു. വാൻ സെയിൽസുമായി ബന്ധപ്പെട്ട് നജ്റാനിൽ നിന്ന് പുറപ്പെട്ട അബൂബക്കർ ഓടിച്ചിരുന്ന വാൻ എതിരെ വന്ന ടാങ്കർ ലോറിയുമായി കൂട്ടിയിടിച്ചാണ് അപകടം ഉണ്ടായത്. നജ്റാനിൽ നിന്നും 200 കിലോമീറ്റർ അകലെയുള്ള അൽ അംദ എന്ന സ്ഥലത്ത് വച്ചായിരുന്നു അപകടം.",
+      "link": "https://www.mediaoneonline.com/gulf/saudi-arabia/nilambur-resident-aboobakar-died-in-a-car-accident-349685",
+      "source": "Media One",
+      "category": "local",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:55:47+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "0f6f3b60d4be",
+      "title": "Dog bite cases surge in Tamil Nadu; Salem district tops the list",
+      "summary": "Tamil Nadu has recorded a 26% increase in reported dog bite cases in 2026, with the number crossing 7.88 lakh as of December 27, compared with 6.25 lakh cases in 2025. The number of deaths from rabies fell from 34 last year to 29 this year. According to data from the Directorate of Public Health and Preventive Medicine, dog bite cases surged to 7,88,469 in the State as of…",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/dog-bite-cases-surge-in-tamil-nadu-salem-district-tops-the-list/article71877016.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:52:10+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "d92a9f651077",
+      "title": "അർധനഗ്നരായി മനുഷ്യ തലയോട്ടികൾ ഉപയോഗിച്ച് പൂജ; വാരണാസിയിൽ ജർമൻ ദമ്പതിമാർ അറസ്റ്റിൽ",
+      "summary": "വാരണാസി: ഗംഗാ ഘാട്ടിൽ മനുഷ്യ തലയോട്ടികൾ ഉപയോഗിച്ച് പൂജ നടത്തിയ സംഭവത്തിൽ ജർമൻ ദമ്പതിമാർ അറസ്റ്റിൽ. മനുഷ്യ തലയോട്ടികൾ അടുക്കിവെച്ച് തീ കത്തിച്ച് അർധനഗ്നരായി പൂജ നടത്തുന്ന ദൃശ്യങ്ങൾ സമൂഹമാധ്യമങ്ങളിൽ പ്രചരിച്ചതോടെയാണ് സംഭവം ശ്രദ്ധയിൽപ്പെട്ടത്. ദമ്പതികളുടെ അസ്വാഭാവിക പ്രവർത്തനങ്ങൾ ശ്രദ്ധയിൽപ്പെട്ട നാട്ടുകാരാണ് വിവരം പൊലീസിനെ അറിയിച്ചത്.",
+      "link": "https://www.twentyfournews.com/2027/01/01/german-couple-arrested-in-varanasi.html",
+      "source": "Twentyfour News (ML)",
+      "category": "kerala",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:50:32+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "327a436cccc3",
+      "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
+      "summary": "Zakeer Hussain, a native of Hyderabad who had been living and working in Melbourne for the past 20 years, drowned while on a family picnic at Carrum Beach on December 29",
+      "link": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:43:14+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "8a3ff3890fbb",
+      "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
+      "summary": "In November 2025, the International Crimes Tribunal of Bangladesh sentenced Ms. Hasina to death holding her responsible for the killing of nearly 1400 people in the crackdown of July-August 2024",
+      "link": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:41:57+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "6523fdb59acf",
+      "title": "Current Affairs Today, 1 January 2026: Important National and International News Updates",
+      "summary": "Happy New Year 2027 to all aspirants! May this year bring clarity, consistency, and success in your UPSC, State PCS, banking, and other competitive exam journeys. Here is a fresh briefing of key developments as of January 1 , 2027.",
+      "link": "https://www.educationtimes.com/learning-current-affairs-today-1-january-2026-important-national-and-international-news-updates/articleshow/137219940.cms",
+      "source": "Education Times",
+      "category": "jobs_ca",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:40:00+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "9d980d3b83e3",
+      "title": "Gautam Adani's Five Big Bets For India's Future: AI, Aircraft Manufacturing, Renewable Energy And More",
+      "summary": "",
+      "link": "https://www.ndtvprofit.com/business/gautam-adanis-five-big-bets-for-indias-future-ai-aircraft-manufacturing-renewable-energy-and-more-12537897",
+      "source": "NDTV Profit",
+      "category": "studies_eee",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:36:43+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "824d4de4f508",
+      "title": "Israeli attacks in Gaza kill 13, including two children",
+      "summary": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:36:29+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "c199a9c4b5de",
+      "title": "Three IT corridor routes to get additional Telangana RTC buses",
+      "summary": "Telangana RTC to add 31 buses on Patancheru-Airport, Miyapur-IT corridor and Bachupally-Waverock routes",
+      "link": "https://www.thehindu.com/news/cities/Hyderabad/three-it-corridor-routes-to-get-additional-telangana-rtc-buses/article71877111.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:29:34+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "b899af1d208b",
+      "title": "‘Karnan Family’: Vijay Antony teams up with ‘Ayothi’ director for his next",
+      "summary": "Said to be a film based on a true story, the film also stars Remya Nambeesan, Dravid Selvam, and Akshara Kishor",
+      "link": "https://www.thehindu.com/entertainment/movies/karnan-family-vijay-antony-ayothi-director-manthira-moorthy-remya-nambeesan-kvn-productions/article71879529.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:28:47+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "d4a68175a000",
+      "title": "NCP (SP) chief Sharad Pawar admitted to Mumbai hospital",
+      "summary": "NCP (SP) chief Sharad Pawar admitted to Mumbai’s Breach Candy Hospital for follow-up tests.",
+      "link": "https://indianexpress.com/article/india/sharad-pawar-admitted-breach-candy-hospital-mumbai-follow-up-tests-11029323/",
+      "source": "Indian Express (India)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:28:28+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "d784c55c5f56",
+      "title": "Multi storey integrated outpatient block to come up at Chengalpattu govt. medical college hospital",
+      "summary": "With several hospital departments functioning in separate buildings, requiring patients to move between blocks for consultations, investigations and specialist referrals, the State government has sanctioned ₹95.87 crore to construct a six-storey integrated outpatient block at Chengalpattu Government Medical College Hospital. The hospital is a major referral centre catering to…",
+      "link": "https://www.thehindu.com/news/cities/chennai/multi-storey-integrated-outpatient-block-to-come-up-at-chengalpattu-govt-medical-college-hospital/article71876581.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:28:19+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "1c7116387ed0",
+      "title": "2027: Looking ahead, what does the youth aspire to, and expect of themselves and society",
+      "summary": "2026 was a year when the voice of the youth found resonance. From public protests to powerful social media campaigns, they showed the nation that they are a force to reckon with. We speak to a few youngsters on their aspirations and expectations for 2027",
+      "link": "https://www.thehindu.com/society/2027-looking-ahead-what-does-the-youth-aspire-to-and-expect-of-themselves-and-society/article71872394.ece",
+      "source": "The Hindu (Kerala)",
+      "category": "kerala",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:23:59+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "5d2ee7e82358",
+      "title": "Left leaders, KUWJ condemn Union govt’s broadcast ban on Reporter TV",
+      "summary": "Opposition Leader Pinarayi Vijayan calls it a move to subjugate democracy and press freedom through force of authority and that the Centre’s action should be viewed as continuation of measures previously taken against Reporter TV by Kerala Police and ED",
+      "link": "https://www.thehindu.com/news/national/kerala/left-leaders-kuwj-condemn-union-govts-broadcast-ban-on-reporter-tv/article71879472.ece",
+      "source": "The Hindu (Kerala)",
+      "category": "kerala",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:16:57+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "62925b582574",
+      "title": "ബിഹാറിൽ മലയാളി വൈദികനെ കാണാതായ സംഭവത്തിൽ ഊർജിത അന്വേഷണം",
+      "summary": "ബിഹാറിൽ മലയാളി വൈദികനെ കാണാതായ സംഭവത്തിൽ ഊർജിത അന്വേഷണം വേണമെന്ന് കുടുംബം. കാസർഗോഡ് നെല്ലിയടുക്കം സ്വദേശിയായ ഫാദർ സിബി തോമസ് താമസിച്ചിരുന്ന സ്കൂൾ പരിസരത്തു രക്തക്കറ കണ്ടെത്തിയത് ആശങ്ക ഉയർത്തുന്നുണ്ട്. സംസ്ഥാന സർക്കാർ ഇടപെടണം എന്നാണ് കുടുംബത്തിൻറെ ആവശ്യം.",
+      "link": "https://www.twentyfournews.com/2027/01/01/intensive-investigation-underway-into-the-disappearance-of-a-malayali-priest-in-bihar.html",
+      "source": "Twentyfour News (ML)",
+      "category": "kerala",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:13:35+05:30",
+      "corroborated_by": [
+        {
+          "source": "Asianet News (Kerala - ML)",
+          "title": "ബീഹാറിൽ മലയാളി വൈദികനെ കാണാതായ സംഭവം; സ്ഥലത്ത് രക്തക്കറ, സിസിടിവി ദൃശ്യങ്ങൾ പരിശോധിച്ച് പൊലീസ്",
+          "link": "https://www.asianetnews.com/kerala-news/malayali-priest-missing-in-bihar-bloodstains-found-police-examining-cctv-footage-articleshow-8h0labg",
+          "lang": "ml"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "id": "d284701e5051",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:12:45+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "e3506dcdb660",
+      "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
+      "summary": "Jijo Kurian, an Idukki-based Capuchin priest, and his team founded the housing movement in the wake of August 2018 floods in Keralam",
+      "link": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
+      "source": "The Hindu (Kerala)",
+      "category": "kerala",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:08:51+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "72f23eb57feb",
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:07:19+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "7c770594eac1",
+      "title": "Daman MP Gives Shelter To Over 300 On New Year's Eve, Sleeps Alongside Them",
+      "summary": "The makeshift camp became one of the defining talking points in Daman.",
+      "link": "https://www.ndtv.com/india-news/daman-mp-gives-shelter-to-over-300-on-new-years-eve-sleeps-alongside-them-12537769#publisher=newsstand",
+      "source": "NDTV India",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T08:02:42+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "da5004b43647",
+      "title": "പ്രായപൂർത്തിയാകാത്ത പെൺകുട്ടിയെ പീഡിപ്പിച്ചെന്ന കേസ്; പാലക്കാട് ബിജെപി പ്രവർത്തകൻ അറസ്റ്റിൽ",
+      "summary": "പാലക്കാട്: പ്രായപൂർത്തിയാകാത്ത പെൺകുട്ടിയെ ലൈംഗികമായി ചൂഷണം ചെയ്തെന്ന പരാതിയിൽ ബിജെപി പ്രവർത്തകൻ അറസ്റ്റിൽ. യുവമോർച്ച പുതുശ്ശേരി വെസ്റ്റ് കമ്മിറ്റി അംഗവും മലയൻകാവ് സ്വദേശിയുമായ പ്രേംജിത്താണ് അറസ്റ്റിലായത്. സാമൂഹിക മാധ്യമങ്ങളിലൂടെ പരിചയപ്പെട്ട പെൺകുട്ടിയെ ലൈംഗികമായി ചൂഷണം ചെയ്തെന്നാണ് പരാതി.",
+      "link": "https://www.twentyfournews.com/2027/01/01/bjp-leader-arrest-in-palakkad.html",
+      "source": "Twentyfour News (ML)",
+      "category": "kerala",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:58:36+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "0164dca1c82c",
+      "title": "തെലങ്കാനയിലെ ഐവിഎഫ് തട്ടിപ്പ് കേസ്; രാമറാവുവിന്റെ ഭാര്യയ്ക്കെതിരെ ലുക്കൗട്ട് സർക്കുലർ",
+      "summary": "തെലങ്കാനയിലെ ഐവിഎഫ് തട്ടിപ്പ് കേസിൽ ബിആർഎസ് വർക്കിങ് പ്രസിഡന്റ് കെ.ടി. രാമറാവുവിന്റെ ഭാര്യ ശൈലിമയ്ക്കെതിരെ ലുക്കൗട്ട് സർക്കുലർ. ശൈലിമ ഉൾപ്പെടെ മൂന്ന് പേർക്കെതിരെയാണ് മൽകാജ്ഗിരി പൊലീസ് ലുക്കൗട്ട് സർക്കുലർ പുറപ്പെടുവിച്ചത്.",
+      "link": "https://www.twentyfournews.com/2027/01/01/ivf-fraud-case-in-telangana-lookout-circular-issued-against-k-t-rama-raos-wife.html",
+      "source": "Twentyfour News (ML)",
+      "category": "kerala",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:58:19+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "34560f5100fb",
+      "title": "പുതുവത്സരാഘോഷം കഴിഞ്ഞ് മടങ്ങുന്നതിനിടെ കാർ കനാലിലേക്ക് മറിഞ്ഞു; രണ്ടു യുവാക്കൾ മരിച്ചു",
+      "summary": "കോട്ടയം മോനിപ്പള്ളിയിൽ കാർ കനാലിലേക്ക് മറിഞ്ഞ് രണ്ടു യുവാക്കൾ മരിച്ചു. പുതുവത്സരാഘോഷം കഴിഞ്ഞ് മടങ്ങുകയായിരുന്നവരാണ് അപകടത്തിൽപ്പെട്ടത്.",
+      "link": "https://www.manoramanews.com/kerala/latest/2027/01/01/kottayam-car-accident-two-dies.html",
+      "source": "Manorama News",
+      "category": "local",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:56:53+05:30",
+      "corroborated_by": [
+        {
+          "source": "Samakalika Malayalam",
+          "title": "പുതുവത്സരാഘോഷം കഴിഞ്ഞ് മടങ്ങവേ കാർ കനാലിലേക്ക് മറിഞ്ഞു; കോട്ടയത്ത് രണ്ട് പേർക്ക് ദാരുണാന്ത്യം",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX205N3VxNVNFRFJURlNwTGtrX0NRbXNKVXdMemcya0IzZlRlYmxmZGZKY2dGdDg1WkxpNkJDWkQ3MDdKUGdtaF9VbU1TdFZqY0RhMHlYdGhBa0pKUWp3X0t0YlB0SVA3TEtuS1BPWFhWU1E5dlFqUEkzZFgybXV1WVZYN3c0UkpQTi1DVXFYYTRUdXBHaDJLYjRKeUpKQl9TZEFudTdaVklTLWQ2b3NOY1RKWXNCVlNBdVdrVENHa2NRVVVsLXhPeEFrMFVIRDlUT1dUYmpn0gHjAUFVX3lxTE1JN25FOHBfMFJfNzBZcy1IVFMxRFpHSnlqcFNpR20wZGpmZVo3T2NIM2ZXVjJBYjZQOXFjQkNyNnVlakRISHlyNjQxamJoejY3U3hLbDhMVXJ4NC1LejFnMVE0SUxvdEdubm45TFVVaEpUa0hoZ2R2SE13MWZYa21HZWo4TG41MjlzNTY4MkV1Z2MwQ2d3X01lZ0VUSWxMNmc5Vi13UUJFTnBUSEg2ZFd3VFpZS1VZRFQ5a2xDVjZkUHNsa1NuVzJZSmpYemgzYVY4WkZkbjc1UUViWjF1MVVLNE04?oc=5",
+          "lang": "ml"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "id": "903fa8aab2fb",
+      "title": "PM Modi To Hand Over 71,000 Appointment Letters At Rozgar Mela On January 2",
+      "summary": "The initiative reflects the government's focus on creating employment opportunities.",
+      "link": "https://www.ndtv.com/education/pm-modi-to-hand-over-71-000-appointment-letters-at-rozgar-mela-on-january-2-12537669#publisher=newsstand",
+      "source": "NDTV India",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:53:21+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "6521fb8fd943",
+      "title": "\"Unfortunate\": Row Over J&K Governor's Tirupati Visit Amid Gurez Tragedy",
+      "summary": "Manoj Sinha offered prayers to Lord Venkateswara last evening",
+      "link": "https://www.ndtv.com/india-news/gurez-avalanche-gg-sheikh-village-avalanche-unfortunate-row-over-jammu-and-kashmir-governor-manoj-sinhas-tirupati-visit-amid-gurez-tragedy-12537736#publisher=newsstand",
+      "source": "NDTV India",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:53:11+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "1afa74b39f30",
+      "title": "Mussoorie Turns Into Battleground On New Year's Eve As Tourists, Locals Clash",
+      "summary": "The police in Mussoorie has launched an investigation.",
+      "link": "https://www.ndtv.com/india-news/mussoorie-turns-into-battleground-on-new-years-eve-as-tourists-locals-clash-12537602#publisher=newsstand",
+      "source": "NDTV India",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:52:10+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
     {
       "id": "f281fec6b6f2",
       "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
@@ -86,28 +451,15 @@
       "source_count": 1
     },
     {
-      "id": "ecfcdc8d200b",
-      "title": "Sharad Pawar admitted to south Mumbai hospital for follow-up tests: Supriya Sule",
-      "summary": "Earlier, the 86-year-old former Union minister was admitted to Breach Candy Hospital on November 26 with dehydration. He was discharged after 13 days",
-      "link": "https://www.thehindu.com/news/cities/mumbai/sharad-pawar-hospitalised-mumbai-supriya-sule-updates/article71879458.ece",
-      "source": "The Hindu (National)",
+      "id": "0938dbe3a46f",
+      "title": "Opinion: Opinion | Six AI Models, 20 Stocks Each: Can Chatbots Pick Stocks That Will Make You Rich In 2027?",
+      "summary": "Where will the Nifty 50 and the Nifty 500 close on December 31, 2027? Which 20 stocks would you hold until then: five large, ten mid-sized, five small-caps?",
+      "link": "https://www.ndtv.com/opinion/six-ai-models-20-stocks-each-can-chatbots-pick-stocks-that-will-make-you-rich-in-2027-12537687#publisher=newsstand",
+      "source": "NDTV India",
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T07:41:59+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "07b850e838e5",
-      "title": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
-      "summary": "Assam Chief Minister Himanta Biswa Sarma on Friday (January 1, 2027) said President Droupadi Murmu has given her assent to the Uniform Civil Code Bill, passed by the State Assembly last year. He said the UCC will be implemented in 2027 after the State Government notifies the rules. \"The President has approved the UCC Bill.",
-      "link": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T07:40:07+05:30",
+      "published_at": "2027-01-01T07:39:20+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -116,8 +468,8 @@
       "title": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
       "summary": "The action followed a complaint and legal petition filed by Kitex Group Managing Director and Twenty20 leader Sabu M. Jacob alleging unauthorised licence transfers",
       "link": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
+      "source": "The Hindu (Kerala)",
+      "category": "kerala",
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T07:39:14+05:30",
@@ -125,41 +477,15 @@
       "source_count": 1
     },
     {
-      "id": "73756d1cd5fe",
-      "title": "Forest Department staff injured in elephant attack in Kodagu district",
-      "summary": "He was part of a team that was driving away a herd of elephants from a coffee plantation on December 31 evening",
-      "link": "https://www.thehindu.com/news/national/karnataka/forest-department-staff-injured-in-elephant-attack-in-kodagu-district/article71879283.ece",
-      "source": "The Hindu (National)",
+      "id": "2908e1f6f547",
+      "title": "'Rename Delhi As Indraprastha': BJP MP Writes To Chief Minister Rekha Gupta",
+      "summary": "The MP claimed that Indraprastha was deeply associated with India's ancient civilisation.",
+      "link": "https://www.ndtv.com/india-news/rename-delhi-as-indraprastha-bjp-mp-writes-to-chief-minister-rekha-gupta-12537598#publisher=newsstand",
+      "source": "NDTV India",
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T07:38:53+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "cc8316765c52",
-      "title": "Government notifies Telecommunications (Television, Radio and Associated Services) Rules, 2026",
-      "summary": "The scope includes television channels, teleport, DTH, HITS, IPTV, News Agency for television, private radio and community radio",
-      "link": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T07:36:13+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "feeb82f26818",
-      "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
-      "summary": "At least 26 others are reported missing; avalanche warnings have been issued for 12 J&K districts",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T07:35:53+05:30",
+      "published_at": "2027-01-01T07:37:12+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -190,15 +516,15 @@
       "source_count": 1
     },
     {
-      "id": "42186fbf0de5",
-      "title": "Devotees throng Vizianagaram temples on New Year’s Day 2027 to offer special prayers",
-      "summary": "Sri Kanyaka Parameswari temple offered prayers to Goddess Godadevi in its month-long festival, which ends on Bhogi on January 14",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/devotees-throng-vizianagaram-temples-on-new-years-day-2027-to-offer-special-prayers/article71878927.ece",
-      "source": "The Hindu (National)",
+      "id": "d6e53acbe730",
+      "title": "Karnataka 2nd PUC Practical Exams From January 27: Check Important Guidelines",
+      "summary": "The Karnataka 2nd PUC practical examination will be conducted from January 27 to February 17, 2027.",
+      "link": "https://www.ndtv.com/education/karnataka-2nd-puc-practical-exams-from-january-27-check-important-guidelines-12537684#publisher=newsstand",
+      "source": "NDTV India",
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T07:33:12+05:30",
+      "published_at": "2027-01-01T07:28:44+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -212,6 +538,32 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T07:25:20+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "d0a5fce811ec",
+      "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
+      "summary": "A significant number of Keralites are affected by lifestyle diseases. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
+      "link": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
+      "source": "The Hindu (Kerala)",
+      "category": "kerala",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:23:11+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "6bfb88b72526",
+      "title": "Toddler Left In Locked Car As Parents Visit Lucknow Fair, Rescued By Locals",
+      "summary": "Following the incident, they began looking for the baby's parents.",
+      "link": "https://www.ndtv.com/india-news/toddler-left-in-locked-car-as-parents-visit-lucknow-fair-rescued-by-locals-12537615#publisher=newsstand",
+      "source": "NDTV India",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:21:48+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -359,19 +711,6 @@
       "source_count": 1
     },
     {
-      "id": "41558548d63e",
-      "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-      "summary": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T07:04:16+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "bbd1d57a2b76",
       "title": "കോൺ​ഗ്രസിലെ പോര്; സതീശന് തിരിച്ചടി, ഹൈക്കമാൻ്റ് ഏകോപനസമിതിയിൽ മാറ്റമുണ്ടാകില്ലെന്ന് സൂചന",
       "summary": "സർക്കാർ പാർട്ടി ഏകോപന സമിതി രൂപീകരണത്തിൽ അതൃപ്തി അറിയിച്ചെങ്കിലും മാറ്റമില്ലെന്ന കർശന നിലപാടിലാണ് എഐസിസി. ഈ മാസം 15-നകം സമിതി യോഗം ചേരണമെന്ന് കെ.സി. വേണുഗോപാൽ നിർദ്ദേശം നൽകി.",
@@ -394,71 +733,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T07:02:34+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "dae164bff2a8",
-      "title": "\"Even Army Did Not Know Exact Situation\": Omar Abdullah On Avalanche Rescue Op Delay",
-      "summary": "Rescue ops are currently underway after an avalanche struck the Gurez Valley",
-      "link": "https://www.ndtv.com/india-news/gurez-valley-avalanche-omar-abdullah-on-avalanche-op-delay-even-army-did-not-know-exact-situation-12537536#publisher=newsstand",
-      "source": "NDTV India",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T07:02:07+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "457d531e0c5e",
-      "title": "Setback For AAP, Another Declared Nominee Quits Party Ahead Of Punjab Polls",
-      "summary": "Garhi's announcement came hours after he met Chief Minister Bhagwant Mann's media adviser",
-      "link": "https://www.ndtv.com/india-news/setback-for-aap-another-declared-nominee-jasvir-singh-garhi-quits-party-ahead-of-punjab-polls-12537444#publisher=newsstand",
-      "source": "NDTV India",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:57:43+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "f325d628da90",
-      "title": "Himanta Sarma's 'Aurangzeb' Jibe At Akhilesh Yadav, His Party Hits Back",
-      "summary": "Himanta Biswa Sarma and Akhilesh Yadav",
-      "link": "https://www.ndtv.com/india-news/up-elections-2027-himanta-biswa-sarmas-aurangzeb-jibe-at-akhilesh-yadav-his-party-sp-hits-back-12537575#publisher=newsstand",
-      "source": "NDTV India",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:55:24+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "6a343808c1ac",
-      "title": "ശബരിമലയിൽ മാലയൂരിയ ഭക്തരുടെ ശാപം യുഡിഎഫിന് ഉണ്ടാകും, മുൻ ഗവണ്മെന്റ് ചെയ്ത കാര്യങ്ങളിൽ നിന്നും പാഠം ഉൾക്കൊള്ളണം: ഇ പി ജയരാജൻ",
-      "summary": "കണ്ണൂർ: ശബരിമലയിൽ മാലയൂരിയ ഭക്തരുടെ ശാപം യുഡിഎഫിനുണ്ടാകുമെന്ന് എൽഡിഎഫ് കൺവീനർ ഇ.പി. ശബരിമല വിഷയത്തിൽ മുൻ സർക്കാർ ചെയ്ത കാര്യങ്ങളിൽ നിന്ന് പാഠം ഉൾക്കൊള്ളണമെന്നും അദ്ദേഹം പറഞ്ഞു. കേരളത്തിന്റെ വളർച്ചയിൽ ശബരിമലയ്ക്കുള്ള പ്രാധാന്യം മനസിലാക്കി പ്രവർത്തിക്കണം.",
-      "link": "https://www.twentyfournews.com/2027/01/01/e-p-jayarajan-against-udf-govt-sabrimala-issue.html",
-      "source": "Twentyfour News (ML)",
-      "category": "kerala",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:54:36+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "6baec5e83a8f",
-      "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-      "summary": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs in renewed protests against plans to bring the group’s weapons under state control. Demonstrators set tyres alight and fired fireworks as clashes erupted on New Year’s Eve.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:48:22+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -489,19 +763,6 @@
       "source_count": 1
     },
     {
-      "id": "e195c1df10c4",
-      "title": "ലക്ഷദ്വീപിലെ ഇറക്കുമതി നിയന്ത്രണത്തിൽ ആളിക്കത്തി പ്രതിഷേധം; അഗത്തിയിൽ 12 മണിക്കൂർ നിസ്സഹകരണ സമരം",
-      "summary": "കവരത്തി: ലക്ഷദ്വീപിൽ പ്രതിഷേധം ആളിക്കത്തുന്നു. അവശ്യസാധനങ്ങളുടെ ക്ഷാമവും യാത്രാ പ്രതിസന്ധിയും രൂക്ഷമായതോടെ ജനജീവിതം പ്രതിസന്ധിയിലായി. അഗത്തി ദ്വീപിൽ ജനകീയ സമരസമിതി ആഹ്വാനം ചെയ്ത 12 മണിക്കൂർ നിസ്സഹകരണ സമരം തുടരുകയാണ്.",
-      "link": "https://www.twentyfournews.com/2027/01/01/protest-against-import-restrictions-in-lakshadweep-12-hour-non-cooperation-strike-in-agatti.html",
-      "source": "Twentyfour News (ML)",
-      "category": "kerala",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:45:29+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "06d499730b76",
       "title": "വിനോദിനിക്ക് സഹായം നിലയ്ക്കില്ല; ഇടപെട്ട് മന്ത്രി ബിന്ദു കൃഷ്ണ; നാലായിരം രൂപ പഠനസഹായം കിട്ടും",
       "summary": "ചികിത്സാപിഴവിനെ തുടർന്ന് കൈ മുറിച്ചുമാറ്റേണ്ടി വന്ന വിനോദിനിക്ക് ആറ് മാസമായി സഹായം കിട്ടുന്നില്ല. മന്ത്രിയുടെ ഓഫീസുമായി ബന്ധപ്പെട്ടിട്ടും നടപടി ഉണ്ടായില്ലെന്ന് കുടുംബം. വാർത്ത പുറത്ത് വന്നതിന് പിന്നാലെയാണ് മന്ത്രി ബിന്ദു കൃഷ്ണ ഇടപെട്ടത്",
@@ -528,22 +789,16 @@
       "source_count": 1
     },
     {
-      "id": "f46b2f5cb066",
-      "title": "എൻഎസ്എസിനെ ഒറ്റപ്പെടുത്തുന്നതിൽ രാഷ്ട്രീയ പാർട്ടികൾക്കും പങ്കുണ്ട്; ലക്ഷ്യം എല്ലാവർക്കും അറിയാം: ജി. സുകുമാരൻ നായർ",
-      "summary": "കോട്ടയം: എൻഎസ്എസിനെ ഒറ്റപ്പെടുത്തുന്നതിൽ രാഷ്ട്രീയ പാർട്ടികൾക്കും പങ്കുണ്ടെന്ന് എൻഎസ്എസ് ജനറൽ സെക്രട്ടറി ജി. മറ്റ് സമുദായങ്ങളെ ഒപ്പം നിർത്താൻ രാഷ്ട്രീയ പാർട്ടികൾ വാരിക്കോരി നൽകുകയാണെന്നും അദ്ദേഹം വിമർശിച്ചു. എന്തെങ്കിലും ആനുകൂല്യം നൽകിയാൽ തങ്ങളുടെ കൂടെ വരുമെന്ന ധാരണയാണ് സർക്കാരിനുള്ളതെന്നും എല്ലാ രാഷ്ട്രീയ പാർട്ടികളും സമുദായങ്ങളുടെ പുറകെ നടക്കുകയാണെന്നും അദ്ദേഹം പറഞ്ഞു.",
-      "link": "https://www.twentyfournews.com/2027/01/01/g-sukumaran-nair-about-nss.html",
-      "source": "Twentyfour News (ML)",
+      "id": "a6af23640825",
+      "title": "എൻഎസ്എസിനെ ദ്രോഹിക്കുന്നത് നായന്മാർ തന്നെ, ഒറ്റപ്പെടുത്തുന്നതിൽ എല്ലാ രാഷ്ട്രീയ പാർട്ടികൾക്കും പങ്ക്; സുകുമാരൻ നായർ",
+      "summary": "എൻഎസ്എസിനെ തകർക്കാൻ ശ്രമിക്കുന്നത് സ്വന്തം സമുദായത്തിലെ ചിലർ തന്നെയാണെന്ന് ജനറൽ സെക്രട്ടറി ജി. രാഷ്ട്രീയ പാർട്ടികൾ മുന്നോക്ക വോട്ടുകൾ അവഗണിക്കുകയാണെന്നും എൻഎസ്എസിനെതിരെയുള്ള കുപ്രചാരണങ്ങൾ വിജയിക്കില്ലെന്നും മന്നം ജയന്തി സമ്മേളനത്തിൽ അദ്ദേഹം പറഞ്ഞു.",
+      "link": "https://www.asianetnews.com/kerala-news/sukumaran-nair-says-all-political-parties-against-nss-articleshow-86zoc1f",
+      "source": "Asianet News (Kerala - ML)",
       "category": "kerala",
       "lang": "ml",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:35:39+05:30",
+      "published_at": "2027-01-01T06:21:50+05:30",
       "corroborated_by": [
-        {
-          "source": "Asianet News (Kerala - ML)",
-          "title": "എൻഎസ്എസിനെ ദ്രോഹിക്കുന്നത് നായന്മാർ തന്നെ, ഒറ്റപ്പെടുത്തുന്നതിൽ എല്ലാ രാഷ്ട്രീയ പാർട്ടികൾക്കും പങ്ക്; സുകുമാരൻ നായർ",
-          "link": "https://www.asianetnews.com/kerala-news/sukumaran-nair-says-all-political-parties-against-nss-articleshow-86zoc1f",
-          "lang": "ml"
-        },
         {
           "source": "Asianet News (India - ML)",
           "title": "malayalam news live: എൻഎസ്എസിനെ ദ്രോഹിക്കുന്നത് നായന്മാർ തന്നെ, ഒറ്റപ്പെടുത്തുന്നതിൽ എല്ലാ രാഷ്ട്രീയ പാർട്ടികൾക്കും പങ്ക്; സുകുമാരൻ നായർ",
@@ -551,59 +806,7 @@
           "lang": "ml"
         }
       ],
-      "source_count": 3
-    },
-    {
-      "id": "56d34e6167b6",
-      "title": "കൃഷ്ണരാജിന്റെ ധൈര്യം എന്താണെന്ന് അറിയണം, പലരുടെയും അപ്രീതി ഉണ്ടാകുമെങ്കിലും നിയമ പോരാട്ടം തുടരും; വി.ആർ. അനൂപ്",
-      "summary": "തിരുവനന്തപുരം: തീവ്രസംഘപരിവാർ അനുകൂലിയായ അഭിഭാഷകൻ ആർ കൃഷ്ണരാജിന്റെ ഭീഷണിയിൽ തന്റെ കുടുംബത്തിന് സംരക്ഷണം വേണമെന്ന് കെ പി സി സി വക്താവ് വി ആർ അനൂപ്. കൃഷ്ണരാജിന്റെ ധൈര്യം എന്തെന്ന് അറിയാം. വർഷങ്ങളായി നടത്തുന്ന വിദ്വേഷ പരാമർശങ്ങൾക്കും ഭീഷണികൾക്കും എതിരെ ഞാൻ പ്രതികരിച്ചതുകൊണ്ടാണ് വ്യക്തിപരമായ ഭീഷണിയുമായി കൃഷ്ണരാജ് വന്നത്.",
-      "link": "https://www.twentyfournews.com/2027/01/01/threats-from-r-krishnaraj-v-r-anoop-reaction.html",
-      "source": "Twentyfour News (ML)",
-      "category": "kerala",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:22:52+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "dcbf5c5f61ca",
-      "title": "Amrit Bharat Express Explained: Features, Fares And Passenger Response",
-      "summary": "More Amrit Bharat trains are expected to be launched soon.",
-      "link": "https://www.ndtv.com/india-news/amrit-bharat-express-explained-features-fares-and-passenger-response-12537463#publisher=newsstand",
-      "source": "NDTV India",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:17:53+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "1ad2a95e14c4",
-      "title": "Voluntary Carbon Markets",
-      "summary": "Voluntary carbon markets allow companies, institutions and individuals to buy carbon credits to support climate action beyond their legal obligations. A credit generally represents one metric tonne of carbon dioxide equivalent (CO₂e) reduced or removed through an activity assessed under a crediting programme. Whether a purchase produces an additional climate benefit depends…",
-      "link": "https://www.gktoday.in/voluntary-carbon-markets/",
-      "source": "GK Today",
-      "category": "jobs_ca",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:16:04+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "2cb37c4fff23",
-      "title": "A Tiny Nuclear Start-up Ignites India's Giant Thorium Dream",
-      "summary": "Commercial thorium electricity generation remains largely unrealised.",
-      "link": "https://www.ndtv.com/india-news/a-tiny-nuclear-start-up-ignites-indias-giant-thorium-dream-12537464#publisher=newsstand",
-      "source": "NDTV India",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:15:39+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "685678250004",
@@ -619,28 +822,15 @@
       "source_count": 1
     },
     {
-      "id": "0af2892c3606",
-      "title": "Look Out Circular Against KTR's Wife In Telangana Human Egg Racket Case",
-      "summary": "Surya Kiran and Gopikrishna are the other two individuals named in the alerts.",
-      "link": "https://www.ndtv.com/india-news/look-out-circular-against-ktrs-wife-kalvakuntla-shailima-in-telangana-human-egg-racket-case-12537452#publisher=newsstand",
-      "source": "NDTV India",
-      "category": "india",
+      "id": "6c890d60f86e",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (World)",
+      "category": "world",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:12:40+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "e3506dcdb660",
-      "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
-      "summary": "Jijo Kurian, an Idukki-based Capuchin priest, and his team founded the housing movement in the wake of August 2018 floods in Keralam",
-      "link": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece",
-      "source": "The Hindu (Kerala)",
-      "category": "kerala",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:11:32+05:30",
+      "published_at": "2027-01-01T06:13:43+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -658,19 +848,6 @@
       "source_count": 1
     },
     {
-      "id": "3a67cbdf615f",
-      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-      "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-      "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:02:08+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "db642decaade",
       "title": "DIY E-Paper Clamshell Typer",
       "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built.",
@@ -680,45 +857,6 @@
       "lang": "en",
       "trust_tier": "academic",
       "published_at": "2027-01-01T06:00:44+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "817e038912f8",
-      "title": "SIM-Binding Comes Into Effect: What WhatsApp, Telegram Users Must Know",
-      "summary": "The SIM binding rules came into effect from today, January 1, 2027",
-      "link": "https://www.ndtv.com/india-news/sim-binding-comes-into-effect-what-whatsapp-telegram-users-must-know-12537325#publisher=newsstand",
-      "source": "NDTV India",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:54:13+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "ee6857a09efc",
-      "title": "കലാകുടുംബത്തിന്റെ പിന്തുണയിൽ ചിൽസ്വരൂപരാജ്; കലോത്സവ മിമിക്രി വേദിയിലേക്ക്",
-      "summary": "മത്സരാർഥി ഒരാൾ മാത്രമാണെങ്കിലും ഒരു കലാകുടുംബം ഒന്നാകെ സംസ്ഥാന സ്കൂൾ കലോത്സവത്തിനായി തയാറെടുക്കുകയാണ്. കോട്ടയം പുതുപ്പള്ളി ബോയ്സ് സ്കൂളിലെ പത്താം",
-      "link": "https://www.manoramanews.com/kerala/spotlight/2027/01/01/kottayam-chilsarooparaj-kalolsavam-mimicry-artistic-family.html",
-      "source": "മനോരമ ന്യൂസ്",
-      "category": "local",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:51:32+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "003415551b95",
-      "title": "ബീഹാറിൽ മലയാളി വൈദികനെ കാണാതായ സംഭവം; സ്ഥലത്ത് രക്തക്കറ, സിസിടിവി ദൃശ്യങ്ങൾ പരിശോധിച്ച് പൊലീസ്",
-      "summary": "ബീഹാറിൽ മലയാളി വൈദികനെ കാണാതായ സംഭവത്തിൽ പൊലീസ് അന്വേഷണം തുടരുന്നു. അന്വേഷണത്തിൻ്റെ ഭാ​ഗമായി പൊലീസ് സിസിടിവി ദൃശ്യങ്ങൾ ശേഖരിച്ചു. സ്ഥലത്ത് രക്തക്കറ കണ്ടെത്തിയിരുന്നു",
-      "link": "https://www.asianetnews.com/kerala-news/malayali-priest-missing-in-bihar-bloodstains-found-police-examining-cctv-footage-articleshow-8h0labg",
-      "source": "Asianet News (Kerala - ML)",
-      "category": "kerala",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:50:28+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -736,19 +874,6 @@
       "source_count": 1
     },
     {
-      "id": "5b538798626e",
-      "title": "\"Worry For Gurez\": Omar Abdullah's Old Interview Resurfaces After Avalanche",
-      "summary": "(Right) Avalanche in Gurez",
-      "link": "https://www.ndtv.com/india-news/kashmir-avalanche-worry-for-gurez-omar-abdullahs-old-interview-resurfaces-after-avalanche-12537375#publisher=newsstand",
-      "source": "NDTV India",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:43:18+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "f5caa31d8bf4",
       "title": "Month before avalanche, protest at ill-fated Gurez village had warned of danger",
       "summary": "The villagers had staged the protest demanding construction of protective embankments to divert avalanches away from their homes",
@@ -760,26 +885,6 @@
       "published_at": "2027-01-01T05:37:09+05:30",
       "corroborated_by": [],
       "source_count": 1
-    },
-    {
-      "id": "35dee4208a1c",
-      "title": "Two men killed after car plunges into canal in Kottayam",
-      "summary": "Kottayam (Keralam) | Two men were killed after the car in which they were travelling after New Year celebrations plunged into a canal here in the early hours of",
-      "link": "https://english.metrovaartha.com/news/kerala/two-men-killed-after-car-plunges-into-canal-in-kottayam",
-      "source": "Metro Vaartha",
-      "category": "local",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:30:34+05:30",
-      "corroborated_by": [
-        {
-          "source": "Mathrubhumi English",
-          "title": "New Year’s Day tragedy: Two killed as car plunges into canal in Kottayam",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkUyajlBblkyaHZBbVNFRjFhTFZIdkpjN21CZFVuVXRqcXYwaVBzWVpkeDdKNHNZbDBoY3RfejVjWmZHZ0VzTjloWXRfT0JINTRTODdtZGZEODlLelNRR1FHX0JYZmpZc0hIODBRRWpLQUFhVUZLMkhTTWxTTXpyWk01SVJIYjFJXzFrdW5DTmwzTjhHWFRTaUF2Y1JFNzJZd1VKY3RMNHNHZU8zUDNLMUxMVDNRRDBjRE15bWM2cnDSAcYBQVVfeXFMTVdXaDhjOTU4alNmZURTYS1IMXJLOGN6cmt3WXVVa1VOeXdJMUhRWUhKS2tFNTByUHpJTHVkNEJqQzllbVFPemk0Wm5jeUVsZDJoQ0lROE9wZ0g3bmNSU3d2YllQczc1UW9iUWJoblBwM3FoaXltQzA1QW1qakkxbHYzSGF6ZDJvakZaRWJQeGl0aDFqRy1wRmFkNHRBSlBkX0pMYTRrbXpZdkpiSnotNkVldXFRMVJXcDJ0bzRvbHUxUG56NFdR?oc=5",
-          "lang": "en"
-        }
-      ],
-      "source_count": 2
     },
     {
       "id": "9fabc0b5bd6f",
@@ -823,13 +928,26 @@
     {
       "id": "ef2c5298bf2d",
       "title": "China vows countermeasures over US law banning Chinese cars",
-      "summary": "China vows countermeasures over US law banning Chinese cars Reuters Why has the US banned Chinese cars? BBC China vows countermeasures over U.S. law banning Chinese cars The Hindu Trump signs law banning Chinese cars from US for 15 years CNN China voices opposition to US vehicle security act, vows response CGTN",
+      "summary": "China vows countermeasures over US law banning Chinese cars Reuters Why has the US banned Chinese cars? BBC China voices opposition to US vehicle security act, vows response CGTN Trump signs law banning Chinese cars from US for 15 years CNN China vows countermeasures over U.S. law banning Chinese cars The Hindu",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
       "source": "Reuters",
       "category": "world",
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T05:07:29+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "12208ddb8e6b",
+      "title": "New Year’s Day tragedy: Two killed as car plunges into canal in Kottayam",
+      "summary": "Two men died in Kottayam after their car plunged into a canal on the Komakki-Cherumthadam road early on New Year's Day. Monippally (Kottayam): Two men died after a car plunged into a canal along the Kallidukki-Cherumthadam route. The deceased have been identified as Martin Thomas (37) of Mundiyanippuram house in Kuryanad, and Sojan Thomas (38) of Kannanthanam House in…",
+      "link": "https://english.mathrubhumi.com/news/kerala/new-years-day-tragedy-two-killed-as-car-plunges-into-canal-in-kottayam-lcht1wdw",
+      "source": "Mathrubhumi English",
+      "category": "local",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T04:56:44+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -912,19 +1030,6 @@
       "source_count": 1
     },
     {
-      "id": "d109f506dba6",
-      "title": "Major fire breaks out at three-storey building in Kochi; firefighter injured",
-      "summary": "A major fire broke out at a three-storey commercial building at Puthiya Road in Thammanam, near Vyttila, Kochi, Keralam, early on Monday (January 1, 2027). The blaze gutted a car and two two-wheelers parked near the building. A fireman was injured while trying to douse the blaze and was admitted to a nearby private hospital.",
-      "link": "https://www.thehindu.com/news/national/kerala/major-fire-breaks-out-at-three-storey-building-in-kochi-firefighter-injured/article71878990.ece",
-      "source": "The Hindu (Kerala)",
-      "category": "kerala",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T04:19:13+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "eb74e1323984",
       "title": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
       "summary": "The scandal led to a $5 billion fine against the company, imposed in 2019 by the Federal Trade Commission, the U.S. consumer protection agency",
@@ -964,6 +1069,19 @@
       "source_count": 1
     },
     {
+      "id": "533d8e3f6233",
+      "title": "One Killed, Another Critical in Lake Town Road Accident on First Day of New Year",
+      "summary": "Kolkata, 01 January (H.S.): One person was killed and another occupant of the vehicle was injured in a road accident in Kolkata''s Lake Town area on Friday morning, the first day of the New Year. The accident occurred around 6 am on VIP Road in fro",
+      "link": "https://english.hindusthansamachar.in/Encyc/2027/1/1/One-Killed-Another-Critical-i.php",
+      "source": "Hindusthan Samachar English",
+      "category": "studies_eee",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T04:11:32+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "c9ff79ecb488",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
@@ -990,6 +1108,19 @@
       "source_count": 1
     },
     {
+      "id": "44c6577a1dda",
+      "title": "India’s Extended Neighbourhood",
+      "summary": "India’s extended neighbourhood is a foreign policy expression for regions beyond its immediate neighbours that have close economic, strategic and historical links with India. It commonly includes Southeast Asia, Central Asia, West Asia and the wider Indian Ocean region. Its geographical scope varies with the issue under discussion, from access to energy supplies to the…",
+      "link": "https://www.gktoday.in/indias-extended-neighbourhood/",
+      "source": "GK Today",
+      "category": "jobs_ca",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T04:02:27+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "f155afce0c2a",
       "title": "Two Indian seafarers missing after oil tanker attacked near Strait of Hormuz",
       "summary": "Two Indian seafarers are missing after an attack on Liberia-flagged oil tanker MT Al Faya in the Strait of Hormuz.",
@@ -999,19 +1130,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T03:51:54+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "a6d7caf42cdf",
-      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-      "summary": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes Al Jazeera Key points from North Korean leader Kim Jong Un's year-end policy speech Reuters North Korea's Kim calls US action against Cuba 'barbaric', keeps door open to Trump Telegraph India Kim Signals Goodwill to Trump and Total Rejection of South Korea The Diplomat – Asia-Pacific Current Affairs…",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWExBQXlwNXk1eTRQOVUzUk14VkRLTDBzRmtEaGhMMDBnaHExLUJ0WUxyWWtyVXNPTGtsaGNQMlpLa2FBeFdzS1pmR0dQOEgzRzdoejcxOUEyRS11MkZCSGVOaXF4M1BKb0xvT3FsN1NpMGVvMDhYTVd5VnpEbEUyMXdCLTNubWR6OTJBTjdZU09LUUhQNDhCd1M0RFFxUWdGY01VX0V2My0zU3Zrb2phZDZn0gG3AUFVX3lxTE1zSVhrT24xYnUwTWtaOFNLM1VCNzdzNkV1bGY0TlZOa3E0Z1B4U0dtNTMwdGFvbGcwN1JFLVJaWHg5UUxZcm03cDNiUVZRMGRkcTlRdWNyYnM4TFcwVUdBUkZ4R3U4cjViOHNrcXlwa3lfVEVwaDV1VGh6bUNsQXg0LTFyREJPeVNMbFptNXBHTHNWamYwakN1TFR4OEMtNkgxZkYyUXVPb2ctemg0VXFQcFV1XzBCOA?oc=5",
-      "source": "Al Jazeera",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T03:14:09+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1042,6 +1160,32 @@
       "source_count": 1
     },
     {
+      "id": "dfd9c4b453e3",
+      "title": "പുതുവർഷത്തിലും ഇന്ധന സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി; പുതിയ നിരക്കുകൾ ഇതാ",
+      "summary": "തിരുവനന്തപുരം: പുതുവർഷത്തിലും വൈദ്യുതി ഉപഭോക്താക്കൾക്ക് ഇന്ധന സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി. ജനുവരിയിലെ ഇന്ധന സർചാർജ് നിരക്കുകളാണ് കെഎസ",
+      "link": "https://www.samakalikamalayalam.com/news/kerala/kseb-announces-fuel-surcharge-rates-for-the-new-year-here-are-the-new-rates",
+      "source": "Samakalika Malayalam",
+      "category": "studies_eee",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T02:36:46+05:30",
+      "corroborated_by": [
+        {
+          "source": "Malabar News",
+          "title": "പുതുവർഷത്തിലും വൈദ്യുതി ബിൽ കൂടും; സർചാർജ് ഈടാക്കുമെന്ന് കെഎസ്ഇബി",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Kb0FwZkp2S1ZCX0ZqbWRqTm5QdkVoNXltMEdsMjh0TERicFpiN294TTJnYzN1cDY4Y091VWhGTDlCT0wya003NmlkQXR0Z2xWZ004MTVGWDBJZ3pE?oc=5",
+          "lang": "ml"
+        },
+        {
+          "source": "Vachakam News",
+          "title": "ജനുവരിയിലെ ഇന്ധന സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xajhkOU9iZTFRQnJwVjB0UG1VaFI3bjMzY29UYnVUUER2czZiWkg2Ym91N19tREhuQW5nN1ZrU1g2M2hLMDdnTDFmSU5mdzB6alpwYk8xYjVlRVViTFpTRw?oc=5",
+          "lang": "ml"
+        }
+      ],
+      "source_count": 3
+    },
+    {
       "id": "71addcd38d49",
       "title": "India should focus on mature-node chips before moving to 2-3 nm technology: IESA chief",
       "summary": "He said mature-node technologies, including 28 nm and above, address a substantial share of global semiconductor requirements and are already the focus of manufacturing efforts by Tata and other entities in India. Advanced nodes such as 2 nm and 3 nm, meanwhile, remain accessible to only a handful of global players and will take time to develop in India.",
@@ -1051,19 +1195,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T02:24:25+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "1c3e17cabcd8",
-      "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
-      "summary": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate NDTV Trump raises US auto tariffs on Canada in trade war escalation BBC Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war The Guardian US raises tariff on Canadian autos, intensifying trade war Reuters Globe at a glance: From New Year celebrations to Trump’s tariff hike…",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaNIBrAFBVV95cUxQUXlDdmplZlR3M1U2SHNoekprd0lzMnlWOUdWNDk4dFZTeWgwWUJldDdBbzVKcDhrdmtjY0RubU5WUmlmOURwcHZoN0kzNG1Lemt5NnlSQmdIR0J1c1hFLUhyOGd5ZXhESmt2cjNwTkstM3dXbXo1bmhsSTUzV2p6SVQ0NG12SVV1cm1oNE4waXFadGp5WEhiUkdqMy1ISDdvYzZqYlBmMEJpZmFO?oc=5",
-      "source": "NDTV",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T02:17:00+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1107,15 +1238,15 @@
       "source_count": 1
     },
     {
-      "id": "7327d3a82e6b",
-      "title": "Two days of unrest, gunfire and a prison exodus: Trouble at Madurai Central Jail",
-      "summary": "Dispute over hospital treatment escalates into two days of violence, leaving two inmates injured in firing; at least 50 prisoners to be shifted to other jails amid suspected caste tensions",
-      "link": "https://indianexpress.com/article/india/tamil-nadu-madurai-central-jail-violence-11028815/",
-      "source": "Indian Express (India)",
-      "category": "india",
+      "id": "aa133f68fa04",
+      "title": "Red Scare again? Trump invokes 72-year-old law to hunt down ‘communist’ groups, targets Cuba links",
+      "summary": "Trump invokes 72-year-old law to hunt down ‘communist’ groups, targets Cuba links The Times of India Trump triggers Cold War-era anti-communist law to target ties to Cuba Al Jazeera Trump urges federal probes using Cold War-era law that outlawed Communist Party The Hindu Trump seeks use of 1950s anti-communist law to target supporters of Cuban government The Guardian Trump…",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYW1xOXpHYVh3ZDRqdzl4YklrM2RUR3U1czhnX2JWcjlFUnNHcG4xcERJaElpck9hVWlmNHlCamZXZFNCSXZ2UkxIeGdvaXlyRnNXX1djTTJuYVRqdDk1T3VpeUNzVmlVQXpNUEN3a3I0OVlNTnBhM1htWVFlTm5wQVZPblpTV2RlQ19nQzZNUXJpOUNjTUhqNUw2MXgtZGlaV3BXVkk4VUF4bmZOVFZQc3RPYnVyZ3hlTVlCekFMNUpCVURhMlN1dkFxLUEwV251M2ZfcTQyZDM0cjloNUxubGFnY0N1X013NG5tY3htakIta2FfbHZ4ag?oc=5",
+      "source": "The Times of India",
+      "category": "world",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T01:46:45+05:30",
+      "published_at": "2027-01-01T01:43:00+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1129,19 +1260,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T01:42:58+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "d0a5fce811ec",
-      "title": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
-      "summary": "A significant number of Keralites are affected by lifestyle diseases. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
-      "link": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
-      "source": "The Hindu (Kerala)",
-      "category": "kerala",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T01:42:33+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1302,6 +1420,19 @@
       "source_count": 1
     },
     {
+      "id": "d4595805e8c4",
+      "title": "Bangladesh PM Tarique Rahman sends New Year gifts to PM Modi, 5 other SAARC leaders",
+      "summary": "Bangladesh PM Tarique Rahman sends New Year gifts to PM Modi, 5 other SAARC leaders India Today Bangladesh PM Tarique Rahman sends New Year gifts to SAARC leaders, including PM Modi DD News Amid Strain, Bangladesh PM Gifts Modi a Jamdani Kurta TheWire.in 'Diplomatic courtesy': Bangladesh PM Rahman sends New Year gifts to PM Modi, five SAARC leaders The New Indian Express 2027…",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc2hCc0U0dFdxeWdLVWk1Y1U1RFpkeV9uWUMtZWJrY1hOT0xQQ1hMaTRZcTJDa3JoZFhlNW1VZENrT0U3NlJ3bTBLN0lyNVpGdUxSd3pSTGtYSFlSQnpOdXJIU2FpWF9kQ0Qwc0VabThXTnl3bHEtUFhLX05mR2syWHYwYl8tOFVDQ1phOFQ0OHhmMjB6VDVrQjdhUEdXWVk0MjJYbkhkdjJMcGs1MWJkb0hlQTFMLWZtTFFnOXROSW41TDB5OWtlV1dmN2Y0TkFFR01iM1NpaFZRUDIxdjY0SEtidnBmQdIB6wFBVV95cUxNSkJ0S19ob1hDbG5LQUQzMk1sR01zRFNGaEMyNmtJdk1RVGRTWWMtQTVXZDF5ZzdnTUROMk9tUHVxUlRoYVF4S1lidi1PTVN0eVdRY2VOUUdLWTI3bXRrcWRreHRVcV9ETEoyU1liRFhCS185ZlJQUjRvYko3VC1QMlQ1ak5iUmpFVlhVTGdLbjYtLWZodU5RVmZqX0lESDFCazJHcC1FLU5Ma0NwSHM1czlfU082dldsbk51MDJDcHczcGNfNnZhZGlyYnc2OGVzTDd4WGxpdWNHVUlNTF9HVk52em9WZlJLcWw0?oc=5",
+      "source": "India Today",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T20:52:44+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "3c12fa78bbe6",
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
@@ -1311,19 +1442,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T20:15:31+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "be4cc43824c7",
-      "title": "Twenty years on, Nattunanma takes its newspaper reading mission forward in Keralam’s Malappuram",
-      "summary": "The Edappal-based organisation has been encouraging students to read newspapers and learn about the world beyond textbooks",
-      "link": "https://www.thehindu.com/news/national/kerala/twenty-years-on-nattunanma-takes-its-newspaper-reading-mission-forward-in-keralams-malappuram/article71877313.ece",
-      "source": "The Hindu (Kerala)",
-      "category": "kerala",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T19:19:14+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1341,19 +1459,6 @@
       "source_count": 1
     },
     {
-      "id": "1dd19d4226c6",
-      "title": "Carnival spirit grips Kochi as city welcomes 2027",
-      "summary": "Pappanji burnt at two venues in Fort Kochi to ease congestion during the Cochin Carnival; Kochi Corporation organises decentralised carnival events across the city; 2,300 police personnel deployed for crowd management, including 1,300 in Fort Kochi",
-      "link": "https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece",
-      "source": "The Hindu (Kerala)",
-      "category": "kerala",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T19:00:35+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "0701158460fa",
       "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
       "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J.",
@@ -1367,10 +1472,10 @@
       "source_count": 1
     },
     {
-      "id": "13097a7ec8b6",
+      "id": "c1da1b7a6e07",
       "title": "Silver Rate Today in Kottayam (31 Dec 2026)",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GaV9EYzV6emk4UGZfVG16M1oyMHdhTWJwTGhhYkxhQTNDSGJmYTZ3dVp1VFpZU3pqQldoVV9HbU40RVM4dFd5Y1o0QXlyNGU0SVJ2dUl5eUhkTllsMGpKaXV1d3hENGRDWWNQSnhIWE9ucm9zNFJN?oc=5",
+      "summary": "Today’s silver price in Kottayam is ₹1,60,400/kg or ₹1,604/10g. Retail rates can vary with purity, market movements, demand, GST, and dealer charges. The following checks can help buyers make a more informed purchase decision: Global bullion market trends and fluctuations in the Indian rupee against the US dollar primarily influence silver prices.",
+      "link": "https://www.kotakneo.com/silver-rates/silver-rate-today-in-kottayam/",
       "source": "Kotak Neo",
       "category": "local",
       "lang": "en",
@@ -1402,15 +1507,8 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T17:44:41+05:30",
-      "corroborated_by": [
-        {
-          "source": "BBC News (World)",
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "lang": "en"
-        }
-      ],
-      "source_count": 2
+      "corroborated_by": [],
+      "source_count": 1
     },
     {
       "id": "de034c7afa8f",
@@ -1504,32 +1602,6 @@
       "source_count": 1
     },
     {
-      "id": "ae0d28b59a72",
-      "title": "പുതുവർഷത്തിലും വൈദ്യുതി ബിൽ കൂടും; സർചാർജ് ഈടാക്കുമെന്ന് കെഎസ്ഇബി",
-      "summary": "തിരുവനന്തപുരം: പുതുവർഷത്തിലും വൈദ്യുതി ബിൽ കൂടും. ഇന്ധന സർചാർജ് ഈടാക്കുമെന്ന് കെഎസ്ഇബി അറിയിച്ചു. ജനുവരിയിലെ ഇന്ധന സർചാർജ് നിരക്കുകളാണ് കെഎസ്ഇബി പ്രഖ്യാപിച്ചത്.",
-      "link": "https://www.malabarnews.com/fuel-surcharge-kseb/",
-      "source": "Malabar News",
-      "category": "studies_eee",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T14:50:59+05:30",
-      "corroborated_by": [
-        {
-          "source": "Samakalika Malayalam",
-          "title": "പുതുവർഷത്തിലും ഇന്ധന സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി; പുതിയ നിരക്കുകൾ ഇതാ",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekVNWi1qQS1yNkFNVDZ1d0lwM3ZiTDRJanMxZk5CRlJsVlJNYVBwZFQyZWo4RzBndWZTN3o2a29Fd1lzTy0wUWhZcHhUT0YtQmlsMDlHbGw0Z2t4azdJejgwX2M4TkkzR3luc3hWTnlmSEdRRUpoRW5uTkExV2R4UnNqOWVRN0pwczhYU3RyaTBrR2wtY0pHazM2blEyY3F0VW15WXZvWXdrYzBoRFhVQ2dVMU9QV2xpNk5DYm80NlDSAc4BQVVfeXFMUEpjYktTLWZhd3dzU1I2UUNza1RkQWlLVlB4VEZybFZ2WGV5eUJqYWl1Y3VtY2VNRm5mWDA1cmVoQnVjSDFyS2tKQ2k5ZEhacEowM1RiWFRLQU1jUkFQTW93eGJBVldHdmNvTjlvemdCa0xienN0R1lUMzljYm0tNjZrdWZqY2ZzY21HanFuZk40enN0RnBJZmVqNWZEempoUzVROTdUQXI1WjBYRnFncGlhdVlqSmlJbHNsZjN2emNOM1VieXdCRHZLTTV6aUE?oc=5",
-          "lang": "ml"
-        },
-        {
-          "source": "Vachakam News",
-          "title": "ജനുവരിയിലെ ഇന്ധന സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xajhkOU9iZTFRQnJwVjB0UG1VaFI3bjMzY29UYnVUUER2czZiWkg2Ym91N19tREhuQW5nN1ZrU1g2M2hLMDdnTDFmSU5mdzB6alpwYk8xYjVlRVViTFpTRw?oc=5",
-          "lang": "ml"
-        }
-      ],
-      "source_count": 3
-    },
-    {
       "id": "af11ad78f97d",
       "title": "KSEB to levy thermal fuel surcharge on electricity bills",
       "summary": "The Kerala State Electricity Board (KSEB) will collect 9 paise per unit from bimonthly-billed consumers and 6 paise per unit from monthly-billed consumers as thermal fuel surcharge on electricity bills in January 2027. The surcharge is meant to recover ₹14.3 crore spent additionally on power purchases in November 2026 on account of the variations in the price of fuel used in…",
@@ -1597,7 +1669,7 @@
     {
       "id": "04422bd8cf4b",
       "title": "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
-      "summary": "Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit The Times of India Statement on developments in Cuba Ministry of External Affairs Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help BBC US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters Cuban…",
+      "summary": "Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit The Times of India Statement on developments in Cuba Ministry of External Affairs Did U.S. strikes on Cuba cross the line under International Law | Explained The Hindu Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help BBC Trump declines to rule…",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlQ1U19rR1dDMXlXNTgyQktoQWVBS3dJdndNVFQyM0RjNVdlLVlxZkw3R2VnZ1pFZk1QaTg2M0pvRzl1TmZ5cHBmQjU0YW9jXy0xelpQaXRBcTNpR056azZQNWRYQmtDSFNtcjlYZVZvZUJ0R3FtaG1CaG1QT3oyaFk4eThwZ2lRbHl4ZjdsNmlwMFhkOVRYNWl1YTVFZ0RGMGlCMWw1MXpqZHV6Nm1pdE16SmxSX1Zpam1CLTdyeUVFTTlTaHFnSFRvemJPVVRBTXpfRHhyQXpyTkR3VEQ0MFRhXzgyb25qb1UwS0hqRGRacmVQUDhV0gH8AUFVX3lxTFBiN0lJeVd6MElYRkdsa2h3NGlidHFSaElTVlVjLU1XSzZKdjFWT2hvby1tTDNCbWtkVGx6QUtwQW50TG1UNXFIN3hoS3I4QTY4VDZZX1hGaUJGek52YVRGZHVvRG9sYTJmOW9GVUJYaWV6WWFNTldMMlE0QncyMjdrbEt5S1lwcDc5cTg4Q0NrUFZsMjgtdTVVOUxkd2Zad3M4NEdJRFc0V2xGcUxVRW4xX2s4UHRJNzlWS3JpVTRidUJ3ay1MYVdybm10a2RPTk92SVVvaG55M296VVJ0bDlfM3ZSakxiUjJVTWdtcU5nLXVtQkNUWnl4RVhwbg?oc=5",
       "source": "The Times of India",
       "category": "world",
@@ -1647,19 +1719,6 @@
       "source_count": 1
     },
     {
-      "id": "f91df0778b38",
-      "title": "Why Battery Storage Is Becoming Crucial To India's Renewable Energy Push",
-      "summary": "",
-      "link": "https://www.ndtv.com/business-news/why-battery-storage-is-becoming-crucial-to-indias-renewable-energy-push-12534988",
-      "source": "NDTV",
-      "category": "studies_eee",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T11:46:08+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "e2d42d46fc47",
       "title": "India's April-November fiscal deficit at 63.2% of full-year target on rising subsidy spend",
       "summary": "The higher proportion of the budgeted fiscal deficit already incurred in the first eight months of FY27 points to pressure on government finances, with expenditure utilization outpacing revenue collection.",
@@ -1695,15 +1754,8 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T10:37:52+05:30",
-      "corroborated_by": [
-        {
-          "source": "Vajiram & Ravi",
-          "title": "UPSC Prelims Current Affairs for 29 December 2026",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWR0c2F1d1RWMVVsTDRJY2RSTE82MVY3VzJBSUtUdkYzdl95T3RTUnVnR1ZqSjdmQ3VHbjBSUEhfOVJodEE0NVYzWWJrVjhqZ1hTOG10VXd5djVpakJrcmxSNGw2UFZvWGNLYmlJcTAzWFRuTUQ0OE9pQkdLVklRal9HQXQtbHJZcnZF?oc=5",
-          "lang": "en"
-        }
-      ],
-      "source_count": 2
+      "corroborated_by": [],
+      "source_count": 1
     },
     {
       "id": "937bdaafccbf",
@@ -1734,7 +1786,7 @@
     {
       "id": "4a6bc3bda9d9",
       "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "summary": "Oil prices spike after reports Trump considering new strikes on Iran Al Jazeera Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC 'Nothing imminent': Trump rules out immediate Iran strikes, Tehran seeks regional talks Telegraph India Crude oil price sharply up on escalating Middle East tensions Business Standard Iran ‘ready for war,’…",
+      "summary": "Oil prices spike after reports Trump considering new strikes on Iran Al Jazeera Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC 'Nothing imminent': Trump rules out immediate Iran strikes, Tehran seeks regional talks Telegraph India Crude oil price sharply up on escalating Middle East tensions Business Standard Iran ‘loaded, locked’ as…",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
       "source": "Al Jazeera",
       "category": "world",
@@ -1819,19 +1871,6 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T05:24:58+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "a6e665d30249",
-      "title": "12 ശസ്ത്രക്രിയകൾ നടക്കുന്നതിനിടെ ഓപ്പറേഷൻ തിയറ്ററിലെ എസി ഓഫാക്കി: കോട്ടയം മെഡിക്കൽ കോളജ് ആശുപത്രിയിൽ പരിഭ്രാന്തി; 45 മിനിറ്റിന് ശേഷം പുനരാരംഭിച്ചു",
-      "summary": "കോട്ടയം: (KasargodVartha) 12 രോഗികളിൽ ശസ്ത്രക്രിയ നടക്കുന്നതിനിടെ കോട്ടയം മെഡിക്കൽ കോളജ് ആശുപത്രിയിലെ ഓപ്പറേഷൻ തിയറ്ററുകളിലെ എയർ കണ്ടീഷനറുകൾ, കെട്ടിടനിർമാണക്കമ്പനിയായ ഹൈറ്റ്സ് ഓഫാക്കിയത് പരിഭ്രാന്തി പരത്തി. പുതിയ സർജിക്കൽ ബ്ലോക്കിലെ എസികളാണ് ഓഫാക്കിയത്. 45 മിനിറ്റിന് ശേഷമാണ് ഇവ ഓൺ ചെയ്തത്.",
-      "link": "https://www.kasargodvartha.com/health/kottayam-medical-college-ac-row/cid19788352.htm",
-      "source": "Kasargodvartha",
-      "category": "local",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T04:53:47+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1923,13 +1962,26 @@
     {
       "id": "43f90b151dd2",
       "title": "Indian Railways to Recruit 1,265 Station Masters Nationwide",
-      "summary": "Indian Railways has opened online applications for the recruitment of Station Masters, offering 1,265 vacancies nationwide for eligible graduate candidates. The recruitment reflects Indian Railways’ continued efforts to provide career opportunities to eligible candidates while strengthening its operational workforce, according to a press release by the Ministry of Railways.…",
+      "summary": "",
       "link": "https://ddnews.gov.in/en/indian-railways-to-recruit-1265-station-masters-nationwide/",
       "source": "DD News",
       "category": "jobs_ca",
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-30T18:17:51+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "0169fd3b68b8",
+      "title": "പുതുവർഷപ്പിറവി വർണാഭമാക്കാൻ പാപ്പാഞ്ഞി റെഡി | കോട്ടയം കാർണിവൽ: പുതുവർഷത്തെ വരവേൽക്കാൻ പാപ്പാഞ്ഞി റെഡി",
+      "summary": "കോട്ടയം: പുതുവർഷപ്പിറവി വർണാഭമാക്കാൻ വടവാതൂർ മോസ്കോ ബണ്ട് റോഡിലെ തണലോരത്ത് ‘പാപ്പാഞ്ഞി’ റെഡി. ‘ഹാപ്പീ...ന്യൂൂൂ ഇയർ...’ വിളികളൊടെ വ്യാഴാഴ്ച അർധരാത്രി 12-ന് പാപ്പാഞ്ഞിക്ക് തീ കൊളുത്തി പുതുവർഷത്തെ വരവേൽക്കും. വിജയപുരം ഗ്രാമപ്പഞ്ചായത്തും കോട്ടയം കാർണിവൽ സൊസൈറ്റിയും ചേർന്നാണ് പാടശേഖരത്തിന് നടുവിൽ 50 അടി ഉയരമുള്ള പാപ്പാഞ്ഞിയൊരുക്കിയിരിക്കുന്നത്.",
+      "link": "https://www.mathrubhumi.com/kottayam/news/kottayam-carnival-new-year-celebration-pappanji-vadavathoor-localvui8y611",
+      "source": "Mathrubhumi",
+      "category": "local",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-30T16:27:58+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -2019,6 +2071,19 @@
       "source_count": 2
     },
     {
+      "id": "58d9c763b79d",
+      "title": "NHAI Successfully Launches Multi-Lane Free Flow Tolling System at Badarpur Toll Plaza on Delhi-Agra Section of NH-44",
+      "summary": "Press Information Bureau (PIB) is the nodal agency of the Government of India to disseminate information to the print and electronic media on government policies, programmes, initiatives and achievements.",
+      "link": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID",
+      "source": "Press Information Bureau",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "official",
+      "published_at": "2026-12-30T12:41:00+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "c23256b3a383",
       "title": "Under The Current IT Rules, 2021 Framework, OTT Platforms are Governed by Age-Based Classification, A Code of Ethics, and A Three-Tier Grievance Redressal System",
       "summary": "Press Information Bureau (PIB) is the nodal agency of the Government of India to disseminate information to the print and electronic media on government policies, programmes, initiatives and achievements.",
@@ -2067,19 +2132,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-30T08:00:00+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "fe94a18b17b4",
-      "title": "NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Quality of Medical Education",
-      "summary": "",
-      "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID",
-      "source": "www.pib.gov.in",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "official",
-      "published_at": "2026-12-30T06:51:00+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -2430,6 +2482,19 @@
       "source_count": 1
     },
     {
+      "id": "20c62dc4922b",
+      "title": "Southern Railway’s new timetable from January 1: 74 trains to run faster, 38 new services added – Full list",
+      "summary": "Southern Railway's new timetable from January 1, 2027, will speed up 74 trains, introduce 38 new services and provide experimental stoppages for 175 Express trains.",
+      "link": "https://indianexpress.com/article/india/southern-railway-new-timetable-january-2027-74-trains-speed-up-11023892/",
+      "source": "The Indian Express",
+      "category": "local",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-28T08:13:49+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "ce9877bae719",
       "title": "PSU Jobs Through GATE 2027, Eligibility, Age Limit & GATE Score",
       "summary": "Check PSU Jobs Through GATE 2027 eligibility, age limit, required GATE score, recruiting PSUs, cutoff, salary and selection process.",
@@ -2482,32 +2547,6 @@
       "source_count": 1
     },
     {
-      "id": "623c107a9e47",
-      "title": "എറണാകുളം–കോട്ടയം റൂട്ടിൽ തടസ്സം! ഐലൻഡ്, ഗുരുവായൂർ എക്സ്പ്രസുകൾ വൈകുന്നു",
-      "summary": "കൊച്ചി: തൃപ്പൂണിത്തുറയ്ക്കും പിറവത്തിനും ഇടയിൽ ഒരാൾ ട്രെയിൻ തട്ടി മരിച്ചതിനെത്തുടർന്ന് എറണാകുളം–കോട്ടയം റൂട്ടിൽ ട്രെയിൻ ഗതാഗതം തടസപ്പെട്ടു. മൃതദേഹം ട്രാക്കിൽ നിന്ന് മാറ്റിയ ശേഷമേ ഗതാഗതം പൂർവസ്ഥിതിയിലാകൂ എന്നാണ് വിവരം. ഇതേത്തുടർന്ന് ഐലൻഡ് എക്സ്പ്രസ്, ഗുരുവായൂർ–മധുര എക്സ്പ്രസ് ഉൾപ്പെടെയുള്ള ട്രെയിനുകൾ വൈകിയാണ് സർവീസ് നടത്തുന്നത്.",
-      "link": "https://www.expresskerala.com/news/train-disruption-on-the-ernakulam-kottayam-route-island-and-guruvayur-express-trains-are-delayed.html",
-      "source": "Express Kerala",
-      "category": "local",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-28T07:00:30+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "bd9ccb9330c0",
-      "title": "Our Rights Organization Seeks Inquiry After Commuters Stranded Five Hours at Middle Strait Ferry",
-      "summary": "Sri Vijaya Puram, December 26: Our Rights Organization has written to the Chief Secretary of the Andaman and Nicobar Administration seeking immediate intervention over alleged mismanagement and inadequate vehicle ferry services between Middle Strait and Nilambur Jetty, Baratang, after hundreds of passengers were reportedly stranded for nearly five hours on December 24. In the…",
-      "link": "https://andamansheekha.com/168660/",
-      "source": "ANDAMAN SHEEKHA",
-      "category": "local",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-27T18:03:26+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "d606126c62c2",
       "title": "Karnataka SSLC Result 2027: KSEAB 10th Result Date and Time at karresults.nic.in",
       "summary": "Karnataka SSLC Result 2027: The Karnataka School Examination and Assessment Board (KSEAB) is expected to release the Karnataka SSLC Result 2027 in April 2027. Students who will appear for the upcoming Secondary School Leaving Certificate (SSLC) examinations can check their results online through the official websites at karresults.nic.in and kseab.karnataka.gov.in . The…",
@@ -2534,19 +2573,6 @@
       "source_count": 1
     },
     {
-      "id": "b2adba05933d",
-      "title": "41-tonne lithium-ion battery container stuck at Thamarassery Ghat for a week",
-      "summary": "The China-imported batteries, meant for a KSEB energy storage project, can store 5,016 units of electricity. Kalpetta: A container carrying lithium-ion batteries imported from China remains at the roadside on Thamarassery Ghat a week after a truck accident, despite an unsuccessful attempt to move it using three cranes. The batteries are meant for a Battery Energy Storage…",
-      "link": "https://english.mathrubhumi.com/news/kerala/thamarassery-ghat-lithium-ion-battery-container-stuck-svlepb9a",
-      "source": "Mathrubhumi English",
-      "category": "studies_eee",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-27T09:59:12+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "4be53e2bbba7",
       "title": "Rajya Rani Express to feature modern LHB coaches from December 31",
       "summary": "As a welcome New Year gift for rail passengers, the Nilambur Road–Thiruvananthapuram North Rajya Rani Express will operate with modern Linke Hofmann",
@@ -2569,26 +2595,19 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-27T07:33:19+05:30",
-      "corroborated_by": [
-        {
-          "source": "Samayam Malayalam",
-          "title": "രാജ്യറാണി എക്സ്പ്രസിൽ ഇനി തിരക്ക് കുറയും, യാത്രാസുഖം കൂടും; 31 മുതൽ എൽഎച്ച്ബി കോച്ചുകളുമായി ഓടിത്തുടങ്ങും",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0NoYndGek5qQXRMNm16MGxJSGwyQUpHa0txdkdIdEItSFVMOUhNYlV1eFFYYm1sV0VJRlkyYmIzUmtGOENoVmlheHBnMlJXSkJkT2ktQm4weVMzU3J4VXRycVN3dzYwWjN0d0Q2UE9XUjE3dm9GV1ZhRURNOGdsVjhURUZtVkRzSDZ3RXdENWc1N0t4eU1LaTAtQnBFa1RRU3NfWV9oNVhpYmlET2dBRGw3NjNsQjNvZFJOZDJ2M1JpOUNsTWhTMnJDakplekHSAdQBQVVfeXFMTkF3OVMzdlBGUGRINXo1Q1U5c0xsbGZ4V0Q4cE52WXJOeFpMYTN2aFluOU9Qc2dDSmgyUjFxeHRGd0lJM1ZNYXhSNzJZY2tjcGhUSFlkcEM4ekg3MkdWT0dlOEg4MTRCLXUzb2ZjdFFHbFBBYWNVU3BMU1IyQWowcnY4UHd2amxHNkxJdmFZVjY3VG5TRzI5R2VyVlZKM255RVEtN3NEYjhjSXRtY3lpNnZjRFd5UkdsajhULTNIQkVXMjhwQk9XclplNUI4Nk9KMjVuS3M?oc=5",
-          "lang": "ml"
-        }
-      ],
-      "source_count": 2
+      "corroborated_by": [],
+      "source_count": 1
     },
     {
-      "id": "e696e8a3ed6e",
-      "title": "ഒരു മണിക്കൂർ കൊണ്ട് കൊച്ചിയിൽ നിന്ന് കോട്ടയത്ത് എത്താം; ഇടനാഴി പദ്ധതി പ്രധാനമന്ത്രിയുടെ മുൻപിലേക്ക്, നടപടി അതിവേഗം",
-      "summary": "കൊച്ചി: ഒരു മണിക്കൂർ കൊണ്ട് കോട്ടയത്ത് നിന്ന് എറണാകുളം എത്താൻ കഴിയുന്ന നിർദിഷ്ട കോട്ടയം- എറണാകുളം ഇടനാഴി പദ്ധതി പ്രധാനമന്ത്രിയുടെ മുൻപിലേക്ക്.",
-      "link": "https://www.samakalikamalayalam.com/news/kerala/kochi-to-kottayam-in-one-hour-corridor-project-placed-before-the-prime-minister",
-      "source": "Samakalika Malayalam",
+      "id": "ef3347b17375",
+      "title": "Proposed Kottayam-Ernakulam corridor set to be placed before Prime Minister for approval",
+      "summary": "",
+      "link": "https://english.hindusthansamachar.in/Encyc/2026/12/27/Kottayam-Ernakulam-corridor-PM.php",
+      "source": "Hindusthan Samachar English",
       "category": "local",
-      "lang": "ml",
+      "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2026-12-27T04:59:18+05:30",
+      "published_at": "2026-12-27T06:54:02+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -2628,6 +2647,19 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-26T14:10:00+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "39d0bfa53c45",
+      "title": "Manarcad Bakery Assault: ഷാർജ ഷേക്കിന് വില കൂടുതലെന്ന് ആരോപണം; കോട്ടയം മണർകാട് ബേക്കറി ജീവനക്കാരന് മൂന്നംഗ സംഘത്തിൻ്റെ ക്രൂരമർദനം | Kottayam Bakery Employee Brutally Assaulted Over Sharjah Shake Price",
+      "summary": "Argument Over Sharjah Shake Price: കോട്ടയം: ഷാർജ ഷേക്കിന് വില കൂടുതലാണെന്ന് ആരോപിച്ച് കോട്ടയം മണർകാട് ബേക്കറി ജീവനക്കാരനായ യുവാവിന് നേരെ മൂന്നംഗ സംഘത്തിൻ്റെ ക്രൂരമർദനം. ചങ്ങനാശ്ശേരി സ്വദേശിയായ ആൻജോ എന്ന 18-കാരനാണ് ആക്രമണത്തിന് ഇരയായത്. മർദ്ദനത്തെ തുടർന്ന് ചെവിക്ക് പരിക്കേറ്റ യുവാവ് സ്വകാര്യ ആശുപത്രിയിൽ ചികിത്സ തേടി.",
+      "link": "https://www.malayalamtv9.com/kerala/kottayam-bakery-employee-brutally-assaulted-over-sharjah-shake-price-2259966.html",
+      "source": "Malayalam TV9",
+      "category": "local",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-26T05:17:10+05:30",
       "corroborated_by": [],
       "source_count": 1
     }
