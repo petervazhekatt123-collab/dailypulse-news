@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T12:15:43.730470+05:30",
-  "total_articles": 193,
+  "generated_at": "2027-01-01T12:35:54.083079+05:30",
+  "total_articles": 181,
   "categories": [
     {
       "id": "studies_eee",
@@ -12,13 +12,13 @@
       "id": "jobs_ca",
       "label": "Jobs & Current Affairs",
       "icon": "briefcase",
-      "count": 27
+      "count": 26
     },
     {
       "id": "local",
       "label": "Local (Nilambur & Kottayam)",
       "icon": "map-pin",
-      "count": 29
+      "count": 27
     },
     {
       "id": "kerala",
@@ -36,16 +36,94 @@
       "id": "world",
       "label": "World",
       "icon": "globe",
-      "count": 26
+      "count": 23
     },
     {
       "id": "factcheck",
       "label": "Fact Check",
       "icon": "shield-check",
-      "count": 17
+      "count": 11
     }
   ],
   "articles": [
+    {
+      "id": "456c56b6caec",
+      "title": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+      "summary": "Altogether 320 mine rescue team deployments have been undertaken since the December 13 explosion. At present, two rescue teams are working underground, while another two are on standby on the surface, another official said",
+      "link": "https://www.thehindu.com/news/national/west-bengal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71879033.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:54:15+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "feeb82f26818",
+      "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming.",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:52:50+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "ee1653523bdc",
+      "title": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+      "summary": "Omar Abdullah said the government is trying to rescue the people buried under the snow avalanche and to shift the injured",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:49:32+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "f8cece32fc59",
+      "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
+      "summary": "Notice issued to appear on January 4. In October, Home Minister ordered a probe into Divya’s decision as former Kannur district panchayat president to contract a private firm to construct modular toilets for ₹12 crore, allegedly without inviting open tenders",
+      "link": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
+      "source": "The Hindu (Kerala)",
+      "category": "kerala",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:48:10+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "03f940c1e4b9",
+      "title": "Bank holiday today: Are banks open or closed on January 1?",
+      "summary": "Bank branches will remain closed in eight states on January 1, 2027. Read further to check the list.",
+      "link": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:43:52+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "afaded927a3e",
+      "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:43:11+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
     {
       "id": "8e97e57053cd",
       "title": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
@@ -60,19 +138,6 @@
       "source_count": 1
     },
     {
-      "id": "feeb82f26818",
-      "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
-      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming.",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:36:45+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "f42dc23e96be",
       "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
       "summary": "The newly appointed JD(U) chief, however, added that the party will hold discussions and subsequently “things will move forward accordingly” in regard to the timing of his elevation and role",
@@ -82,19 +147,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T06:35:43+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "f8cece32fc59",
-      "title": "Vigilance summons CPI(M) leader P.P. Divya in corruption case",
-      "summary": "In October, Home Minister ordered a probe into Divya’s decision as former Kannur district panchayat president to contract a private firm to construct modular toilets for ₹12 crore, allegedly without inviting open tenders",
-      "link": "https://www.thehindu.com/news/national/kerala/vigilance-summons-cpim-leader-pp-divya-in-corruption-case/article71879287.ece",
-      "source": "The Hindu (Kerala)",
-      "category": "kerala",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:34:13+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -125,32 +177,6 @@
       "source_count": 1
     },
     {
-      "id": "818b105c3916",
-      "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
-      "summary": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, that those deployed in combat zones be immediately withdrawn, and that families be provided regular and transparent information about their whereabouts",
-      "link": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:25:32+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "03f940c1e4b9",
-      "title": "Bank holiday today: Are banks open or closed on January 1?",
-      "summary": "Bank branches will remain closed in eight states on January 1, 2027. Read further to check the list.",
-      "link": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:25:00+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "20ecab3c1f26",
       "title": "TotalEnergies And Adani Green Expand Renewable Energy Partnership",
       "summary": "TotalEnergies And Adani Green Expand Renewable Energy Partnership Finimize",
@@ -177,32 +203,6 @@
       "source_count": 1
     },
     {
-      "id": "685678250004",
-      "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
-      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming.",
-      "link": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:15:15+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "afaded927a3e",
-      "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
-      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:15:03+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "e3506dcdb660",
       "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
       "summary": "Fr. Jijo Kurian, an Idukki-based Capuchin priest, and his team founded the housing movement in the wake of August 2018 floods in Keralam",
@@ -225,6 +225,19 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T06:08:08+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "3169f91a98a0",
+      "title": "Opto shortages driving 1.6T transceiver prices higher",
+      "summary": "Shortages of indium phosphide (InP) substrates and lasers, DSP chips, and mSAP PCBs for high-speed optical transceivers are driving up the cost of 1.6T optical transceivers used in AI optical […] The post Opto shortages driving 1.6T transceiver prices higher appeared first on Electronics Weekly .",
+      "link": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/",
+      "source": "Electronics Weekly",
+      "category": "studies_eee",
+      "lang": "en",
+      "trust_tier": "academic",
+      "published_at": "2027-01-01T06:05:57+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -268,21 +281,8 @@
       "source_count": 1
     },
     {
-      "id": "c8645e75846b",
-      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-      "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-      "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:59:38+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "78008c05341e",
-      "title": "പ്രതീക്ഷകളുടെ പുലരി പിറന്നു ​| ഹലോ കേരളം | 7 AM Bulletin | 1 January 2027",
+      "id": "4c14a8b856a5",
+      "title": "പ്രതീക്ഷകളുടെ പുലരി പിറന്നു ​| ഹലോ കേരളം | 7 AM Bulletin",
       "summary": "പ്രതീക്ഷകളുടെ പുലരി പിറന്നു ​| ഹലോ കേരളം | 7 AM Bulletin | 1 January 2027 Manorama News",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnFoTDNZTllfdHlZN1hvZnk4YkVnT3pjREtIUXAxZmxqYlFVbExCaDlHcWdDZEVrSnhINFloaTl1MFpwUFZkMUZYUVJCUXJsaVF3RUtmTnRwM09fRnVldEtIU0MyTjVobWVKWHN1dC1zamRfLUdYU1BiREdFeVhQZXdrZElGNldlRnRKNGRYZEFPdFBNeUJCNXpldEtLTm5DbEI40gGoAUFVX3lxTE5oQ2lsdGY5SWNJOEhnb1JoMXpXNTd5QnVlM2R1Zk04cnMxOFFlRDBabnhMWFFZak5UMGpYZlNFNnBnV09JZDRCVzRucE9RbzJpb3ZjRFhBcm45NHlONmFYVTRZRGNzRm9id0lUcExLWjI1cGxGMlJFamtKa3JIaExPWHQtc3ljeDBOWkJMZXpTTmhITzlpMHg4c29RcUZKNVQ2YU9JYUhIcw?oc=5",
       "source": "Manorama News",
@@ -366,19 +366,6 @@
       "source_count": 1
     },
     {
-      "id": "7cf416bcc2d3",
-      "title": "World welcomes 2027 with fireworks and hopes for peace",
-      "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters See more headlines and perspectives on Google News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-      "source": "Reuters",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:01:49+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "9032e4b50aab",
       "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
       "summary": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
@@ -401,8 +388,15 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T04:56:44+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "corroborated_by": [
+        {
+          "source": "Outlook India",
+          "title": "Two Men Killed After Car Plunges Into Canal In Kottayam",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHFzM25FLTNOWl9SNjg2Sndvd2ZVa0l3enVQNFJRWlMwdW1jX0VTMTZxaGJEN0h2WmJ0YXdDLVJNM0gxelZ6YUFwSzFEWk8xeGFMV2RPTDdvM24tT2JZWVFMdGZkaDNDU01sOXkzTV9rT002bVZ5SjI1MlRieGg0UmctV1pHbE1pZkRhSE5QSFp6c0ZDS3JWZ9IBpgFBVV95cUxPMV9qT2tkVEdUWklXM2NDVDd5MTRzWTd1MTBQUFVfSVlyYjBrQmVwLWZnaTNpejh6MDRHdGcwY1pIeEJTelJGX0tycjhnOTF4ZGdRUHZxem1lXzNrakpPaF9VekE2NzJKaFlXdE9nUFJqT3kxYmJFY1JIRVJWaVZJekNpQkVZNnlPcEY2SVg5WkFsZDhUdzN0b0hiTndCbTZqcUxDNUh3?oc=5",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
     },
     {
       "id": "b68d7c27abf8",
@@ -414,19 +408,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T04:52:15+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "52f9f368b872",
-      "title": "RRB 2027: Notification dates for 11 job categories to be announced soon",
-      "summary": "RRB 2027: Notification dates for 11 job categories to be announced soon FlipItMoney",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVJrRURBLTBfaVpsRk9SWXB4dmdYYlBwMlRudkdTRmtBTlpWRU5acFlsdHN2QVVjT3dXM0ZtMGZnNTR1OHRBVlY5Q3lkZ2xrV3pzaG5CNHNIOTJmWDZZZTRqbkhEd01kbXFxTlZuQ1Jpd19Pc0F0RDU5MU1GNXhsc3BFN3d4c3V3Z2xER3lyNWtwYjJldnRjYmhvWFFIdw?oc=5",
-      "source": "FlipItMoney",
-      "category": "jobs_ca",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T04:52:01+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -548,6 +529,19 @@
       "source_count": 1
     },
     {
+      "id": "e35e5ccd2ec4",
+      "title": "One Killed, Another Critical in Lake Town Road Accident on First Day of New Year",
+      "summary": "One Killed, Another Critical in Lake Town Road Accident on First Day of New Year Hindusthan Samachar English",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWEZXQ3JDcjB3MXZNbGJXS3FMdm0tOU9IYnc2TzlKLVZwMDRfN1RuUVluckE5TXZBRHJIY0hqZGpfamNxbTYtRWRFUUJYbFhYSUhHSWdmOUM2eDJWMTEybTVNSl9TdDRqNHJLWXNMd1hSQXVNZXZ2WjBnODNIclNpNkc1cTVQb3I0NG5SZlFJbw?oc=5",
+      "source": "Hindusthan Samachar English",
+      "category": "studies_eee",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T04:11:32+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "c9ff79ecb488",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
@@ -596,8 +590,15 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T03:55:02+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "corroborated_by": [
+        {
+          "source": "Express Kerala",
+          "title": "രോഹിത്തിന്റെ റെക്കോർഡ് മണ്ണിൽ വീണ്ടും പോരാട്ടം; ഇന്ത്യ–സിംബാബ്‌വെ ഏകദിനത്തിൽ മഞ്ഞുവീഴ്ചയും നിർണായകം?",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbDlmODJ3SFQ2UDJuWWswaHpZYVhvUUI2QW5uSXY2cmFrbm5VQ3dLdkhKaUxVamtqR01wWU80dWxYRVQxU1ZodWh1VlNiMEZXOUhIVzdBS2VxN2t1dEJnTzE1b3F1TEdHVVRTSG9oaXZhQV9fVWVQdG1Hc2Y3bGJ6T1VvRHNuNjRjVzRyN1pDWU9TZDNWVFFvUjR4d2xPbUpvM3hzU0dNa1lTMEJ0WWxGSHRFdnNXTmtfNzhnRkpVVndFbjVBbkRnNDE0clBiXzBIODdTUUhudTl6UFBXaUQ3dw?oc=5",
+          "lang": "ml"
+        }
+      ],
+      "source_count": 2
     },
     {
       "id": "f155afce0c2a",
@@ -611,6 +612,26 @@
       "published_at": "2027-01-01T03:51:54+05:30",
       "corroborated_by": [],
       "source_count": 1
+    },
+    {
+      "id": "a6d7caf42cdf",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "summary": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes Al Jazeera Key points from North Korean leader Kim Jong Un's year-end policy speech Reuters North Korea's Kim calls US action against Cuba 'barbaric', keeps door open to Trump Telegraph India Kim Signals Goodwill to Trump and Total Rejection of South Korea The Diplomat – Asia-Pacific Current Affairs Magazine North Korean leader Kim urges…",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWExBQXlwNXk1eTRQOVUzUk14VkRLTDBzRmtEaGhMMDBnaHExLUJ0WUxyWWtyVXNPTGtsaGNQMlpLa2FBeFdzS1pmR0dQOEgzRzdoejcxOUEyRS11MkZCSGVOaXF4M1BKb0xvT3FsN1NpMGVvMDhYTVd5VnpEbEUyMXdCLTNubWR6OTJBTjdZU09LUUhQNDhCd1M0RFFxUWdGY01VX0V2My0zU3Zrb2phZDZn0gG3AUFVX3lxTE1zSVhrT24xYnUwTWtaOFNLM1VCNzdzNkV1bGY0TlZOa3E0Z1B4U0dtNTMwdGFvbGcwN1JFLVJaWHg5UUxZcm03cDNiUVZRMGRkcTlRdWNyYnM4TFcwVUdBUkZ4R3U4cjViOHNrcXlwa3lfVEVwaDV1VGh6bUNsQXg0LTFyREJPeVNMbFptNXBHTHNWamYwakN1TFR4OEMtNkgxZkYyUXVPb2ctemg0VXFQcFV1XzBCOA?oc=5",
+      "source": "Al Jazeera",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T03:14:09+05:30",
+      "corroborated_by": [
+        {
+          "source": "Al Jazeera",
+          "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+          "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
     },
     {
       "id": "2af9936138d5",
@@ -635,32 +656,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T02:52:11+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "0fb0b1858419",
-      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-      "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T02:47:11+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "cf51f3c264ff",
-      "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
-      "summary": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce Reuters Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners The Hindu Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says ThePrint Russia announces 48-hour truce with Ukraine, alleges deadly strike in Kursk Business Standard New Year Ceasefire Between Russia And Ukraine Begins NDTV",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-      "source": "Reuters",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T02:45:08+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -702,7 +697,7 @@
         },
         {
           "source": "Madhyamam",
-          "title": "ജനുവരിയിലെ വൈദ്യുതി ബില്ലിൽ എത്ര അധികം നൽകണം? സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ചു | Madhyamam",
+          "title": "ജനുവരിയിലെ വൈദ്യുതി ബില്ലിൽ എത്ര അധികം നൽകണം? സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ചു",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2eEdpenptTVZSYlpsd04zY2ZVNGtRSUlYOXhkRUNoaFJxbnZIa3lFZ0JmYXJ2WnMwZmRmcVpPS2hYczVuMExLZWVQWW4yT1hBempIUXc5NnZSTlZ1YmlDYU1fc2dxNWRzUXZpUDd4QU5wZENzX3NrbDhKYlDSAXxBVV95cUxQNnhHaXp6bU1WUmJabHdOM2NmVTRrUUlJWDl4ZEVDaGhScW52SGt5RWdCZmFydlpzMGZkZnFaT0toWHM1bjBMS2VlUFluMk9YQXpqSFF3OTZ2Uk5WdWJpQ2FNX3NncTVkc1F2aVA3eEFOcGRDc19za2w4SmJQ?oc=5",
           "lang": "ml"
         }
@@ -738,7 +733,7 @@
     {
       "id": "1c3e17cabcd8",
       "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
-      "summary": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate NDTV Trump raises US auto tariffs on Canada in trade war escalation BBC World in Brief: America’s new tariffs on Canadian cars; Trump walks back threats against Iran The Economist US raises tariff on Canadian autos, intensifying trade war Reuters Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war The Guardian",
+      "summary": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate NDTV Trump raises US auto tariffs on Canada in trade war escalation BBC US raises tariff on Canadian autos, intensifying trade war Reuters Trump to hit Canadian cars with 35% tariff in escalation of trade war Financial Times Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war The Guardian",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaNIBrAFBVV95cUxQUXlDdmplZlR3M1U2SHNoekprd0lzMnlWOUdWNDk4dFZTeWgwWUJldDdBbzVKcDhrdmtjY0RubU5WUmlmOURwcHZoN0kzNG1Lemt5NnlSQmdIR0J1c1hFLUhyOGd5ZXhESmt2cjNwTkstM3dXbXo1bmhsSTUzV2p6SVQ0NG12SVV1cm1oNE4waXFadGp5WEhiUkdqMy1ISDdvYzZqYlBmMEJpZmFO?oc=5",
       "source": "NDTV",
       "category": "world",
@@ -762,8 +757,8 @@
       "source_count": 1
     },
     {
-      "id": "5b56bfb926e6",
-      "title": "Keralam government extends licence validity of cinemas to 3 years - The New Indian Express",
+      "id": "562fd0abe5bc",
+      "title": "Keralam government extends licence validity of cinemas to 3 years",
       "summary": "Keralam government extends licence validity of cinemas to 3 years The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSEloWkV6THZHRjVOT09DN1RENFk1Ym1ob1NzZnFDdWJzdjk5Q3ZiUXM3dTB2UWRKTTI3cVBhVllmeGJMNHJUaFI2NDVKUFJINzRVbUNYdm1mZXhOa2ZOYThSTXFWdGVIb0RpamZzdV9sQXNYZl9qd05SdGVHWTNLZ1BPUExPalhWVjJpZFRJajRXSjl1T25zUy1kSEtHTTBaZjNONU04eW1ycGdFUTVaQVBpY1pQRU0wZUdtX09OaWVSQdIBzwFBVV95cUxNUzNvM2xYWjBROUY3OF9jdW81TUtPalVjY2NVYmpRcUtEUTRPb3lQeWxKOTRBdlhYMzdGRmVBbmpOQVk0T0dTd1Q4Zm55enotQkdHRU9DcEFTSGpWSHI0MmlLZWRhd09kMS1PMzZJdGxudWhzSUUxSUVmd2tZaVMySUlDYmt5dllrWWJOelNvcEIyUllHUFBHQl9zTDB4OU9seWxZbFdYeTVsM1M4akxlanM4NHJrR29iN3QtVkN2dXV2aVR2d1BvejZPcHUzVDQ?oc=5",
       "source": "The New Indian Express",
@@ -788,8 +783,8 @@
       "source_count": 1
     },
     {
-      "id": "c3524431418f",
-      "title": "CPM submits docus in AKG Centre land row - The New Indian Express",
+      "id": "00b111459ae5",
+      "title": "CPM submits docus in AKG Centre land row",
       "summary": "CPM submits docus in AKG Centre land row The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2RLVXI5Zmt0RnZ6ZjJ5a2liWGRrUGlxWkVOTVZrbFV2X2tKcERnTXpTUDRQTll5bmp2MUN3TmpRRXN1UFNmWlg3LWU2Q0YwR3BLTF8wT05JdHRXd2hzUVIwZXJwZXMxZFB1eXhmWGIzYVdzZS1sTlZuWWhrbVQ4azVHUEUteExyM1I4VnkxU1RCTE50Ylc1T1RIVHJhaHJJ0gGuAUFVX3lxTE12bWZycDJSSXRiUEk4bnV2TklrSkQ1bFV0UDAtaWVXR2VWMnlHd3lGQXJkZjFFVmc2b0xwYnBROWhDMFU4UmtzajdjT1JLMzVSOUxwM0h2c0RPSXh4YVRsQ011R2IzSndUak52VUx0WUp0LXgxRDlSRFQyZkprYUhHNkVtcEktQWdzVXJ1SXlQUjk5cHY0Q2QxM2ZMZjNqa3F2akJlSXpBNXJpcXAyQQ?oc=5",
       "source": "The New Indian Express",
@@ -801,8 +796,8 @@
       "source_count": 1
     },
     {
-      "id": "ecffb8c0c098",
-      "title": "P V Anvar accuses officials of misleading Satheesan - The New Indian Express",
+      "id": "871ef0c9dc68",
+      "title": "P V Anvar accuses officials of misleading Satheesan",
       "summary": "P V Anvar accuses officials of misleading Satheesan The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjJEVG1rWUlJUElqS19fV3J6cFZGay0wZWRMUnNDQkpPUWdqeU9EcC01UXZGS0kydHYzWVhQdXJHQmltdUJHRGtSaGpjeUlhaGFjRXZNSHBBN1g2dHc3VHkwMlNsTXRrdWVxbDNTMXNhMlZaNmJXcjU1SVhPZ3NfNXQzVjVzX1VHOUVtaDBHMExuUGxWdDNydS0xbFdtS2lUejlYVjhrVWVmX3hWTWs40gG8AUFVX3lxTFBjeU04MHdHbzJHSGdfSllKQVZvTFNwWkxKS2ktU2tqQ1dPcWNiLXBOVjBRdG9FREdWMFhtc3dRQXAyQi1hRVJqNlM5bDQ0NUxXZmNlbjN0Q1VGekNuWUdUazhjTnNvU0FFOFpRQ2VIWFlBSC11RnAzSnJFZERRZF80aF9CWkJRV3gtekZfSWFxT2JPM1B2TXg1RVd0cm9FUjNMWmJhcjZpWUpmZjljNFo5T1V3Q2RqTlVmc1o5?oc=5",
       "source": "The New Indian Express",
@@ -853,8 +848,8 @@
       "source_count": 1
     },
     {
-      "id": "3961fa5439f5",
-      "title": "Keralam looking ahead to 2027 - The New Indian Express",
+      "id": "882fca8db094",
+      "title": "Keralam looking ahead to 2027",
       "summary": "Keralam looking ahead to 2027 The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX2pkanB4R3BWLVlCNlRvZlBlcUJiMDBwOGFNOWZrUjNMTnhuN05hcVhiRTczTzROSXFoXzdBT0lBOGQ3b2d5WWM4Q2hqaWhZRzRwRWJWV1VKSWIzTTBtc2FHLWpaTUhIU0I4VFJ4dDVzZTlhaV9kdm16bTdITkFrc3ZucDNSTTZtbEhLMElraWg0d9IBnwFBVV95cUxPd3lSbU9qanFvZG9saVlMd2NIczljdTVFOVVRdVZjOFB2Nl9mRmVualNHaEdjMmIyeXktRGI1RnltS0R0VjZ1V2JYdjdYc0ZPOXFpbHlwaWtiMzlwUFd3ZGR3LVA0eFkzOEFjNHZFbkRQQWFiMHBtaHVRQzBSZnlCSmxremZQTXR1eDNGb0VhRF93ZHAwQXAxUkxSOEFabFE?oc=5",
       "source": "The New Indian Express",
@@ -892,8 +887,8 @@
       "source_count": 1
     },
     {
-      "id": "2130d23ad6d7",
-      "title": "LDF pick’s elevation as health council chief puts ministry in a spot - The New Indian Express",
+      "id": "0f193239fffa",
+      "title": "LDF pick’s elevation as health council chief puts ministry in a spot",
       "summary": "LDF pick’s elevation as health council chief puts ministry in a spot The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ283NkdKajlIaVhUd05WR0NBWjBCQ2tyUTRYWWwxaWcyNEREVXhJWnVqdnFId0tlVS00ZFpVdHprbDVQeU5ENHZ2bG1ubExNckhsT1RrcnRWR1h0Wi1qYzZsOGhPb1NhdDloZUFoTHM1WDg0b3pEVVdIZGk0UjdDRDlkSk15WUVXcGRGSVdvZXlaR1BLX09WV1lRX1doUlAxYjdhVmpVY19YbTFidlB2RTJ3TVBULXFZdnFRcEx3eUNWMW550gHSAUFVX3lxTE1fdkhfMDQtN0w2RThqbEFyX2RIdXhZSFI1a1JheFpIQ2RGTi1BeXhIUTlzamRVZEhxSG9KUFVvWm54ZVFDc1NDRzFsTkIzYU1FVmVHN3Z6UU5ONWNOXzZURDZtczBmdEV3ZjJMa2pVeG1Fa2hQWFotalRFTEREU3BneEk4bVVjQ3VXNTFkYVY3amFxNGZ2ekRRRFdYVEN3NElDXzJ2UmFyclNGY3hKN2FvRnBycUNRTGxGSGx2U0RhLU5JUlJKQTZ2UE1EN3NPaHBaUQ?oc=5",
       "source": "The New Indian Express",
@@ -970,19 +965,6 @@
       "source_count": 1
     },
     {
-      "id": "42e9c0f2cd83",
-      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-      "summary": "Pakistan: Dozens killed as Baloch rebels target army post DW.com Pakistan says 45 militants, 23 soldiers killed in two separate clashes Reuters Pakistan says 23 soldiers, 45 fighters killed in two provinces Al Jazeera 23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army The Hindu 18 Pakistan Army Troops Killed In Clashes With Baloch Rebels Near Afghan Border NDTV",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaklsTHZmblBmcG00Q0lEYUxzd1UxOVdENE1UOUlpWUpRdzFVTVJfUFF5NEQ1aG10NkprdExjNmtOdl9KdnJCdGVMQjFRVDd3MXFBYkJNOTBfai1EeFhVa3Y0cFdhUHRBRlZYV0hMRDVXQ080T1pod2tMeV94aUNEQjlPT1BzNExYM3ZwckM0b0I5cTjSAZMBQVVfeXFMTmNoQjl4ZWFMTjlpSk1uSFNqU2xMWnB4MTlWR3dhQ0t2bV9wVjItZXJ3d1RoSV9uLVppTVcybVNmVUl3X01ZemxHZklPZjhRbFBBaTBLRm5PUDhtVTNRYVlEMm12RC03NDNZNzM2LUllV3lCTTIwYWs3WWo0SFk0amRnc1ljcXJReXRoMUVXM1BIdVA4?oc=5",
-      "source": "DW.com",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T00:51:14+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "47be8f70a3eb",
       "title": "UP clears expressway expansion, logistics hub and semiconductor policy targeting 40,000 jobs",
       "summary": "UP clears expressway expansion, logistics hub and semiconductor policy targeting 40,000 jobs BusinessLine",
@@ -1022,8 +1004,28 @@
       "source_count": 1
     },
     {
-      "id": "90bd1de5cd3c",
-      "title": "Delimitation Commission set up: rules and safeguards against gerrymandering | Current Affairs",
+      "id": "8478faa6fd57",
+      "title": "World welcomes 2027 with fireworks, music and riots",
+      "summary": "World welcomes 2027 with fireworks, music and riots Al Jazeera Wars, Disasters, AI Fears: What All May Remain Old This New Year NDTV New Year's Eve celebrations ring in 2027 around the world. See the photos. CBS News Photos: World welcomes 2027 with fireworks, music and tradition Al Jazeera Fireworks light up Sydney and Auckland as the world welcomes 2027 with heightened security Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
+      "source": "Al Jazeera",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T23:59:53+05:30",
+      "corroborated_by": [
+        {
+          "source": "Al Jazeera",
+          "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+          "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "id": "0d59b2289da3",
+      "title": "Delimitation Commission set up: rules and safeguards against gerrymandering",
       "summary": "Delimitation Commission set up: rules and safeguards against gerrymandering | Current Affairs Vision IAS",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tX1c0NGFqMXA0UExWalBZdm0zTnhySTJEcV82d1FiZ2R4MGF3TnRKeUdxeFIwNVRZcFBuUVdNNTdtQ3IyLS1HTkFoNFdSeE5saWZQdVgwWlM2VUU?oc=5",
       "source": "Vision IAS",
@@ -1031,6 +1033,19 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T23:28:09+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "42e9c0f2cd83",
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "summary": "Pakistan: Dozens killed as Baloch rebels target army post DW.com Pakistan says 45 militants, 23 soldiers killed in two separate clashes Reuters Pakistan says 23 soldiers, 45 fighters killed in two provinces Al Jazeera 23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army The Hindu 18 Pakistan Army Troops Killed In Clashes With Baloch Rebels Near Afghan Border NDTV",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaklsTHZmblBmcG00Q0lEYUxzd1UxOVdENE1UOUlpWUpRdzFVTVJfUFF5NEQ1aG10NkprdExjNmtOdl9KdnJCdGVMQjFRVDd3MXFBYkJNOTBfai1EeFhVa3Y0cFdhUHRBRlZYV0hMRDVXQ080T1pod2tMeV94aUNEQjlPT1BzNExYM3ZwckM0b0I5cTjSAZMBQVVfeXFMTmNoQjl4ZWFMTjlpSk1uSFNqU2xMWnB4MTlWR3dhQ0t2bV9wVjItZXJ3d1RoSV9uLVppTVcybVNmVUl3X01ZemxHZklPZjhRbFBBaTBLRm5PUDhtVTNRYVlEMm12RC03NDNZNzM2LUllV3lCTTIwYWs3WWo0SFk0amRnc1ljcXJReXRoMUVXM1BIdVA4?oc=5",
+      "source": "DW.com",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T21:50:58+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1083,19 +1098,6 @@
       "lang": "en",
       "trust_tier": "academic",
       "published_at": "2026-12-31T21:00:40+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "d4595805e8c4",
-      "title": "Bangladesh PM Tarique Rahman sends New Year gifts to PM Modi, 5 other SAARC leaders",
-      "summary": "Bangladesh PM Tarique Rahman sends New Year gifts to PM Modi, 5 other SAARC leaders India Today 'Diplomatic courtesy': Bangladesh PM Rahman sends New Year gifts to PM Modi, five SAARC leaders The New Indian Express Bangladesh PM Tarique Rahman sends New Year gifts to PM Modi, five SAARC leaders Deccan Herald Prime Minister greets countrymen at home and abroad on the English New Year Bd24live Bangladesh PM Tarique…",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc2hCc0U0dFdxeWdLVWk1Y1U1RFpkeV9uWUMtZWJrY1hOT0xQQ1hMaTRZcTJDa3JoZFhlNW1VZENrT0U3NlJ3bTBLN0lyNVpGdUxSd3pSTGtYSFlSQnpOdXJIU2FpWF9kQ0Qwc0VabThXTnl3bHEtUFhLX05mR2syWHYwYl8tOFVDQ1phOFQ0OHhmMjB6VDVrQjdhUEdXWVk0MjJYbkhkdjJMcGs1MWJkb0hlQTFMLWZtTFFnOXROSW41TDB5OWtlV1dmN2Y0TkFFR01iM1NpaFZRUDIxdjY0SEtidnBmQdIB6wFBVV95cUxNSkJ0S19ob1hDbG5LQUQzMk1sR01zRFNGaEMyNmtJdk1RVGRTWWMtQTVXZDF5ZzdnTUROMk9tUHVxUlRoYVF4S1lidi1PTVN0eVdRY2VOUUdLWTI3bXRrcWRreHRVcV9ETEoyU1liRFhCS185ZlJQUjRvYko3VC1QMlQ1ak5iUmpFVlhVTGdLbjYtLWZodU5RVmZqX0lESDFCazJHcC1FLU5Ma0NwSHM1czlfU082dldsbk51MDJDcHczcGNfNnZhZGlyYnc2OGVzTDd4WGxpdWNHVUlNTF9HVk52em9WZlJLcWw0?oc=5",
-      "source": "India Today",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T20:52:44+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1164,7 +1166,7 @@
       "corroborated_by": [
         {
           "source": "Times Kerala",
-          "title": "2027 പുതുവർഷം: ആഘോഷത്തിമിർപ്പിൽ കേരളം; പാപ്പാഞ്ഞി ദഹനവും ആഗോള ആഘോഷങ്ങളും | Kerala Welcomes 2027",
+          "title": "2027 പുതുവർഷം: ആഘോഷത്തിമിർപ്പിൽ കേരളം; പാപ്പാഞ്ഞി ദഹനവും ആഗോള ആഘോഷങ്ങളും",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYS1neU1HZnJLUFFuSnJCWXZlZmw1a1lTVDFIZ2ZsajRROWM1ejJ0clFqeG0wUXNRVXc5UFZKS2pya1RQMU1TX2d0UGNzM1pCY2hoRFM2X2NBS0ZTeXZobE5aaWFpTkRhVXlVVW5ybF9NRENMd09ZTk1JTmNaWVF5QzAxZXZRUVBoWmJmbGh2dEFvUm5oQ3B4VXhSTWZlMDhL?oc=5",
           "lang": "ml"
         }
@@ -1246,15 +1248,8 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T16:51:09+05:30",
-      "corroborated_by": [
-        {
-          "source": "News18 Malayalam",
-          "title": "2028 ലോസ് ഏഞ്ചൽസ് ഒളിമ്പിക്സ് പുരുഷ ക്രിക്കറ്റിൽ നേരിട്ട് യോഗ്യത നേടി ഇന്ത്യ",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbFBJYks4M2JtaUZXeDRjX25FMkE5bDhBNF9na0sxcEdibm1LbkhzeEc2emxGRVFOMnNCQnNPS1JfdE5jZXNpc2RpZVF0SzJ1ZnZUS0drNVhXYV8tYnlGdFd2V0Vsb1B5SFZ6RktFRXNLUEFpWWlGWC03QmZJdDd0X1ljLTlRY3N0eTh4QVowMVNkNzJvYXFvM214c18wQTEwNFpCZjRSTDlaZTZobUJyb1o0NFlDRnNLVXVEaC16RWM4Y2pEUnJGLWMxQ0JqM1VjMFFjd3FJNA?oc=5",
-          "lang": "ml"
-        }
-      ],
-      "source_count": 2
+      "corroborated_by": [],
+      "source_count": 1
     },
     {
       "id": "68779410e487",
@@ -1270,8 +1265,8 @@
       "source_count": 1
     },
     {
-      "id": "2021caf21e34",
-      "title": "Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video",
+      "id": "05b72b8fead4",
+      "title": "Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks",
       "summary": "Japan Rings In 2027 As Tokyo Sky Lights Up With Spectacular Godzilla-Shaped Fireworks | Video News18 Japanese Buddhist monks ring giant bell 108 times to mark New Year's Eve | To watch the visuals from the ceremony | Inshorts Inshorts Japan, South Korea Welcome 2027 with Bells and Light Shows Deccan Chronicle New Year 2027: Bodh Gaya Monastery Rings Bells 108 Times In Traditional Japanese Joya No Kane Ceremony…",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVEtUU1OaEliQUhsSWZmRlhyYWpSTW1kSEdGVUU1M2dNRTFfdlEyZC1ZeG1QVzkwczgyOVpTaDhKakxYdTJ4Z1l2ODNFTWtlRUlZeWh0V2xfNnRaYUIzU19XMHVjUGRxdjJ2QWF0dTducml0WEFKTTFrbW93SWl3WVdrcnBlaXprU0p3cVRmNTIybjFvSm4wVUdlMkxlaGp0Qi1Wbkl2SWg4SmVJdHNKTE54X1ZPNmtZejNlQ0V1Z3NhMkZfdXNmQ1FRejFId9IB0wFBVV95cUxQUFI4NnpOaGRadXlkNUVYSDhTMUEzdTlrd0xhQWh6SGljSTdGc0dmTDRHcXRtV0JOZ2llVmNJQ3JpZGZYdkI2enFKeG55cElvcVZNeWJ2VjJ4YW1ld0RVZFpTU3RTNzRhODVOM2ltS09HbmpIMzhOTnRjVFlGSlc5cW9mNF9YMDF5bXF3YkNPTG9HSDdDN1hZenI5RVRsVHJvdXhJazNYamswS3pfcFdqcjV5SlBYSXBnZk9fOG1iRERUVnBIMXF0bTFVZ1hPcG1MeFE0?oc=5",
       "source": "News18",
@@ -1292,6 +1287,19 @@
       "lang": "en",
       "trust_tier": "academic",
       "published_at": "2026-12-31T15:00:58+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "0882d1c18659",
+      "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
+      "summary": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF Adda247",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hMzNzT3FzTURZLXpJSW5lX0VqRXlUbGQyeGk2RHlRdFkzd3lPMVJSaW1USmhjWV9QUGJnbkNOcnFhX091RGpvcHhYZDJKODRiTzlIdTBRV2h2cTdjSXVGNUp6U1E5YUY4QmhwR0o0NDVCUENk?oc=5",
+      "source": "Adda247",
+      "category": "jobs_ca",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T14:52:46+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1335,21 +1343,8 @@
       "source_count": 1
     },
     {
-      "id": "04422bd8cf4b",
-      "title": "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
-      "summary": "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit The Times of India Statement on developments in Cuba Ministry of External Affairs Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help BBC Trump declines to rule out sending troops into Cuba CNN US intelligence has not found that Cuba is developing missiles cited by Trump…",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlQ1U19rR1dDMXlXNTgyQktoQWVBS3dJdndNVFQyM0RjNVdlLVlxZkw3R2VnZ1pFZk1QaTg2M0pvRzl1TmZ5cHBmQjU0YW9jXy0xelpQaXRBcTNpR056azZQNWRYQmtDSFNtcjlYZVZvZUJ0R3FtaG1CaG1QT3oyaFk4eThwZ2lRbHl4ZjdsNmlwMFhkOVRYNWl1YTVFZ0RGMGlCMWw1MXpqZHV6Nm1pdE16SmxSX1Zpam1CLTdyeUVFTTlTaHFnSFRvemJPVVRBTXpfRHhyQXpyTkR3VEQ0MFRhXzgyb25qb1UwS0hqRGRacmVQUDhV0gH8AUFVX3lxTFBiN0lJeVd6MElYRkdsa2h3NGlidHFSaElTVlVjLU1XSzZKdjFWT2hvby1tTDNCbWtkVGx6QUtwQW50TG1UNXFIN3hoS3I4QTY4VDZZX1hGaUJGek52YVRGZHVvRG9sYTJmOW9GVUJYaWV6WWFNTldMMlE0QncyMjdrbEt5S1lwcDc5cTg4Q0NrUFZsMjgtdTVVOUxkd2Zad3M4NEdJRFc0V2xGcUxVRW4xX2s4UHRJNzlWS3JpVTRidUJ3ay1MYVdybm10a2RPTk92SVVvaG55M296VVJ0bDlfM3ZSakxiUjJVTWdtcU5nLXVtQkNUWnl4RVhwbg?oc=5",
-      "source": "The Times of India",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T13:30:00+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "ab94674530a4",
-      "title": "IIMC Announces PhD Admissions for Academic Session 2026-27; Applications will Open on January 1 - pib.gov.in",
+      "id": "0ecdfc1e89aa",
+      "title": "IIMC Announces PhD Admissions for Academic Session 2026-27; Applications will Open on January 1",
       "summary": "IIMC Announces PhD Admissions for Academic Session 2026-27; Applications will Open on January 1 pib.gov.in",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wOWVKVDJ1ZkFmOEo1enE0YnY3WHlzWXJqUWFrLWFRbk5SZ0V5RHlyZEh0czZ3eDhpc3h4RTVGbVBkNkt5M1JCX3Z3SWR4cDctV284RVRmb0ZFbU1NS1FhWWJKYWUxQ2REdTJaR3hTWXdkbzN2c3FVQjBNUFo?oc=5",
       "source": "pib.gov.in",
@@ -1374,8 +1369,8 @@
       "source_count": 1
     },
     {
-      "id": "aca6fd258aef",
-      "title": "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027 - www.pib.gov.in",
+      "id": "5f4056c1098f",
+      "title": "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027",
       "summary": "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027 www.pib.gov.in",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5",
       "source": "www.pib.gov.in",
@@ -1420,19 +1415,6 @@
       "source_count": 2
     },
     {
-      "id": "a59e8dc86e6c",
-      "title": "Video Of MEA Spokesperson Regretting Giving Sheikh Hasina Refuge Is AI | BOOM - BOOM Fact Check",
-      "summary": "Video Of MEA Spokesperson Regretting Giving Sheikh Hasina Refuge Is AI | BOOM BOOM Fact Check",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeElCZlpVcGx2SGpreWw0blpnQ2dhYldqZGRmdkM1clFTYmNkV2poU28xcUlfNG84emdlbElIeTltVUNlSDk5YWlINzh5Y1ZZR0x6TldlZjVrTUx5UWVtb1ZoelJzOW1RQldPbTFJdTlNMkJRd0tPbGJhNTR5UDQta29RczkyZFpLRTlxYnNBTkpLZG9YcTdzNjFhdk1yWEpvMXdjUl9jRGE3MFFIdExKbtIBtgFBVV95cUxOa0RFYmU2MFpHWU9wWW9Cc2lOTjZROHIxRUdrN09yUkw2VnBIZ2xPN1l6Y2lSTHJ4MVZ6QWlIVTM2Y0N4di1SSUhWdlRhNzRlTVpVR21xYk5wZ0VaSThKYXVLTFJwc1o4UnBQVkhOelNCWl9vcDJ1SDc4bjREOHhOQVhNTi1WQUtrMHJCUERNOFJRS3VabG96aldyYkNSRmd6a0pUWEhwZHBBUnMzRFJHNkxGTTNPUQ?oc=5",
-      "source": "BOOM Fact Check",
-      "category": "factcheck",
-      "lang": "en",
-      "trust_tier": "factcheck",
-      "published_at": "2026-12-31T10:34:23+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "85d0d1263db9",
       "title": "Kerala teacher turns school bus driver after driver falls ill: Meet Baby Shaji, who is winning hearts for safely dropping students home",
       "summary": "Kerala teacher turns school bus driver after driver falls ill: Meet Baby Shaji, who is winning hearts for safely dropping students home Education Times",
@@ -1442,8 +1424,15 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T10:15:08+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "corroborated_by": [
+        {
+          "source": "WION",
+          "title": "WATCH | Kerala teacher turns school bus driver after regular driver falls ill, wins praise",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUm00R2lReUNlbFJUMVd6RGdvYVRZNXE3WElJQ2lfZ3Etdzg1Zmd6Z2RBZGwxckVDdFdKbG94MElaeUl5UFFqazZuZzRfclhubVgtVXVVSlN5VDVHZWdLN1pfUlZfTVNScFNud2NtXzd3blExN2FYRURDS2xkemVpTWtCeUpzM0puSno2SW0wT2VFUERMNUhiZDVHQm5jMkVNWlplZWZlQ1NYMWN3WDZQWkt3T09pN2dKbkdnQU51TlJoQ1ZHUlFCYTVsczZXbWfSAdQBQVVfeXFMT2YyRUY1dlRLOFhKSnNuMjNueDdKaERSNmRjQ1BTMFcyUTdGbHlEdkhNNm8zMzlYN2ZkMVpGSm9qMHJHNWFlNm5YNkpfX1JneDh0cGlic0x2dkp4RW1wMXhCNmFNOWVuQzNnR1d3MEUzVXY5aEItMmdUXzF0NHIxcnZNaFBqQUV2N3dHTmJqZlBEUmJIdllFWVdEOGN0RkZTaFF1RmtLa2hKWXZoT1R0TDF1NDNaNjdOSkw0ZHFOcnpaZUQzV1h0cFU1elctUUl0a0wyYXc?oc=5",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
     },
     {
       "id": "808f52222153",
@@ -1468,26 +1457,13 @@
     {
       "id": "4a6bc3bda9d9",
       "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "summary": "Oil prices spike after reports Trump considering new strikes on Iran Al Jazeera Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options Al Jazeera Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC Trump Tells Advisors He Wants To \"Topple Iran's Regime\": Report NDTV Trump Weighs New Round of Major Strikes Against Iran The New York Times",
+      "summary": "Oil prices spike after reports Trump considering new strikes on Iran Al Jazeera Iran war live: Tehran to host talks as Trump says no attack ‘imminent’ Al Jazeera Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC Trump Tells Advisors He Wants To \"Topple Iran's Regime\": Report NDTV Iran ‘ready for war,’ Foreign Minister says, as US considers strikes Deccan Herald",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
       "source": "Al Jazeera",
       "category": "world",
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T08:58:38+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "c644f0a4a4a0",
-      "title": "Journalism icon K. Thomas Oommen dies: Poorna Jagannathan honours late father-in-law",
-      "summary": "Journalism icon K. Thomas Oommen dies: Poorna Jagannathan honours late father-in-law IndulgExpress",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSjhfdFQ2bVhWRFlLdGYyRkdUMzVtOUMzVGNIUkxxZ1UzNXVGcXUwUVMwX1JTSkt1RFVJdXgwbnFMUXNCXzJaVk5GYTFDS0Nvb1FwMlExbmt5MldENFhLN2tTekRLcXRXZkRBRjVhdV9qVGhxdW9uNWpCRmlEeXZUUzRwMkxOTGFrb3hxbGIteUxpTllNYXM3VURkeGFUN1JrekVzbFhhNDJYMzFtbllRYUxabEtwODNmeTZwVkpGT3FJdWwyZnVGNWZuczdMRDlJeVNJdzQzb2g2WWdydWlJRHRFWdIB8AFBVV95cUxPUjU1SHNGeFhvZUtMN2QtTnFpOE9tbHJjNEhGZVJKdzRyMk55X083bUFKaDBkMFZmY2JZNm9vVnN6WWtLcFdTLWp2RkhoUWZBTVc1OW80LVdBOXdRdTVkd2ZEeGFYYUVEVDlOY2hmbGpYTVh5TXZKQk9aVWt2WS1pcWZMYzVSWGpaaFhXYU1HWmhxSVNsTVl6aFNuWHdGVkc3VUk5ZXN0aVM0cDlOWWc0c0RlVWh5U0xYYmxmeHpUcmp6Q1BDZ0d6c0FEMGtPSXJ1ZEQ4c3NHSlRYNHVSSENFVWxSeFpDbjNXcFBpbVZLUng?oc=5",
-      "source": "IndulgExpress",
-      "category": "local",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T08:39:56+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1501,19 +1477,6 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T07:23:01+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "fa1df5db8e64",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News (World)",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T07:20:23+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1583,17 +1546,24 @@
       "source_count": 1
     },
     {
-      "id": "0ae53e706dff",
-      "title": "Diamond interposers route heat away from processor hot spots",
-      "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […] The post Diamond interposers route heat away from processor hot spots appeared first on Electronics Weekly .",
-      "link": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
-      "source": "Electronics Weekly",
-      "category": "studies_eee",
+      "id": "7a872c92240f",
+      "title": "Trump signs law to keep Chinese cars off US roads for at least 15 years",
+      "summary": "Trump signs law to keep Chinese cars off US roads for at least 15 years The Times of India Trump signs legislation to ban Chinese cars from US market BBC China vows countermeasures over U.S. law banning Chinese cars The Hindu China voices opposition to US vehicle security act, vows countermeasures CGTN The U.S. Has Banned Chinese Cars.",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONHp1M1kzTVdBMDFoUWxLOEZBNEk4c3JPT25NMERZOUhWQnFnTUhKdXlQbUVpM1VRTWFpTDV2U19Dd1RQQ1dobFpGdEg5aDEzUDVDeXVsOXp2bGlpMGs2d3pja010VG5lUGt2QnRFcmpDSlhvTFFUVXltc3ZFZkZReDRuUkFRY0RBYnpLeGx4ZklnSzFBeWFjNVl2WWZBM21PbU5DOHh4ZE1LRzFmQWtBUDhnR2cxMGRIVmQ4ajdOS2RpV2RvS2JCN2ZYcmdWQy05YW5PMkY0aXZfQdIB3wFBVV95cUxQSURkZDN0UEVYc1hpRVRQVllrcEM4OFhWbzhtblhleUo2M2U5MV9ZcFN0dlhFajh3WDlXb2lXWHNNeHJBbnM5YXBQdzJWdDNwdUlGN2Fxa1dSX3ZjY1pZYlVzWmVJckpHMmo1Y1BmTzAtbXVOVzJNaVVmQUMzV1ozdG1ObTZLQlE3Y1MxdWhCZGxuMkNWYjdRemNjZUFyVWNfRWZid01XeFdUN3lNR082WDdqRVF4MjlnVTRTX04xR1EwMTljS0NFcUV5ZW1TV1pnSkVCTmEyaFBSY2JhWWE0?oc=5",
+      "source": "The Times of India",
+      "category": "world",
       "lang": "en",
-      "trust_tier": "academic",
-      "published_at": "2026-12-31T06:06:11+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T05:18:00+05:30",
+      "corroborated_by": [
+        {
+          "source": "BBC News (World)",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
     },
     {
       "id": "a9226f07e24c",
@@ -1635,8 +1605,8 @@
       "source_count": 1
     },
     {
-      "id": "4896625d9b5d",
-      "title": "Keralam: Revenue officials survey AKG Study Centre land - The New Indian Express",
+      "id": "4a79ae72199f",
+      "title": "Keralam: Revenue officials survey AKG Study Centre land",
       "summary": "Keralam: Revenue officials survey AKG Study Centre land The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnFyN1g5YnE4OFhBa2lJTU9kY0ZsN3pSWFpOM1l4WkluQzBpR0d6VFV6U3YzYlZGS1J4WjhKN2JvbVU0MUsxYnNSVHpOUHVxamVVUmNZRmplOUg1MGpkZWhDTjhWa3NON2ZLamxjU19jTU9rZWRpN0g4NVZwNzdwVEN1OS1vaTd2WnBuS0M1cjB2NzdqbjBiNGQtLURPMThwNUpCdHlwNmpxS0w0ZGNyVDgyd9IBwAFBVV95cUxORjYzNGdBSVhfTy1XSmFTRjVnVjZ6aTk2WktQOVRrTVhKWHhJN3g1SGVjUXB3YWVicWFDVG9qLTllOXluYjRaazZBMElTdFZlU1FOR2dtYTZ1czhOUXh0dGJyeXo1dHg4d1J0elp4TC1keGZFdWsyOFZLM1JhcHRhcGo3eHZPM0I1akRZVUFFUm56RzNvZDdxM3JPd0FvejJVUmdqY2Q1YjRVX19VR3d0RlQzejVqSnBYTzFMUUtUc3g?oc=5",
       "source": "The New Indian Express",
@@ -1661,8 +1631,8 @@
       "source_count": 1
     },
     {
-      "id": "fbcd4550de93",
-      "title": "Kerala Film Chamber teams up with ABC Talkies - The New Indian Express",
+      "id": "367a0cb3f7ec",
+      "title": "Kerala Film Chamber teams up with ABC Talkies",
       "summary": "Kerala Film Chamber teams up with ABC Talkies The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdktGT1o4U0s0WVQ0N2pCTFQ1cDZxZHJBVzNvWnAwZDNaNmdsTGVhVFhLQkhmQngzXzRzc0pFRVFFOVJLem5aNGwwTm9rdDRXWXpsTDUyV1RWUXg3a0lONVNfY19fT0Z4YzRKckxCbXFNVVpLcmtoZnpfRTU5dnlQYVJycmh4WW1BZm9oQ2daczdKakNZLW9paHVwYkxyUkVUMEV6STdXc9IBtAFBVV95cUxOZ1RHV2NRZ2hpNHhSQVhMX3h6enJOaDVBWDNmaWxyd0RXakFjRUZUSUxrSEkzdVpST05GT0ZPZWlrMFFOZzdXN216dFhObHpNWDVWYXZtQjc4NkdrWjhUNW9HSWgzaFB3bFd2Sm9JdDl5SVR3aDBsTXB6Yk9OUlBrTUtjX0FEYmIwaWUyOU1hV0pqa1pjUEtqZGVqUnVwd2dVSFgta05Vdjh3dDNHQ04tdjlPajE?oc=5",
       "source": "The New Indian Express",
@@ -1687,8 +1657,8 @@
       "source_count": 1
     },
     {
-      "id": "d326ae6495e2",
-      "title": "In 2026 | Engaging conversations from interesting personalities in Kerala - The New Indian Express",
+      "id": "7f75d2e0d260",
+      "title": "In 2026 | Engaging conversations from interesting personalities in Kerala",
       "summary": "In 2026 | Engaging conversations from interesting personalities in Kerala The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbzJMeEszY3F1YjRJazljUHZXQnBkV2NkbTV5MEhfQXZzeTBlTzJTLTlBSjJyek1DSnUtaHpBUGpYbWxuTy1pZ1FtMlBSQ0lGS05NM1U4UnRhYjJEU25heDVvSTVVQnczUXpJcHUwcXVUa2tiVGxzUDlfOUhuRndXNDNVeml2Q0Z3czFrS1RnZGxNMjc0a0x6MzBrdEg5djhkUW80cGZNZHdjNXo2Z1Y5S0JyLTNYc0NmTnpMWXN0WW5rajNaeklNV3Nn0gHXAUFVX3lxTFB3TFRCMjhoMkpUbkRib2pMd0JCLW5fcFdEVlo4QzZJaWp0dXZudDRjaTlfcTZoYy1xYXlwYTlkamttNFgzVWxKRTlRR2ZKd21sR3VrejN3d2JPTWV2YWE3YnIydnViNWpYZjNibkRkaDNQeS11eDVUMFR2Wl9qSzhxcXJSdHpUNktPeU82UmwyUFpfQURUVGpMWUQ1NnJSb0Jfb084RUlqUnR3dE95UjVlWkVHTGEydEpSdlRSNFAzNXFqMFVBUi1qd2FwNllWR0txcHNpc2VB?oc=5",
       "source": "The New Indian Express",
@@ -1726,6 +1696,19 @@
       "source_count": 1
     },
     {
+      "id": "fd2dbfb11039",
+      "title": "'Will never surrender and kneel': Cuba sends firm response to US 'empire' after military airstrikes",
+      "summary": "'Will never surrender and kneel': Cuba sends firm response to US 'empire' after military airstrikes The New Indian Express Statement on developments in Cuba Ministry of External Affairs Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help BBC Trump declines to rule out sending troops into Cuba CNN US intelligence has not found that Cuba is developing missiles cited by…",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONmlBNVZKdXRGdFJMTHdJZUMxdU9Pam85ZGticUM4czNpdEpQeW41cS00R20tT0hiWV9UTlZTamY1WjdCcHFMeGlTMXBGeldOUnBNWU5tRHd1Q2t1NmZ4VG9CTmd4LWlRaVJvb1R1NE1Fa3VPUVFvS3NqZ0NHUmF6dWY2bGtuM3JyNHdMcEFJbmpJN0FodHl2Z3VHaXN4Q3RaX3IzN0w5dWdYNFNfOHBJSXRZa3dWTE1JbThTMWpTUXZ6dkV0eFdWalc4NXBsaHpUUk54a0RqTjEzT2t2WFHSAesBQVVfeXFMTXJaVm5UVDBPVFdGVldfcklOdC1Ha0FwbXRWOEI2V2hoalM2TDQ5XzMyNzRhYkZfZmdPa0pJc2xlLWJaQnd2UlRjYzlRLXlIODFpcmhnVFpnd2hWVVhRdDhkc0hweEo0N0ZET05vQjdsdjVBMGNfaWV0ZkNPY3hhOC1xVFYxMU1heHFFeGp5V2hWWmFXZ1o0a3BXUldFUTJPQWN2U1hFU1VjSUl0ZU1obW9CRzhJZ09YUFBsUDZQeHBPOHNYdGdnRlladnBuUzg4ekcwODVrVl9Sc3Jjcmw5b0pSZWdIRUpyaDVGZw?oc=5",
+      "source": "The New Indian Express",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-30T18:06:14+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "0f958e107506",
       "title": "പുതുവർഷപ്പിറവി വർണാഭമാക്കാൻ പാപ്പാഞ്ഞി റെഡി | കോട്ടയം കാർണിവൽ: പുതുവർഷത്തെ വരവേൽക്കാൻ പാപ്പാഞ്ഞി റെഡി",
       "summary": "പുതുവർഷപ്പിറവി വർണാഭമാക്കാൻ പാപ്പാഞ്ഞി റെഡി | കോട്ടയം കാർണിവൽ: പുതുവർഷത്തെ വരവേൽക്കാൻ പാപ്പാഞ്ഞി റെഡി Mathrubhumi",
@@ -1739,8 +1722,8 @@
       "source_count": 1
     },
     {
-      "id": "a646cbf4b0aa",
-      "title": "വീട്ടിലെ ഫ്രിഡ്ജിൽ സൂക്ഷിച്ച മുള്ളൻപന്നിയുടെ ഇറച്ചി പിടികൂടി; പ്രതി ഒളിവിൽ | Nilambur Forest Vigilance",
+      "id": "fb6c6155ce2c",
+      "title": "വീട്ടിലെ ഫ്രിഡ്ജിൽ സൂക്ഷിച്ച മുള്ളൻപന്നിയുടെ ഇറച്ചി പിടികൂടി; പ്രതി ഒളിവിൽ",
       "summary": "വീട്ടിലെ ഫ്രിഡ്ജിൽ സൂക്ഷിച്ച മുള്ളൻപന്നിയുടെ ഇറച്ചി പിടികൂടി; പ്രതി ഒളിവിൽ | Nilambur Forest Vigilance Times Kerala",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb01RdjdXRmVzRFo2bUFlYU5aRlVxZlJoSHVsSFBJQ1FIbjdFd01rM3p5RFczamFkRGtMa3NHRngySWJLVVZEd1VuNm93S2htanVfcDNDZ1pBVEk1Z1RDbVl0SnlWOThMUlliS0V0X0VaZDR3RkNXaFdzZHU0dWI0Wkh6RmhtTXBTQ0R1T1RhR1R4ZFVQeEJmNDhfSkFJc3c1SklENzFmVHRoMmtSY2JmUEJUSXd3eWdtMWxVX0VR?oc=5",
       "source": "Times Kerala",
@@ -1752,8 +1735,8 @@
       "source_count": 1
     },
     {
-      "id": "dcea05850a57",
-      "title": "News & Editorials 30 December 2026 | UPSC Current Affairs",
+      "id": "20d06ef29a4d",
+      "title": "News & Editorials 30 December 2026",
       "summary": "News & Editorials 30 December 2026 | UPSC Current Affairs Drishti IAS",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHpIN3pFcVhLbzlUTEtpNWVocU91MktxVG1DamZocFdlelBkVjlyb2ozczVVNTliSzJ1S1AwSWJZaUhsd29XZkF6eVRDcGZ4REJicHdpbVFSenpIZlh5Qk5KYm9LaGJweTA5bkxVNFYwTFhRZFVBZXRyYUgtRHg1VHJWVE9YS0VxeVdOSS1JZnVVVkFxaU1OczNB?oc=5",
       "source": "Drishti IAS",
@@ -1817,8 +1800,8 @@
       "source_count": 1
     },
     {
-      "id": "df56e259cd54",
-      "title": "DRI seizes massive 146,000 kg illegally diverted subsidised urea in Chennai; attempted illegal export to Sri Lanka foiled - www.pib.gov.in",
+      "id": "e45411f05c24",
+      "title": "DRI seizes massive 146,000 kg illegally diverted subsidised urea in Chennai; attempted illegal export to Sri Lanka foiled",
       "summary": "DRI seizes massive 146,000 kg illegally diverted subsidised urea in Chennai; attempted illegal export to Sri Lanka foiled www.pib.gov.in",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4b3NSN2hqSVE4YWtMYk1mZzdQT19ZRllndVdBek83cWYzbVgtdXY0TU1KeVB3a2xmcVBtMWpKZXI4SklpVFlVZXh0aUx1cUxHMzlHYXZmQVlHMG1NRkIyQzN5ZmhLU3Ja?oc=5",
       "source": "www.pib.gov.in",
@@ -1839,12 +1822,19 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-30T12:48:08+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "corroborated_by": [
+        {
+          "source": "Shiksha.com",
+          "title": "GATE EE Admit Card 2027: Download Link Soon, Check Steps, Instructions",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaV9IZVctT2xkN2FYX0NUd0ppWHlJQml5TmlTRkNSMkg1VWNGeng0U3lJSW5odDMtQkpEYU5pNE5kUWk0c3dzd1VXZ2lzSWVscVl6VXlXSWVaVUpHM3duUU10U1h1SjlnamxId0FYOUtOaU93QUY5MFhxVEloc3hDMm9Waw?oc=5",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
     },
     {
-      "id": "2d4b0f5b6446",
-      "title": "NHAI Successfully Launches Multi-Lane Free Flow Tolling System at Badarpur Toll Plaza on Delhi-Agra Section of NH-44 - Press Information Bureau",
+      "id": "062224e5a0fe",
+      "title": "NHAI Successfully Launches Multi-Lane Free Flow Tolling System at Badarpur Toll Plaza on Delhi-Agra Section of NH-44",
       "summary": "NHAI Successfully Launches Multi-Lane Free Flow Tolling System at Badarpur Toll Plaza on Delhi-Agra Section of NH-44 Press Information Bureau",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52TzRvV2pvQmx1X180YmtpZkwwQ3hrd1R2Mkh3Tm5mT3lXcEtuUWI2Um4zU24zVGZXellpZ2R0RkU1S0xtSHdMdUc1bXJJTGpsOG81MHhtT2FJX1g2MEsyUTEzZUEyMFNtWG5xZ3BubDNXVm5EUEg1OGNxMXlKdw?oc=5",
       "source": "Press Information Bureau",
@@ -1856,8 +1846,8 @@
       "source_count": 1
     },
     {
-      "id": "b68484439ff5",
-      "title": "Under The Current IT Rules, 2021 Framework, OTT Platforms are Governed by Age-Based Classification, A Code of Ethics, and A Three-Tier Grievance Redressal System - pib.gov.in",
+      "id": "2f3eef9d4902",
+      "title": "Under The Current IT Rules, 2021 Framework, OTT Platforms are Governed by Age-Based Classification, A Code of Ethics, and A Three-Tier Grievance Redressal System",
       "summary": "Under The Current IT Rules, 2021 Framework, OTT Platforms are Governed by Age-Based Classification, A Code of Ethics, and A Three-Tier Grievance Redressal System pib.gov.in",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aRkFvUEt3OHRqNWJlM09TN1NlXzdUb0daakZxdUdKQWR4eFU2dHRLR21Ha0hWUjE0V0dSWmtSRm5vclFpUEdIeEphZjdKenR1X2M5WE5QZ2pUQVJJckhwV2Jfd1kwTXVkaHkxMm1LWEtmZUNhLUo2OUJodDc?oc=5",
       "source": "pib.gov.in",
@@ -1869,8 +1859,8 @@
       "source_count": 1
     },
     {
-      "id": "d12429c3c33b",
-      "title": "Testing of Indigenous Hydrogen Train Completed on Sonipat-Delhi Section; Train Set to Connect Delhi with Jind Following CRS Inspection: Sh. Ashwini Vaishnaw - Press Information Bureau",
+      "id": "9e02f137ba05",
+      "title": "Testing of Indigenous Hydrogen Train Completed on Sonipat-Delhi Section; Train Set to Connect Delhi with Jind Following CRS Inspection: Sh. Ashwini Vaishnaw",
       "summary": "Testing of Indigenous Hydrogen Train Completed on Sonipat-Delhi Section; Train Set to Connect Delhi with Jind Following CRS Inspection: Sh. Ashwini Vaishnaw Press Information Bureau",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lZlFCNFdCQ3FUN1dldzVsREFkOTJXY2laaUgyMUdWUjZxbmw3ZVpnTmx3UHloTndpdzd5UXVfcXpoRkstZGw0OUNZTGxHZjEzWVhXbTBjT0JXZmtSVkVvZkdKWG9ZSC1QYU95aDN0bkNrQUFrLXMtVG1FRQ?oc=5",
       "source": "Press Information Bureau",
@@ -1880,26 +1870,6 @@
       "published_at": "2026-12-30T11:00:00+05:30",
       "corroborated_by": [],
       "source_count": 1
-    },
-    {
-      "id": "3b9f945202b8",
-      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
-      "summary": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News jeevanutsahnews.in",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHRPVTRubTZjY05UWUoxT2lDMnNmSVZxUDh5MkRwSmNJRWhYbUE3Z3hKU1BiQlRaQWxmMzBiZ2RQTWRsRjVZakd6MldwNnBabkhiTW9xTjhsZmJXOVluTDh2czlqMkVWZk9aV1FzUDExR3YzdmFwUHVrbXdwa2JqbW9XT2JCbnF5V2c?oc=5",
-      "source": "jeevanutsahnews.in",
-      "category": "jobs_ca",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-30T09:50:12+05:30",
-      "corroborated_by": [
-        {
-          "source": "Shiksha.com",
-          "title": "RRB Group D Recruitment 2026: Indicative Notice Out for 35,600 Vacancies; Application from Jan 5",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMGQ0Vnc3QjM2bXdMc2N4eFRUOURPa24yWnh3SzI2cmx1N1NrcGVVSUh3ZC1JRElmVHVaMTJuSWRhOU84U0ZBcHUwbWUwUVh0cElGNUxtWWZnZVJSUkZUTlBYQk4zTFZtSHhsUUt3RGszMGhEa2hwdUtCNlA3UktteHNnbUI3Sk1rME8zZnNNakUwUjlzOUxmOHNGOFlyUjNWMEo1X0U0ejhZUnVONHZQSlF0dHlvaFZlV0Z4UkNOWno1M0Q1VXVGdVMtdnJTck54eHFGajFodUFRRlhvOUxNZjNxUE4zZw?oc=5",
-          "lang": "en"
-        }
-      ],
-      "source_count": 2
     },
     {
       "id": "0b54ce5ba816",
@@ -1915,8 +1885,8 @@
       "source_count": 1
     },
     {
-      "id": "d8946170ec6a",
-      "title": "NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Quality of Medical Education - www.pib.gov.in",
+      "id": "7597da297bb8",
+      "title": "NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Quality of Medical Education",
       "summary": "NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Quality of Medical Education www.pib.gov.in",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWlkUFZicGQ5NlA1SEVlNy1KV3ptakhEbVNHemFJSm9idWc3VmJGZFVnM2hhZHBQeHBiQUhJQVlqazJMb1JEcWtad3dJelZTUmo2cHZhTC1PN2p3YjVFVnZrY1RCYTczWFFZUktPVGVheGo2R2JTNURySkNZNmNCag?oc=5",
       "source": "www.pib.gov.in",
@@ -1937,8 +1907,21 @@
       "lang": "en",
       "trust_tier": "factcheck",
       "published_at": "2026-12-30T06:19:15+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "corroborated_by": [
+        {
+          "source": "BOOM Fact Check",
+          "title": "Video Of MEA Spokesperson Regretting Giving Sheikh Hasina Refuge Is AI",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeElCZlpVcGx2SGpreWw0blpnQ2dhYldqZGRmdkM1clFTYmNkV2poU28xcUlfNG84emdlbElIeTltVUNlSDk5YWlINzh5Y1ZZR0x6TldlZjVrTUx5UWVtb1ZoelJzOW1RQldPbTFJdTlNMkJRd0tPbGJhNTR5UDQta29RczkyZFpLRTlxYnNBTkpLZG9YcTdzNjFhdk1yWEpvMXdjUl9jRGE3MFFIdExKbtIBtgFBVV95cUxOa0RFYmU2MFpHWU9wWW9Cc2lOTjZROHIxRUdrN09yUkw2VnBIZ2xPN1l6Y2lSTHJ4MVZ6QWlIVTM2Y0N4di1SSUhWdlRhNzRlTVpVR21xYk5wZ0VaSThKYXVLTFJwc1o4UnBQVkhOelNCWl9vcDJ1SDc4bjREOHhOQVhNTi1WQUtrMHJCUERNOFJRS3VabG96aldyYkNSRmd6a0pUWEhwZHBBUnMzRFJHNkxGTTNPUQ?oc=5",
+          "lang": "en"
+        },
+        {
+          "source": "BOOM Fact Check",
+          "title": "News Outlets Share AI Video As Sheikh Hasina At Kolkata Airport",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWVXd0FlWnpqV3pNNFV6MGJCTzVGRnF0Z0tMQTFZQ2dZa09vNnFBYlBOSlY0aV9hRkRiT3psQk1sbHhRME51b3NXaHgwRXRib1UwRzlQNXNJRFNUVWhxQ1hUN2lDVEZkX2RIajhsREdTcjNELWRQUzZtMnJrcVNjTUVDOVRvM3dwa3NiNlpUUjV1WnB0aDJpV203dkEtZHBDNzlBSWlMQkhSUHl2S0luTUZOTHktNTVl0gG-AUFVX3lxTE1aUVRWM1ZTbTNid2RCSFY3cDU5cmxxbW9oallxVmpzWThUYzQydHZFc3RjdWQtVTh2WEJ5N3l4bFB3djhjSkQzb0xLZUNUaEJyRmZHWEJxM1RMcm1OTXNIQlhEV1lTMzhGeUNtb0syMGhtY2RUVXVzVlhyZjJzZE9PSjVkcU0zb0p2VExQaUVOTVo2YjRZck1CN3RFYkMtd1RoN0lvODZncTlfeGxSdlNLdUlJeGR1RmFVa09GMWc?oc=5",
+          "lang": "en"
+        }
+      ],
+      "source_count": 3
     },
     {
       "id": "7b093261f34e",
@@ -1963,8 +1946,27 @@
       "lang": "en",
       "trust_tier": "factcheck",
       "published_at": "2026-12-30T05:06:21+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "corroborated_by": [
+        {
+          "source": "Outlook Money",
+          "title": "WhatsApp Message Promises Rs 2,500 For New Year! Here’s What PIB Said",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNak5obmNhQ1pqcWFueExlT1U5eEJrTWhnQlBDNlFWTGItZGc0S3pYcEFTNWswbG5LWTRYUzdPOW9FampyRC1pVXFlUzVDQVRybmpRYVhlVExTYnlqc0VPMTl1S1ZUbHF0a21BSkFPdDRMdVRsaVY3VkN2aDFWejRXZjAtY0x6ZEtXcTlZNzRYQTVlcm5RZ0tNU1JKenJkWVdJX3fSAa8BQVVfeXFMUFhxYnB0bEVsMnZxbExVZW54UnoyRy01S0FjcE16bldQNTlKZnQ1RDN1bzM2aFNWRXRGX05lM3VJM3dURnlxSGFnZVIzOWJiWm14TElxRjdfRmt3Mi1Udk9ab3p1M0g2WTdCcElUUjQ1aVBvZmlvT0UwQXd5aTE5akZVRWhzc1NsMy1WRzdlRXVNU1VNWEcwbFk4V2diM1VwQ3hLSjRkdGVYY2dEOWd3UQ?oc=5",
+          "lang": "en"
+        },
+        {
+          "source": "Livemint",
+          "title": "Did PM Modi announce ₹2,500 New Year cash gift for every Indian citizen? Here's the fact check",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTjVjUy1vWGgyOG11X2NzMTB1Y1NVcWNRNW01bUlVQ0E4SmlKRWp4dW92ckVpWmJCZ3JZbUFLTkJKTnN5T2hrQXRyOE1ON0k5VVZFaGxwTDFjek9vR1JnWGxwOVhKWFJHZVB6Z3g0VG96NlZBNjA4aEMxa0xtTnVYbVQ4Q21fbUtvWjM2cFdzWlU2X3FIWHJLWnpTQURCVjVvWW5nSEIxSDFobmt6OTI0eXJybGVLZFBpcmdwT2pablNSZUdVbUVPYmIzbEhVbEFuSi12eGc0N0hVY29sX0RnVtIB5gFBVV95cUxQeWZlSDViN3NjdnNPNlJWaVBfNDd0WkZoX1psMmJiVWtXVTdTbEExakNFNW4xMVU5ei03N2o0d2NHUzM5LWd5ZHNGVXBob3ZjazA5eWk4YjNIZVRBbElMNDNBNVYwUktfRlV0QWZSNWY3d3ZadElkejcxclJEeGFIeG5NY1VjUE9ab0k1eFVCUUVBMWJMSF9XczhGSk1SSGJOX0FNVXd2cVVfTmZpVjFlTFJ2cVpacGNtbkkxNW5NNXByeV9XanBGWjVOcDU1UHlHNnlFaDBfUHNYWFJURnpTQXBmek94UQ?oc=5",
+          "lang": "en"
+        },
+        {
+          "source": "India Today",
+          "title": "Don't click, that Rs 2,500 New Year gift message on WhatsApp is a cyber fraud trap: Govt",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc3YyUzRhNHA0cjFRME9nbTRXSVNXamdfQXQ4RHAzT1pObVNHeTFHODBoYmxJdm5lNjFSb0paNTNORk9CRVlUajM5SXBNN2ljQ3FsZVdkc2ZfMXRUZVd6UkI3Qk5LZ25MZGh4dllETTl1a1g0cmpOR280SUxLVl9oLW1PUktiXzFKaHFhY3d0LV9WamRsZ24wdXJVOFNEMWZFQUZiVm1fblFiZVJMZ0JZU0R1dzRBcFE3al9xN2FuTzY2eFE0YUxRVE1Tc29rQUxBaG94RFJXZjZWZVFRTDIzUXZkR3pVd9IB6wFBVV95cUxNRzJIUHk5cEhVbkxYTUpDT3BBMGZMMG9PNkVZTV80c2RFUmIzdzNqU0ZNVDRyZzZrQmtRY0VoQjk5UWVXd0cyR2J4UUVpVEpuWU4yeW5Db2RYeFdDTUZTRzNaOHV0dWxBYmw2aTVVTVJFRmQ3V28zaUt6ZllxOF9NSUlzdE9Oc0tITjdiLUtfR19KOTk5ejJOTmNNMnFHVWJDNXphZ3Y4U3o3bkEtcjhOLVNYc2pQSlhacVI1TERVR0NCRmhVanp0MHlJbHJDc0NaaFpHa1pueHl2am5rVHQycUwwTXlYS1RZTWJ3?oc=5",
+          "lang": "en"
+        }
+      ],
+      "source_count": 4
     },
     {
       "id": "4edf2e19c7bb",
@@ -1993,8 +1995,8 @@
       "source_count": 1
     },
     {
-      "id": "88ac782a320a",
-      "title": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket - Press Information Bureau",
+      "id": "39d96e7cd2c1",
+      "title": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket",
       "summary": "DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket Press Information Bureau",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Bb0VjdmJueXpHRXlvR1hLdDRNNjFPTmRwa2tYNDJxb2hxSHVHOVhBNkFjWmd0V1J2ajFibndORlhQWDhMbmlqMkotWVVHVGF5RTVhekppNVV4UnZFNDJ3a1I5NDg2YWdjNE1MT21YUlQzSEZNZl8yUWdn?oc=5",
       "source": "Press Information Bureau",
@@ -2019,8 +2021,8 @@
       "source_count": 1
     },
     {
-      "id": "00e2d4bbb295",
-      "title": "Slopaganda Goes Mainstream, As AI Takes Over Disinformation in India In 2026 | BOOM - BOOM Fact Check",
+      "id": "ce619535af7a",
+      "title": "Slopaganda Goes Mainstream, As AI Takes Over Disinformation in India In 2026",
       "summary": "Slopaganda Goes Mainstream, As AI Takes Over Disinformation in India In 2026 | BOOM BOOM Fact Check",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1hoR3lKYWN1NGRzQUFVbDFrUnZjWlE5Q1VWb1hzQV9wcWsyS2JTTjJ6eS1zRWpuWTU5RFhJaVBkV09rX1IyMDh5WHdINGhvTGtBWkNEYXJJaDlmQ0dKcEMzeHUxSHNjeE5qWWpWNWJpNVpTNlR5Y2FUTkVsWGhIQjFDb3k4eUJaeUVBZno0Ym9wYTNE0gGaAUFVX3lxTE9HTTlRdmdEOXR4Qy1OZ1JEOGZoZWk4NTlRaHBSMlBxSXlWRms4bExqZm5iOUh3NDdZWUxNbkNWUGpHV3dYdGNYRDRkVEJOeWZicmhJOWRZZ0Y1OUdTN0NGdUNRSWV0aG01UGsxM3NENERWdVBLUHhiWWVjMllNNE5kMFd0Si1WeDJ5ZXR5QzJISDFLczBHNHlDdFE?oc=5",
       "source": "BOOM Fact Check",
@@ -2041,32 +2043,6 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-29T13:04:08+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "a5bcabcc7669",
-      "title": "Video Of Attack On Dhruv Rathee Over Remarks On Neem Karoli Baba Is AI Manipulated | BOOM - BOOM Fact Check",
-      "summary": "Video Of Attack On Dhruv Rathee Over Remarks On Neem Karoli Baba Is AI Manipulated | BOOM BOOM Fact Check",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHhUdnVKUy1vNk1WR08xRWJSejhDajlUTEV0T3diY3BpY2xoX1Yyc1BERUJvTnNWVlVxekZPVHpXVWpNT0lQSHAtWWNrZ0NkNkI1a3BlLXp1QTZhUG5ZYVVTOFQxVE1WQWNqVUVBMW9WMENWUkh5M0tIR3REdEV2VGNGaGxIVGFDMnhGSUsxZGMwcVo4WVdQV0NMWFJnbDZSYVJhZFlqc2hibkM1ZHpWWmpTaU45S0dwQ0o3YU1NRl_SAcYBQVVfeXFMTTAzUEtpQk54VzFnT180N1VPZVFNVjJ1YUVuVzhod3ZrSWJGaU9IZ0lta0pLLVpILU5xODBDcm1SVFRYNHl0b2VYRVNLUk94SnpxSTZoeEhPWTlsQnBnWHFZUXB1M28xOVZrVEU5UWM3eXY5bmhyeUU5TGR2RTJrd1g4dmN3dGxDWkkzZWM3TVY0cEV2dTFJQnBBWXBmMUE4NEktMU1UdTFMVnZaWjg1UkZWb1hrR1FHVk1Da1ZMbDNIeHVaU0VB?oc=5",
-      "source": "BOOM Fact Check",
-      "category": "factcheck",
-      "lang": "en",
-      "trust_tier": "factcheck",
-      "published_at": "2026-12-29T10:29:12+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "60df1a964e5f",
-      "title": "Did PM Modi announce ₹2,500 New Year cash gift for every Indian citizen? Here's the fact check",
-      "summary": "Did PM Modi announce ₹2,500 New Year cash gift for every Indian citizen? Here's the fact check Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTjVjUy1vWGgyOG11X2NzMTB1Y1NVcWNRNW01bUlVQ0E4SmlKRWp4dW92ckVpWmJCZ3JZbUFLTkJKTnN5T2hrQXRyOE1ON0k5VVZFaGxwTDFjek9vR1JnWGxwOVhKWFJHZVB6Z3g0VG96NlZBNjA4aEMxa0xtTnVYbVQ4Q21fbUtvWjM2cFdzWlU2X3FIWHJLWnpTQURCVjVvWW5nSEIxSDFobmt6OTI0eXJybGVLZFBpcmdwT2pablNSZUdVbUVPYmIzbEhVbEFuSi12eGc0N0hVY29sX0RnVtIB5gFBVV95cUxQeWZlSDViN3NjdnNPNlJWaVBfNDd0WkZoX1psMmJiVWtXVTdTbEExakNFNW4xMVU5ei03N2o0d2NHUzM5LWd5ZHNGVXBob3ZjazA5eWk4YjNIZVRBbElMNDNBNVYwUktfRlV0QWZSNWY3d3ZadElkejcxclJEeGFIeG5NY1VjUE9ab0k1eFVCUUVBMWJMSF9XczhGSk1SSGJOX0FNVXd2cVVfTmZpVjFlTFJ2cVpacGNtbkkxNW5NNXByeV9XanBGWjVOcDU1UHlHNnlFaDBfUHNYWFJURnpTQXBmek94UQ?oc=5",
-      "source": "Livemint",
-      "category": "factcheck",
-      "lang": "en",
-      "trust_tier": "factcheck",
-      "published_at": "2026-12-29T10:23:51+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -2113,32 +2089,6 @@
       "lang": "en",
       "trust_tier": "factcheck",
       "published_at": "2026-12-29T07:40:50+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "857179750271",
-      "title": "Don't click, that Rs 2,500 New Year gift message on WhatsApp is a cyber fraud trap: Govt",
-      "summary": "Don't click, that Rs 2,500 New Year gift message on WhatsApp is a cyber fraud trap: Govt India Today",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc3YyUzRhNHA0cjFRME9nbTRXSVNXamdfQXQ4RHAzT1pObVNHeTFHODBoYmxJdm5lNjFSb0paNTNORk9CRVlUajM5SXBNN2ljQ3FsZVdkc2ZfMXRUZVd6UkI3Qk5LZ25MZGh4dllETTl1a1g0cmpOR280SUxLVl9oLW1PUktiXzFKaHFhY3d0LV9WamRsZ24wdXJVOFNEMWZFQUZiVm1fblFiZVJMZ0JZU0R1dzRBcFE3al9xN2FuTzY2eFE0YUxRVE1Tc29rQUxBaG94RFJXZjZWZVFRTDIzUXZkR3pVd9IB6wFBVV95cUxNRzJIUHk5cEhVbkxYTUpDT3BBMGZMMG9PNkVZTV80c2RFUmIzdzNqU0ZNVDRyZzZrQmtRY0VoQjk5UWVXd0cyR2J4UUVpVEpuWU4yeW5Db2RYeFdDTUZTRzNaOHV0dWxBYmw2aTVVTVJFRmQ3V28zaUt6ZllxOF9NSUlzdE9Oc0tITjdiLUtfR19KOTk5ejJOTmNNMnFHVWJDNXphZ3Y4U3o3bkEtcjhOLVNYc2pQSlhacVI1TERVR0NCRmhVanp0MHlJbHJDc0NaaFpHa1pueHl2am5rVHQycUwwTXlYS1RZTWJ3?oc=5",
-      "source": "India Today",
-      "category": "factcheck",
-      "lang": "en",
-      "trust_tier": "factcheck",
-      "published_at": "2026-12-29T06:34:23+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "88ac3096ddc9",
-      "title": "WhatsApp Message Promises Rs 2,500 For New Year! Here’s What PIB Said",
-      "summary": "WhatsApp Message Promises Rs 2,500 For New Year! Here’s What PIB Said Outlook Money",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNak5obmNhQ1pqcWFueExlT1U5eEJrTWhnQlBDNlFWTGItZGc0S3pYcEFTNWswbG5LWTRYUzdPOW9FampyRC1pVXFlUzVDQVRybmpRYVhlVExTYnlqc0VPMTl1S1ZUbHF0a21BSkFPdDRMdVRsaVY3VkN2aDFWejRXZjAtY0x6ZEtXcTlZNzRYQTVlcm5RZ0tNU1JKenJkWVdJX3fSAa8BQVVfeXFMUFhxYnB0bEVsMnZxbExVZW54UnoyRy01S0FjcE16bldQNTlKZnQ1RDN1bzM2aFNWRXRGX05lM3VJM3dURnlxSGFnZVIzOWJiWm14TElxRjdfRmt3Mi1Udk9ab3p1M0g2WTdCcElUUjQ1aVBvZmlvT0UwQXd5aTE5akZVRWhzc1NsMy1WRzdlRXVNU1VNWEcwbFk4V2diM1VwQ3hLSjRkdGVYY2dEOWd3UQ?oc=5",
-      "source": "Outlook Money",
-      "category": "factcheck",
-      "lang": "en",
-      "trust_tier": "factcheck",
-      "published_at": "2026-12-29T06:29:16+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -2191,8 +2141,15 @@
       "lang": "en",
       "trust_tier": "factcheck",
       "published_at": "2026-12-28T16:32:40+05:30",
-      "corroborated_by": [],
-      "source_count": 1
+      "corroborated_by": [
+        {
+          "source": "BOOM Fact Check",
+          "title": "Video Of Attack On Dhruv Rathee Over Remarks On Neem Karoli Baba Is AI Manipulated",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHhUdnVKUy1vNk1WR08xRWJSejhDajlUTEV0T3diY3BpY2xoX1Yyc1BERUJvTnNWVlVxekZPVHpXVWpNT0lQSHAtWWNrZ0NkNkI1a3BlLXp1QTZhUG5ZYVVTOFQxVE1WQWNqVUVBMW9WMENWUkh5M0tIR3REdEV2VGNGaGxIVGFDMnhGSUsxZGMwcVo4WVdQV0NMWFJnbDZSYVJhZFlqc2hibkM1ZHpWWmpTaU45S0dwQ0o3YU1NRl_SAcYBQVVfeXFMTTAzUEtpQk54VzFnT180N1VPZVFNVjJ1YUVuVzhod3ZrSWJGaU9IZ0lta0pLLVpILU5xODBDcm1SVFRYNHl0b2VYRVNLUk94SnpxSTZoeEhPWTlsQnBnWHFZUXB1M28xOVZrVEU5UWM3eXY5bmhyeUU5TGR2RTJrd1g4dmN3dGxDWkkzZWM3TVY0cEV2dTFJQnBBWXBmMUE4NEktMU1UdTFMVnZaWjg1UkZWb1hrR1FHVk1Da1ZMbDNIeHVaU0VB?oc=5",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
     },
     {
       "id": "e087a3866f83",
@@ -2241,8 +2198,8 @@
       "source_count": 1
     },
     {
-      "id": "48648deed7c8",
-      "title": "Video Of Anti-Awami League Protest Falsely Shared As Pro-Hasina Rally In Bangladesh | BOOM - BOOM Fact Check",
+      "id": "031b16cc753f",
+      "title": "Video Of Anti-Awami League Protest Falsely Shared As Pro-Hasina Rally In Bangladesh",
       "summary": "Video Of Anti-Awami League Protest Falsely Shared As Pro-Hasina Rally In Bangladesh | BOOM BOOM Fact Check",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUlhQUROYTQzOThZVXZjRTN5YXJJVlk2WXhJVTVna0pZY09BSkE1Q3k5YmRkU05sOUdYTWlyZlVja2xRbFhqeXI4c1JOeVpFdl9wVFd0UjFqMjFCNnluN0t2RWlBUDhkUWV3T2ItYnN3aE9kMWgzMXFaaDgwbndKd0MtTG42MHZpdUtWMlNLdG1qY0dONlhFLU9FT0Y3SkpVTmFIZkJERkQ5Qkd1VTVLbnJKUmJPUkRnSVZBSmNoONIBxAFBVV95cUxNWjJyWi1hOEthNzdTQUdkcmtIWTRqZk15UUhCbVU2ZGt5ZDE5dXhyUlU3eDBnVmNXZzdtWlVsUjNVb25YcGhTeUV3TjRJMHZYekRES1N0eHdxYWM2VW1XTVpqa3ZSbHh1em9hamdrXzhOY0pjUmlDQmFVYUszYmNtelQ5RjFjMzlvUFFZOHBuXzhfY2RINGdON2Q1bG1iTnMtaHlScTc1ejRwX2hCaTZhQnBTdFJPcGNZNmRaX3E4SThrRndB?oc=5",
       "source": "BOOM Fact Check",
@@ -2254,8 +2211,8 @@
       "source_count": 1
     },
     {
-      "id": "edef6d3a8c59",
-      "title": "Video Of Sam Pitroda Wishing Overseas Congress Leader Falsely Linked To George Soros - BOOM Fact Check",
+      "id": "7d18b89dbb23",
+      "title": "Video Of Sam Pitroda Wishing Overseas Congress Leader Falsely Linked To George Soros",
       "summary": "Video Of Sam Pitroda Wishing Overseas Congress Leader Falsely Linked To George Soros BOOM Fact Check",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1BTUXhTdTdHLVcxMWJkOVpZbF9xc1k3YnJod216MDEyZE5Ba05hbjBYU0NlVTlQWlc1Z3FOQVllLTdEWGdzeTNxY1pETnA5R0N6UWFjM1RvTkZnNDh3MTMzR0VNN0h6V09sRE1ZMVc5WnlxenZzakFKdjNvWnlvTmhROFR4OTF0WnlzQk1iQ2syZGRuRkhNQ2l2WlR1X2p6T3ZwSkVjLTJ5WHZvdlB5MmV4YTc2VXVmODl2OGpXMEhJSmc?oc=5",
       "source": "BOOM Fact Check",
@@ -2365,19 +2322,6 @@
       "source_count": 1
     },
     {
-      "id": "5ce269153ab5",
-      "title": "GATE EE Admit Card 2027: Download Link Soon, Check Steps, Instructions",
-      "summary": "GATE EE Admit Card 2027: Download Link Soon, Check Steps, Instructions Shiksha.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaV9IZVctT2xkN2FYX0NUd0ppWHlJQml5TmlTRkNSMkg1VWNGeng0U3lJSW5odDMtQkpEYU5pNE5kUWk0c3dzd1VXZ2lzSWVscVl6VXlXSWVaVUpHM3duUU10U1h1SjlnamxId0FYOUtOaU93QUY5MFhxVEloc3hDMm9Waw?oc=5",
-      "source": "Shiksha.com",
-      "category": "jobs_ca",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-28T08:00:00+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "7a75f3368a7c",
       "title": "ISRO URSC Technician B Exam Date 2026 Out for 61 Posts, CBT Exam on 31 December",
       "summary": "ISRO URSC Technician B Exam Date 2026 Out for 61 Posts, CBT Exam on 31 December Adda247",
@@ -2391,6 +2335,26 @@
       "source_count": 1
     },
     {
+      "id": "c01572fa61e7",
+      "title": "RRB Group D Recruitment 2026: Indicative Notice Out for 35,600 Vacancies; Application from Jan 5",
+      "summary": "RRB Group D Recruitment 2026: Indicative Notice Out for 35,600 Vacancies; Application from Jan 5 Shiksha.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMGQ0Vnc3QjM2bXdMc2N4eFRUOURPa24yWnh3SzI2cmx1N1NrcGVVSUh3ZC1JRElmVHVaMTJuSWRhOU84U0ZBcHUwbWUwUVh0cElGNUxtWWZnZVJSUkZUTlBYQk4zTFZtSHhsUUt3RGszMGhEa2hwdUtCNlA3UktteHNnbUI3Sk1rME8zZnNNakUwUjlzOUxmOHNGOFlyUjNWMEo1X0U0ejhZUnVONHZQSlF0dHlvaFZlV0Z4UkNOWno1M0Q1VXVGdVMtdnJTck54eHFGajFodUFRRlhvOUxNZjNxUE4zZw?oc=5",
+      "source": "Shiksha.com",
+      "category": "jobs_ca",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-28T07:53:28+05:30",
+      "corroborated_by": [
+        {
+          "source": "jeevanutsahnews.in",
+          "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHRPVTRubTZjY05UWUoxT2lDMnNmSVZxUDh5MkRwSmNJRWhYbUE3Z3hKU1BiQlRaQWxmMzBiZ2RQTWRsRjVZakd6MldwNnBabkhiTW9xTjhsZmJXOVluTDh2czlqMkVWZk9aV1FzUDExR3YzdmFwUHVrbXdwa2JqbW9XT2JCbnF5V2c?oc=5",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
+    },
+    {
       "id": "5dc6d4130f0e",
       "title": "ശബരിമല: എരുമേലി വഴിയുള്ള പരമ്പരാഗത കാനനപാത അടച്ചു; 30നു വീണ്ടും തുറക്കും",
       "summary": "ശബരിമല: എരുമേലി വഴിയുള്ള പരമ്പരാഗത കാനനപാത അടച്ചു; 30നു വീണ്ടും തുറക്കും Manorama Online",
@@ -2400,19 +2364,6 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-28T07:41:46+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "0b4d6a473672",
-      "title": "News Outlets Share AI Video As Sheikh Hasina At Kolkata Airport | BOOM - BOOM Fact Check",
-      "summary": "News Outlets Share AI Video As Sheikh Hasina At Kolkata Airport | BOOM BOOM Fact Check",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWVXd0FlWnpqV3pNNFV6MGJCTzVGRnF0Z0tMQTFZQ2dZa09vNnFBYlBOSlY0aV9hRkRiT3psQk1sbHhRME51b3NXaHgwRXRib1UwRzlQNXNJRFNUVWhxQ1hUN2lDVEZkX2RIajhsREdTcjNELWRQUzZtMnJrcVNjTUVDOVRvM3dwa3NiNlpUUjV1WnB0aDJpV203dkEtZHBDNzlBSWlMQkhSUHl2S0luTUZOTHktNTVl0gG-AUFVX3lxTE1aUVRWM1ZTbTNid2RCSFY3cDU5cmxxbW9oallxVmpzWThUYzQydHZFc3RjdWQtVTh2WEJ5N3l4bFB3djhjSkQzb0xLZUNUaEJyRmZHWEJxM1RMcm1OTXNIQlhEV1lTMzhGeUNtb0syMGhtY2RUVXVzVlhyZjJzZE9PSjVkcU0zb0p2VExQaUVOTVo2YjRZck1CN3RFYkMtd1RoN0lvODZncTlfeGxSdlNLdUlJeGR1RmFVa09GMWc?oc=5",
-      "source": "BOOM Fact Check",
-      "category": "factcheck",
-      "lang": "en",
-      "trust_tier": "factcheck",
-      "published_at": "2026-12-28T07:10:41+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -2465,19 +2416,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-27T11:36:14+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "408512559951",
-      "title": "41-tonne lithium-ion battery container stuck at Thamarassery Ghat for a week",
-      "summary": "41-tonne lithium-ion battery container stuck at Thamarassery Ghat for a week Mathrubhumi English",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXVXbDlKOHRqZlpXSDhDSkZzYzc2RnplZktMamdwdmRvZm1ZN2FSXzhfQ1YzajhteVpad3JRV05PNUxTOTIyZTRJY2hDb0lKTm9qZGNpSGJIVVZhZ1pxUkJOVF9vZ29DdUpWSDZDYWZvNG9NRWVmR1lCZmo4NW42eWtlSnBFNHNjdWwxRFdZNXQyQk9uWmFNWUU3cDNaYTJnRExuWkN0SFFtd9IBrwFBVV95cUxNbWJkdkVZSXlLR29uaWFuZ240aVVybklpRXgxZzZWbU93OXFqWC1rQnBURkRpeDB1SEdZUlJ2aHBlNEtFUHBlLWJPUFg3THRxSEVLWDhnWkt0dlVQZkdKN2xhQnVFa0hXTlBFWWJ3Z1I5UGJfN0ZzUWFSRnNnT0FpaTYxVnUyb25rZTV3N0VEbW51WG44Q1dnQXNfZVdVVmF1QW5Db3RiQ2VoUzYxeGZj?oc=5",
-      "source": "Mathrubhumi English",
-      "category": "studies_eee",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-27T09:59:12+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -2595,19 +2533,6 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-26T05:17:10+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "1623ec20e179",
-      "title": "WATCH | Kerala teacher turns school bus driver after regular driver falls ill, wins praise",
-      "summary": "WATCH | Kerala teacher turns school bus driver after regular driver falls ill, wins praise WION",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUm00R2lReUNlbFJUMVd6RGdvYVRZNXE3WElJQ2lfZ3Etdzg1Zmd6Z2RBZGwxckVDdFdKbG94MElaeUl5UFFqazZuZzRfclhubVgtVXVVSlN5VDVHZWdLN1pfUlZfTVNScFNud2NtXzd3blExN2FYRURDS2xkemVpTWtCeUpzM0puSno2SW0wT2VFUERMNUhiZDVHQm5jMkVNWlplZWZlQ1NYMWN3WDZQWkt3T09pN2dKbkdnQU51TlJoQ1ZHUlFCYTVsczZXbWfSAdQBQVVfeXFMT2YyRUY1dlRLOFhKSnNuMjNueDdKaERSNmRjQ1BTMFcyUTdGbHlEdkhNNm8zMzlYN2ZkMVpGSm9qMHJHNWFlNm5YNkpfX1JneDh0cGlic0x2dkp4RW1wMXhCNmFNOWVuQzNnR1d3MEUzVXY5aEItMmdUXzF0NHIxcnZNaFBqQUV2N3dHTmJqZlBEUmJIdllFWVdEOGN0RkZTaFF1RmtLa2hKWXZoT1R0TDF1NDNaNjdOSkw0ZHFOcnpaZUQzV1h0cFU1elctUUl0a0wyYXc?oc=5",
-      "source": "WION",
-      "category": "local",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-25T11:42:00+05:30",
       "corroborated_by": [],
       "source_count": 1
     },

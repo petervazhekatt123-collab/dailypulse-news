@@ -138,6 +138,80 @@ class TestFetchNews(unittest.TestCase):
         result = fetch_news.deduplicate_and_corroborate(articles)
         self.assertEqual(len(result), 2)
 
+    def test_deduplicate_reworded_english_factchecks(self):
+        articles = [
+            {
+                "id": "f1",
+                "title": "Fact Check: No, PM Modi has not announced Rs 2,500 as New Year cash gift; PIB warns of WhatsApp fraud",
+                "summary": "PIB Fact Check warned about WhatsApp fraud.",
+                "link": "https://example.com/f1",
+                "source": "Organiser",
+                "category": "factcheck",
+                "lang": "en",
+                "trust_tier": "factcheck",
+                "published_at": "2027-01-01T05:00:00+05:30",
+            },
+            {
+                "id": "f2",
+                "title": "Did PM Modi announce ₹2,500 New Year cash gift for every Indian citizen? Here's the fact check",
+                "summary": "Livemint fact check on the ₹2,500 New Year cash gift claim.",
+                "link": "https://example.com/f2",
+                "source": "Livemint",
+                "category": "factcheck",
+                "lang": "en",
+                "trust_tier": "factcheck",
+                "published_at": "2027-01-01T05:10:00+05:30",
+            },
+            {
+                "id": "f3",
+                "title": "Don't click, that Rs 2,500 New Year gift message on WhatsApp is a cyber fraud trap: Govt",
+                "summary": "Cyber fraud warning over Rs 2,500 New Year gift message.",
+                "link": "https://example.com/f3",
+                "source": "India Today",
+                "category": "factcheck",
+                "lang": "en",
+                "trust_tier": "factcheck",
+                "published_at": "2027-01-01T05:20:00+05:30",
+            },
+            {
+                "id": "f4",
+                "title": "WhatsApp Message Promises Rs 2,500 For New Year! Here's What PIB Said",
+                "summary": "WhatsApp message promises Rs 2,500 for New Year.",
+                "link": "https://example.com/f4",
+                "source": "News",
+                "category": "factcheck",
+                "lang": "en",
+                "trust_tier": "factcheck",
+                "published_at": "2027-01-01T05:30:00+05:30",
+            },
+            {
+                "id": "d1",
+                "title": "Video Of Attack On Dhruv Rathee Over Remarks On Neem Karoli Baba Is AI Manipulated | BOOM",
+                "summary": "BOOM fact check found the Dhruv Rathee attack video is AI manipulated.",
+                "link": "https://example.com/d1",
+                "source": "BOOM Fact Check",
+                "category": "factcheck",
+                "lang": "en",
+                "trust_tier": "factcheck",
+                "published_at": "2027-01-01T05:40:00+05:30",
+            },
+            {
+                "id": "d2",
+                "title": "Viral video of Dhruv Rathee being attacked is morphed using AI",
+                "summary": "A purported video of Dhruv Rathee being assaulted is morphed using AI.",
+                "link": "https://example.com/d2",
+                "source": "Alt News",
+                "category": "factcheck",
+                "lang": "en",
+                "trust_tier": "factcheck",
+                "published_at": "2027-01-01T05:50:00+05:30",
+            },
+        ]
+        result = fetch_news.deduplicate_and_corroborate(articles)
+        self.assertEqual(len(result), 2)
+        counts = sorted(r["source_count"] for r in result)
+        self.assertEqual(counts, [2, 4])
+
     @patch("fetch_news.requests.Session.get")
     def test_fetch_feed_graceful_failure(self, mock_get):
         mock_get.side_effect = RuntimeError("Network down")

@@ -26,8 +26,10 @@ USER_AGENT = (
 REQUEST_TIMEOUT = 10
 MIN_SNIPPET_LENGTH = 100
 MAX_SUMMARY_CHARS = 420
-EN_TOKEN_THRESHOLD = 0.42
-EN_NGRAM_THRESHOLD = 0.48
+EN_STEM_JACCARD = 0.34
+EN_STEM_OVERLAP = 0.55
+EN_BODY_JACCARD = 0.28
+EN_NGRAM_THRESHOLD = 0.45
 ML_STEM_THRESHOLD = 0.35
 ML_NGRAM_THRESHOLD = 0.22
 
@@ -41,12 +43,14 @@ CHILLU_MAP = {
 }
 
 STOPWORDS = {
-    "the", "a", "an", "and", "or", "but", "in", "on", "at", "to", "for",
-    "of", "with", "by", "from", "as", "is", "are", "was", "were", "be",
-    "been", "has", "have", "had", "that", "this", "it", "its", "will",
-    "over", "after", "amid", "into", "new", "says", "said", "news",
-    "kerala", "keralam", "india", "indian", "express", "hindu", "exam",
-    "date", "out", "notice", "posts", "recruitment", "2026", "2027",
+    "the", "and", "for", "with", "from", "that", "this", "its", "will", "over",
+    "after", "amid", "into", "new", "says", "said", "news", "here", "what",
+    "how", "why", "who", "when", "where", "are", "was", "were", "has", "have",
+    "had", "not", "but", "out", "can", "all", "one", "two", "more", "most",
+    "fact", "check", "kerala", "keralam", "india", "indian", "express", "hindu",
+    "exam", "date", "notice", "posts", "recruitment", "2026", "2027",
+    "of", "in", "on", "to", "is", "it", "as", "by", "at", "or", "an", "no", "be",
+    "did", "does", "dont", "don", "click", "watch", "viral", "year",
     "ഇതാ", "വാർത്ത", "വീഡിയോ", "വൈറൽ",
 }
 
@@ -122,36 +126,52 @@ def fetch_article_lead(url: str, session: requests.Session) -> str:
 
 
 def normalize_for_similarity(text: str) -> str:
-    """Normalize Malayalam chillus, strip ZWJ/ZWNJ and trailing outlet labels."""
+    """Normalize numbers, Malayalam chillus, ZWJ/ZWNJ, and trailing outlet labels."""
     s = text or ""
     for seq, chillu in CHILLU_MAP.items():
         s = s.replace(seq, chillu)
     s = re.sub(r"[\u200c\u200d]", "", s)
-    s = re.sub(r"\s*\|\s*[^|]{2,40}$", "", s)
-    s = re.sub(r"\s+-\s+[^-]{2,40}$", "", s)
+    s = re.sub(r"(\d),(\d)", r"\1\2", s)
+    s = re.sub(r"(\s*[-|]\s*[^-|]{2,45})+$", "", s)
     return re.sub(r"[^\w\s]", " ", s.lower(), flags=re.UNICODE).strip()
 
 
-def normalize_title_tokens(title: str) -> set[str]:
-    """Tokenize a title into normalized keywords for similarity matching."""
-    cleaned = normalize_for_similarity(title)
-    return {
-        tok for tok in cleaned.split() if len(tok) > 2 and tok not in STOPWORDS
-    }
+def _stem_set(cleaned: str, lang: str) -> set[str]:
+    out: set[str] = set()
+    for tok in cleaned.split():
+        if tok in STOPWORDS:
+            continue
+        if lang == "en":
+            if len(tok) < 2:
+                continue
+            out.add(tok[:5] if len(tok) >= 5 else tok)
+        else:
+            if len(tok) <= 2:
+                continue
+            out.add(tok[:6])
+    return out
 
 
-def extract_title_features(title: str, lang: str) -> dict[str, Any]:
-    """Build token, prefix-stem, and character 4-gram sets for dedup."""
+def extract_title_features(
+    title: str, lang: str, summary: str = ""
+) -> dict[str, Any]:
+    """Build stem, body-stem, and character 4-gram sets for dedup."""
     cleaned = normalize_for_similarity(title)
-    tokens = {tok for tok in cleaned.split() if len(tok) > 2 and tok not in STOPWORDS}
-    stems = {tok[:6] for tok in tokens}
+    stems = _stem_set(cleaned, lang)
+    body_cleaned = normalize_for_similarity(f"{title} {summary}") if summary else cleaned
+    body_stems = _stem_set(body_cleaned, lang)
     compact = re.sub(r"\s+", "", cleaned)
     ngrams = (
         {compact[i : i + 4] for i in range(len(compact) - 3)}
         if len(compact) >= 4
         else ({compact} if compact else set())
     )
-    return {"lang": lang, "tokens": tokens, "stems": stems, "ngrams": ngrams}
+    return {
+        "lang": lang,
+        "stems": stems,
+        "body_stems": body_stems,
+        "ngrams": ngrams,
+    }
 
 
 def jaccard_similarity(a: set[str], b: set[str]) -> float:
@@ -160,6 +180,13 @@ def jaccard_similarity(a: set[str], b: set[str]) -> float:
         return 0.0
     union = a | b
     return len(a & b) / len(union) if union else 0.0
+
+
+def overlap_similarity(a: set[str], b: set[str]) -> float:
+    """Compute Szymkiewicz-Simpson overlap coefficient between two sets."""
+    if not a or not b:
+        return 0.0
+    return len(a & b) / min(len(a), len(b))
 
 
 def is_similar_features(f1: dict[str, Any], f2: dict[str, Any]) -> bool:
@@ -171,8 +198,14 @@ def is_similar_features(f1: dict[str, Any], f2: dict[str, Any]) -> bool:
             jaccard_similarity(f1["ngrams"], f2["ngrams"]) >= ML_NGRAM_THRESHOLD
             or jaccard_similarity(f1["stems"], f2["stems"]) >= ML_STEM_THRESHOLD
         )
+
+    shared = len(f1["stems"] & f2["stems"])
+    if shared < 3:
+        return jaccard_similarity(f1["ngrams"], f2["ngrams"]) >= EN_NGRAM_THRESHOLD
     return (
-        jaccard_similarity(f1["tokens"], f2["tokens"]) >= EN_TOKEN_THRESHOLD
+        jaccard_similarity(f1["stems"], f2["stems"]) >= EN_STEM_JACCARD
+        or (overlap_similarity(f1["stems"], f2["stems"]) >= EN_STEM_OVERLAP and shared >= 4)
+        or (jaccard_similarity(f1["body_stems"], f2["body_stems"]) >= EN_BODY_JACCARD and shared >= 4)
         or jaccard_similarity(f1["ngrams"], f2["ngrams"]) >= EN_NGRAM_THRESHOLD
     )
 
@@ -193,10 +226,11 @@ def clean_google_news_title(title: str, entry: Any, default_source: str) -> tupl
     if isinstance(source_obj, dict) and source_obj.get("title"):
         source_name = source_obj["title"].strip()
 
-    if " - " in title and default_source.startswith("Google News"):
+    if " - " in title and (default_source.startswith("Google News") or isinstance(source_obj, dict)):
         head, tail = title.rsplit(" - ", 1)
         if len(tail) < 45:
-            return head.strip(), tail.strip()
+            cleaned_head = re.sub(r"\s*\|\s*[^|]{2,30}$", "", head).strip()
+            return cleaned_head, tail.strip()
     return title.strip(), source_name
 
 
@@ -214,7 +248,9 @@ def deduplicate_and_corroborate(
     clusters: list[dict[str, Any]] = []
 
     for article in articles:
-        feats = extract_title_features(article["title"], article.get("lang", "en"))
+        feats = extract_title_features(
+            article["title"], article.get("lang", "en"), article.get("summary", "")
+        )
         matched_cluster = None
         for cluster in clusters:
             if article["link"] == cluster["primary"]["link"]:
