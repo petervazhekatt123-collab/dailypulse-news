@@ -26,13 +26,28 @@ USER_AGENT = (
 REQUEST_TIMEOUT = 10
 MIN_SNIPPET_LENGTH = 100
 MAX_SUMMARY_CHARS = 420
-SIMILARITY_THRESHOLD = 0.45
+EN_TOKEN_THRESHOLD = 0.42
+EN_NGRAM_THRESHOLD = 0.48
+ML_STEM_THRESHOLD = 0.35
+ML_NGRAM_THRESHOLD = 0.22
+
+CHILLU_MAP = {
+    "\u0d23\u0d4d\u200d": "\u0d7a",  # ണ്‍ -> ൺ
+    "\u0d28\u0d4d\u200d": "\u0d7b",  # ന് -> ൻ
+    "\u0d30\u0d4d\u200d": "\u0d7c",  # ര്‍ -> ർ
+    "\u0d32\u0d4d\u200d": "\u0d7d",  # ല് -> ൽ
+    "\u0d33\u0d4d\u200d": "\u0d7e",  # ള് -> ൾ
+    "\u0d15\u0d4d\u200d": "\u0d7f",  # ക് -> ൿ
+}
 
 STOPWORDS = {
     "the", "a", "an", "and", "or", "but", "in", "on", "at", "to", "for",
     "of", "with", "by", "from", "as", "is", "are", "was", "were", "be",
     "been", "has", "have", "had", "that", "this", "it", "its", "will",
     "over", "after", "amid", "into", "new", "says", "said", "news",
+    "kerala", "keralam", "india", "indian", "express", "hindu", "exam",
+    "date", "out", "notice", "posts", "recruitment", "2026", "2027",
+    "ഇതാ", "വാർത്ത", "വീഡിയോ", "വൈറൽ",
 }
 
 
@@ -106,12 +121,37 @@ def fetch_article_lead(url: str, session: requests.Session) -> str:
         return ""
 
 
+def normalize_for_similarity(text: str) -> str:
+    """Normalize Malayalam chillus, strip ZWJ/ZWNJ and trailing outlet labels."""
+    s = text or ""
+    for seq, chillu in CHILLU_MAP.items():
+        s = s.replace(seq, chillu)
+    s = re.sub(r"[\u200c\u200d]", "", s)
+    s = re.sub(r"\s*\|\s*[^|]{2,40}$", "", s)
+    s = re.sub(r"\s+-\s+[^-]{2,40}$", "", s)
+    return re.sub(r"[^\w\s]", " ", s.lower(), flags=re.UNICODE).strip()
+
+
 def normalize_title_tokens(title: str) -> set[str]:
     """Tokenize a title into normalized keywords for similarity matching."""
-    cleaned = re.sub(r"[^\w\s]", " ", title.lower(), flags=re.UNICODE)
+    cleaned = normalize_for_similarity(title)
     return {
         tok for tok in cleaned.split() if len(tok) > 2 and tok not in STOPWORDS
     }
+
+
+def extract_title_features(title: str, lang: str) -> dict[str, Any]:
+    """Build token, prefix-stem, and character 4-gram sets for dedup."""
+    cleaned = normalize_for_similarity(title)
+    tokens = {tok for tok in cleaned.split() if len(tok) > 2 and tok not in STOPWORDS}
+    stems = {tok[:6] for tok in tokens}
+    compact = re.sub(r"\s+", "", cleaned)
+    ngrams = (
+        {compact[i : i + 4] for i in range(len(compact) - 3)}
+        if len(compact) >= 4
+        else ({compact} if compact else set())
+    )
+    return {"lang": lang, "tokens": tokens, "stems": stems, "ngrams": ngrams}
 
 
 def jaccard_similarity(a: set[str], b: set[str]) -> float:
@@ -120,6 +160,21 @@ def jaccard_similarity(a: set[str], b: set[str]) -> float:
         return 0.0
     union = a | b
     return len(a & b) / len(union) if union else 0.0
+
+
+def is_similar_features(f1: dict[str, Any], f2: dict[str, Any]) -> bool:
+    """Determine if two articles cover the same story using language-aware thresholds."""
+    if f1["lang"] != f2["lang"]:
+        return False
+    if f1["lang"] == "ml":
+        return (
+            jaccard_similarity(f1["ngrams"], f2["ngrams"]) >= ML_NGRAM_THRESHOLD
+            or jaccard_similarity(f1["stems"], f2["stems"]) >= ML_STEM_THRESHOLD
+        )
+    return (
+        jaccard_similarity(f1["tokens"], f2["tokens"]) >= EN_TOKEN_THRESHOLD
+        or jaccard_similarity(f1["ngrams"], f2["ngrams"]) >= EN_NGRAM_THRESHOLD
+    )
 
 
 def parse_published_iso(entry: Any) -> str:
@@ -151,31 +206,35 @@ def make_article_id(url: str, title: str) -> str:
     return digest[:12]
 
 
-def deduplicate_and_corroborate(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Cluster similar stories in a category and attach corroborating sources."""
+def deduplicate_and_corroborate(
+    articles: list[dict[str, Any]],
+    preserve_primary_category: bool = False,
+) -> list[dict[str, Any]]:
+    """Cluster similar stories and attach corroborating sources."""
     clusters: list[dict[str, Any]] = []
 
     for article in articles:
-        tokens = normalize_title_tokens(article["title"])
+        feats = extract_title_features(article["title"], article.get("lang", "en"))
         matched_cluster = None
         for cluster in clusters:
             if article["link"] == cluster["primary"]["link"]:
                 matched_cluster = cluster
                 break
-            if jaccard_similarity(tokens, cluster["tokens"]) >= SIMILARITY_THRESHOLD:
+            if is_similar_features(feats, cluster["features"]):
                 matched_cluster = cluster
                 break
 
         if matched_cluster is None:
             clusters.append(
                 {
-                    "primary": article,
-                    "tokens": tokens,
-                    "corroborated_by": [],
+                    "primary": dict(article),
+                    "features": feats,
+                    "corroborated_by": list(article.get("corroborated_by", [])),
                 }
             )
         else:
             primary = matched_cluster["primary"]
+            incoming_refs = list(article.get("corroborated_by", []))
             # Prefer the entry with a longer, richer summary as primary
             if len(article["summary"]) > len(primary["summary"]) + 40:
                 old_ref = {
@@ -184,8 +243,13 @@ def deduplicate_and_corroborate(articles: list[dict[str, Any]]) -> list[dict[str
                     "link": primary["link"],
                     "lang": primary["lang"],
                 }
-                matched_cluster["primary"] = article
+                new_primary = dict(article)
+                if preserve_primary_category:
+                    new_primary["category"] = primary["category"]
+                matched_cluster["primary"] = new_primary
+                matched_cluster["features"] = feats
                 matched_cluster["corroborated_by"].append(old_ref)
+                matched_cluster["corroborated_by"].extend(incoming_refs)
             else:
                 if article["link"] != primary["link"]:
                     matched_cluster["corroborated_by"].append(
@@ -196,11 +260,11 @@ def deduplicate_and_corroborate(articles: list[dict[str, Any]]) -> list[dict[str
                             "lang": article["lang"],
                         }
                     )
+                matched_cluster["corroborated_by"].extend(incoming_refs)
 
     result: list[dict[str, Any]] = []
     for cluster in clusters:
         item = dict(cluster["primary"])
-        # Deduplicate corroborating links by source+link
         seen_links = {item["link"]}
         unique_corrob = []
         for ref in cluster["corroborated_by"]:
@@ -318,9 +382,19 @@ def build_news_payload(
                 "id": cat_id,
                 "label": cat["label"],
                 "icon": cat.get("icon", "newspaper"),
-                "count": len(deduped),
+                "count": 0,
             }
         )
+
+    # Deduplicate across categories so the "All" feed never repeats the same story
+    all_articles = deduplicate_and_corroborate(
+        all_articles, preserve_primary_category=True
+    )
+    counts_by_cat: dict[str, int] = {}
+    for item in all_articles:
+        counts_by_cat[item["category"]] = counts_by_cat.get(item["category"], 0) + 1
+    for meta in categories_meta:
+        meta["count"] = counts_by_cat.get(meta["id"], 0)
 
     return {
         "generated_at": datetime.now(IST).isoformat(),

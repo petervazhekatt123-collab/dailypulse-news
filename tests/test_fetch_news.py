@@ -78,6 +78,66 @@ class TestFetchNews(unittest.TestCase):
         self.assertEqual(len(result[0]["corroborated_by"]), 1)
         self.assertEqual(result[0]["corroborated_by"][0]["source"], "The Hindu")
 
+    def test_deduplicate_reworded_malayalam_and_cross_category(self):
+        articles = [
+            {
+                "id": "m1",
+                "title": "പുതുവര്‍ഷത്തിലും ഇന്ധന സര്‍ചാര്‍ജ് നിരക്കുകള്‍ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി",
+                "summary": "ജനുവരിയിലെ വൈദ്യുതി ബില്ലിൽ ഇന്ധന സർചാർജ് തുടരും.",
+                "link": "https://example.com/m1",
+                "source": "Samakalika Malayalam",
+                "category": "studies_eee",
+                "lang": "ml",
+                "trust_tier": "mainstream",
+                "published_at": "2027-01-01T06:00:00+05:30",
+            },
+            {
+                "id": "m2",
+                "title": "ജനുവരിയിലെ വൈദ്യുതി ബില്ലിൽ എത്ര അധികം നൽകണം? സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ചു | Madhyamam",
+                "summary": "പുതുവർഷത്തിലും വൈദ്യുതി ബിൽ ഇന്ധന സർചാർജ് നിരക്കുകൾ കെഎസ്ഇബി പ്രഖ്യാപിച്ചു.",
+                "link": "https://example.com/m2",
+                "source": "Madhyamam",
+                "category": "kerala",
+                "lang": "ml",
+                "trust_tier": "mainstream",
+                "published_at": "2027-01-01T06:10:00+05:30",
+            },
+        ]
+        result = fetch_news.deduplicate_and_corroborate(
+            articles, preserve_primary_category=True
+        )
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["source_count"], 2)
+        self.assertEqual(result[0]["category"], "studies_eee")
+
+    def test_distinct_english_exam_notices_not_merged(self):
+        articles = [
+            {
+                "id": "e1",
+                "title": "BHEL Exam Date 2026 Out (Tentative) for 415 ET & Supervisor Posts",
+                "summary": "BHEL announced tentative dates.",
+                "link": "https://example.com/bhel",
+                "source": "Testbook",
+                "category": "jobs_ca",
+                "lang": "en",
+                "trust_tier": "mainstream",
+                "published_at": "2027-01-01T06:00:00+05:30",
+            },
+            {
+                "id": "e2",
+                "title": "ISRO URSC Technician B Exam Date 2026 Out for 61 Posts",
+                "summary": "ISRO URSC released exam schedule.",
+                "link": "https://example.com/isro",
+                "source": "Testbook",
+                "category": "jobs_ca",
+                "lang": "en",
+                "trust_tier": "mainstream",
+                "published_at": "2027-01-01T06:05:00+05:30",
+            },
+        ]
+        result = fetch_news.deduplicate_and_corroborate(articles)
+        self.assertEqual(len(result), 2)
+
     @patch("fetch_news.requests.Session.get")
     def test_fetch_feed_graceful_failure(self, mock_get):
         mock_get.side_effect = RuntimeError("Network down")

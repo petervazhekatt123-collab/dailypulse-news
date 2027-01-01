@@ -42,7 +42,7 @@
         },
         {
           "name": "Google News (KSEB, Kerala Power & KTU)",
-          "url": "https://news.google.com/rss/search?q=(KSEB+OR+%22Kerala+power%22+OR+%22solar+Kerala%22+OR+KTU+OR+%22APJ+Abdul+Kalam+Technological+University%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "url": "https://news.google.com/rss/search?q=(KSEB+OR+%22Kerala+power%22+OR+%22solar+Kerala%22+OR+%22KTU+Kerala%22+OR+%22KTU+exam%22+OR+%22APJ+Abdul+Kalam+Technological+University%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
           "max_items": 6
@@ -84,7 +84,7 @@
         },
         {
           "name": "Google News (തൊഴിൽ, കെഎസ്ഇബി & പിഎസ്‌സി - ML)",
-          "url": "https://news.google.com/rss/search?q=(%E0%B4%95%E0%B5%86%E0%B4%8E%E0%B4%B8%E0%B5%8D%E0%B4%87%E0%B4%AC%E0%B4%BF+OR+%E0%B4%B1%E0%B5%86%E0%B4%AF%E0%B4%BF%E0%B5%BD%E0%B4%B5%E0%B5%87+OR+%22Kerala+PSC%22+OR+%E0%B4%AA%E0%B4%BF%E0%B4%8E%E0%B4%B8%E0%B5%8D%E2%80%8C%E0%B4%B8%E0%B4%BF+OR+%E0%B4%A4%E0%B5%8A%E0%B4%B4%E0%B4%BF%E0%B5%BD)+when:7d&hl=ml&gl=IN&ceid=IN:ml",
+          "url": "https://news.google.com/rss/search?q=(%22%E0%B4%95%E0%B5%86%E0%B4%8E%E0%B4%B8%E0%B5%8D%E0%B4%87%E0%B4%AC%E0%B4%BF+%E0%B4%A8%E0%B4%BF%E0%B4%AF%E0%B4%AE%E0%B4%A8%E0%B4%82%22+OR+%22%E0%B4%B1%E0%B5%86%E0%B4%AF%E0%B4%BF%E0%B5%BD%E0%B4%B5%E0%B5%87+%E0%B4%A8%E0%B4%BF%E0%B4%AF%E0%B4%AE%E0%B4%A8%E0%B4%82%22+OR+%22%E0%B4%B1%E0%B5%86%E0%B4%AF%E0%B4%BF%E0%B5%BD%E0%B4%B5%E0%B5%87+%E0%B4%9C%E0%B5%8B%E0%B4%B2%E0%B4%BF%22+OR+%22Kerala+PSC%22+OR+%E0%B4%AA%E0%B4%BF%E0%B4%8E%E0%B4%B8%E0%B5%8D%E2%80%8C%E0%B4%B8%E0%B4%BF+OR+%22%E0%B4%A4%E0%B5%8A%E0%B4%B4%E0%B4%BF%E0%B5%BD+%E0%B4%B5%E0%B4%BE%E0%B5%BC%E0%B4%A4%E0%B5%8D%E0%B4%A4%22)+when:7d&hl=ml&gl=IN&ceid=IN:ml",
           "lang": "ml",
           "trust_tier": "mainstream",
           "max_items": 8
@@ -154,7 +154,7 @@
         },
         {
           "name": "Google News (KTU & Kerala Engg)",
-          "url": "https://news.google.com/rss/search?q=(KTU+OR+%22APJ+Abdul+Kalam+Technological+University%22+OR+%22Kerala+engineering%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "url": "https://news.google.com/rss/search?q=(%22KTU+Kerala%22+OR+%22KTU+BTech%22+OR+%22KTU+exam%22+OR+%22APJ+Abdul+Kalam+Technological+University%22+OR+%22Kerala+engineering%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
           "lang": "en",
           "trust_tier": "mainstream",
           "max_items": 5
