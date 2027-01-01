@@ -1,11 +1,13 @@
-"""Local static + offline Malayalam Piper TTS server for DailyPulse."""
+"""Local static + Malayalam neural TTS server for DailyPulse."""
 
 from __future__ import annotations
 
 import argparse
+import asyncio
 import functools
 import io
 import json
+import re
 import threading
 import wave
 from http import HTTPStatus
@@ -13,35 +15,115 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
 
+from piper.config import SynthesisConfig
 from piper.voice import PiperVoice
+
+try:
+    import edge_tts
+except ImportError:  # pragma: no cover - optional fallback if not installed
+    edge_tts = None
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT_DIR / "docs"
 DEFAULT_MODEL_PATH = ROOT_DIR / "models" / "piper" / "ml_IN-google-medium.onnx"
 DEFAULT_HOST = "127.0.0.1"
 DEFAULT_PORT = 8765
+DEFAULT_EDGE_VOICE = "ml-IN-SobhanaNeural"
 MAX_TEXT_CHARS = 1500
 
 _VOICE_LOCK = threading.Lock()
 
+# Normalize legacy ZWJ-based Malayalam chillu characters into atomic Unicode chillus
+CHILLU_MAP = {
+    "\u0d23\u0d4d\u200d": "\u0d7a",  # ണ്‍ -> ൺ
+    "\u0d28\u0d4d\u200d": "\u0d7b",  # ന് -> ൻ
+    "\u0d30\u0d4d\u200d": "\u0d7c",  # ര്‍ -> ർ
+    "\u0d32\u0d4d\u200d": "\u0d7d",  # ല് -> ൽ
+    "\u0d33\u0d4d\u200d": "\u0d7e",  # ള് -> ൾ
+    "\u0d15\u0d4d\u200d": "\u0d7f",  # ക് -> ൿ
+}
+
+
+def normalize_malayalam_text(text: str) -> str:
+    """Clean whitespace and convert legacy ZWJ chillus so TTS reads words intact."""
+    cleaned = " ".join((text or "").split())[:MAX_TEXT_CHARS]
+    for seq, chillu in CHILLU_MAP.items():
+        cleaned = cleaned.replace(seq, chillu)
+    cleaned = re.sub(r"[\u200c\u200d]", "", cleaned)
+    return cleaned.strip()
+
+
+def synthesize_edge_mp3_bytes(text: str, voice_name: str = DEFAULT_EDGE_VOICE) -> bytes:
+    """Synthesize `text` into MP3 bytes using Microsoft Edge's neural Malayalam voice."""
+    if edge_tts is None:
+        raise RuntimeError("edge-tts is not installed")
+    cleaned = normalize_malayalam_text(text)
+    if not cleaned:
+        raise ValueError("Text must not be empty")
+
+    async def _run() -> bytes:
+        comm = edge_tts.Communicate(cleaned, voice_name)
+        chunks: list[bytes] = []
+        async for msg in comm.stream():
+            if msg.get("type") == "audio":
+                chunks.append(msg["data"])
+        return b"".join(chunks)
+
+    audio_bytes = asyncio.run(_run())
+    if not audio_bytes:
+        raise RuntimeError("edge-tts returned empty audio")
+    return audio_bytes
+
 
 def synthesize_wav_bytes(voice: Any, text: str) -> bytes:
     """Synthesize `text` into WAV audio bytes using a loaded PiperVoice."""
-    cleaned = " ".join((text or "").split())[:MAX_TEXT_CHARS]
+    cleaned = normalize_malayalam_text(text)
     if not cleaned:
         raise ValueError("Text must not be empty")
     buf = io.BytesIO()
+    syn_cfg = SynthesisConfig(length_scale=1.15)
     with _VOICE_LOCK:
         with wave.open(buf, "wb") as wf:
-            voice.synthesize_wav(cleaned, wf)
+            try:
+                voice.synthesize_wav(cleaned, wf, syn_config=syn_cfg)
+            except TypeError:
+                voice.synthesize_wav(cleaned, wf)
     return buf.getvalue()
 
 
-class DailyPulseHandler(SimpleHTTPRequestHandler):
-    """Serves static PWA files and offline Malayalam Piper TTS endpoints."""
+def synthesize_speech(
+    text: str,
+    voice: Any = None,
+    use_edge: bool = True,
+) -> tuple[bytes, str]:
+    """Return (audio_bytes, content_type), preferring neural edge-tts with Piper fallback."""
+    cleaned = normalize_malayalam_text(text)
+    if not cleaned:
+        raise ValueError("Text must not be empty")
 
-    def __init__(self, *args: Any, voice: Any = None, **kwargs: Any) -> None:
+    if use_edge and edge_tts is not None:
+        try:
+            return synthesize_edge_mp3_bytes(cleaned), "audio/mpeg"
+        except Exception as exc:
+            print(f"[WARN] edge-tts unavailable, falling back to Piper: {exc}")
+
+    if voice is None:
+        raise RuntimeError("No TTS backend available")
+    return synthesize_wav_bytes(voice, cleaned), "audio/wav"
+
+
+class DailyPulseHandler(SimpleHTTPRequestHandler):
+    """Serves static PWA files and Malayalam neural/offline TTS endpoints."""
+
+    def __init__(
+        self,
+        *args: Any,
+        voice: Any = None,
+        use_edge: bool = True,
+        **kwargs: Any,
+    ) -> None:
         self.voice = voice
+        self.use_edge = use_edge
         super().__init__(*args, **kwargs)
 
     def end_headers(self) -> None:
@@ -57,11 +139,13 @@ class DailyPulseHandler(SimpleHTTPRequestHandler):
 
     def do_GET(self) -> None:
         if self.path.split("?")[0] == "/api/health":
+            ready = (self.use_edge and edge_tts is not None) or (self.voice is not None)
             payload = json.dumps(
                 {
                     "status": "ok",
-                    "model": DEFAULT_MODEL_PATH.stem,
-                    "ready": self.voice is not None,
+                    "engine": "edge-tts+piper" if (self.use_edge and edge_tts) else "piper",
+                    "model": DEFAULT_EDGE_VOICE if (self.use_edge and edge_tts) else DEFAULT_MODEL_PATH.stem,
+                    "ready": ready,
                 }
             ).encode("utf-8")
             self.send_response(HTTPStatus.OK)
@@ -77,15 +161,15 @@ class DailyPulseHandler(SimpleHTTPRequestHandler):
             self.send_error(HTTPStatus.NOT_FOUND, "Endpoint not found")
             return
 
-        if self.voice is None:
-            self.send_error(HTTPStatus.SERVICE_UNAVAILABLE, "Piper model not loaded")
-            return
-
         try:
             length = int(self.headers.get("Content-Length", "0"))
             raw = self.rfile.read(length)
             body = json.loads(raw.decode("utf-8"))
-            wav_bytes = synthesize_wav_bytes(self.voice, body.get("text", ""))
+            audio_bytes, content_type = synthesize_speech(
+                body.get("text", ""),
+                voice=self.voice,
+                use_edge=self.use_edge,
+            )
         except ValueError as exc:
             msg = json.dumps({"error": str(exc)}).encode("utf-8")
             self.send_response(HTTPStatus.BAD_REQUEST)
@@ -104,10 +188,10 @@ class DailyPulseHandler(SimpleHTTPRequestHandler):
             return
 
         self.send_response(HTTPStatus.OK)
-        self.send_header("Content-Type", "audio/wav")
-        self.send_header("Content-Length", str(len(wav_bytes)))
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(audio_bytes)))
         self.end_headers()
-        self.wfile.write(wav_bytes)
+        self.wfile.write(audio_bytes)
 
 
 def create_server(
@@ -115,13 +199,17 @@ def create_server(
     port: int = DEFAULT_PORT,
     model_path: Path = DEFAULT_MODEL_PATH,
     voice: Any = None,
+    use_edge: bool = True,
 ) -> ThreadingHTTPServer:
-    """Create the local DailyPulse + Piper TTS HTTP server."""
-    loaded_voice = voice if voice is not None else PiperVoice.load(str(model_path))
+    """Create the local DailyPulse + Malayalam TTS HTTP server."""
+    loaded_voice = voice
+    if loaded_voice is None and model_path.exists():
+        loaded_voice = PiperVoice.load(str(model_path))
     handler = functools.partial(
         DailyPulseHandler,
         directory=str(DOCS_DIR),
         voice=loaded_voice,
+        use_edge=use_edge,
     )
     return ThreadingHTTPServer((host, port), handler)
 
@@ -131,16 +219,22 @@ def main() -> None:
     parser.add_argument("--host", default=DEFAULT_HOST)
     parser.add_argument("--port", type=int, default=DEFAULT_PORT)
     parser.add_argument("--model", type=Path, default=DEFAULT_MODEL_PATH)
+    parser.add_argument("--offline-only", action="store_true")
     args = parser.parse_args()
 
-    if not args.model.exists():
+    if not args.model.exists() and (args.offline_only or edge_tts is None):
         raise FileNotFoundError(
-            f"Piper model not found at {args.model}. Download it first."
+            f"Piper model not found at {args.model} and edge-tts is unavailable."
         )
 
-    print(f"Loading Piper model {args.model.name}...")
-    server = create_server(args.host, args.port, args.model)
-    print(f"DailyPulse + Malayalam Piper TTS running at http://{args.host}:{args.port}")
+    server = create_server(
+        args.host,
+        args.port,
+        args.model,
+        use_edge=not args.offline_only,
+    )
+    mode = "edge-tts (ml-IN-SobhanaNeural) + Piper fallback" if (not args.offline_only and edge_tts) else "Piper offline"
+    print(f"DailyPulse Voice Server [{mode}] running at http://{args.host}:{args.port}")
     try:
         server.serve_forever()
     except KeyboardInterrupt:
