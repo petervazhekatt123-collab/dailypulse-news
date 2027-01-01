@@ -1,6 +1,7 @@
 const STORAGE_SAVED = "dailypulse_saved_v1";
 const STORAGE_THEME = "dailypulse_theme_v1";
 const STORAGE_AUTOREAD = "dailypulse_autoread_v1";
+const STORAGE_LAST_READ = "dailypulse_last_read_v1";
 
 const state = {
   articles: [],
@@ -11,11 +12,13 @@ const state = {
   savedIds: new Set(JSON.parse(localStorage.getItem(STORAGE_SAVED) || "[]")),
   selectedArticle: null,
   autoRead: localStorage.getItem(STORAGE_AUTOREAD) === "true",
+  lastReadId: localStorage.getItem(STORAGE_LAST_READ) || null,
 };
 
 const LOCAL_PIPER_BASE =
   window.location.port === "8765" ? "" : "http://127.0.0.1:8765";
 const HEADLINE_GAP_MS = 1000;
+const SKIP_DEBOUNCE_MS = 260;
 const PREFETCH_AHEAD = 2;
 
 const tts = {
@@ -30,9 +33,11 @@ const tts = {
   includeSummary: false,
   prefetched: new Map(),
   gapTimer: null,
+  skipDebounceTimer: null,
   waitingGap: false,
   active: false,
   paused: false,
+  pausedDuringGap: false,
 };
 
 const els = {
@@ -51,6 +56,7 @@ const els = {
   modalSummary: document.getElementById("modal-summary"),
   modalReadLink: document.getElementById("modal-read-link"),
   modalSpeakBtn: document.getElementById("modal-speak-btn"),
+  modalContinueBtn: document.getElementById("modal-continue-btn"),
   modalSaveBtn: document.getElementById("modal-save-btn"),
   modalCorrobWrap: document.getElementById("modal-corroboration"),
   modalCorrobList: document.getElementById("modal-corrob-list"),
@@ -153,6 +159,7 @@ function renderTabs() {
       state.activeCategory = btn.dataset.cat;
       renderTabs();
       renderArticles();
+      updateTTSUI();
     });
   });
 }
@@ -200,12 +207,21 @@ function renderArticles() {
       <p class="card-summary"></p>
       <div class="card-footer">
         <span></span>
-        <button class="save-mini ${isSaved ? "saved" : ""}" type="button">${isSaved ? "★ Saved" : "☆ Save"}</button>
+        <div class="card-actions">
+          <button class="play-mini" type="button" title="Play from here">▶ Play</button>
+          <button class="save-mini ${isSaved ? "saved" : ""}" type="button">${isSaved ? "★ Saved" : "☆ Save"}</button>
+        </div>
       </div>
     `;
     card.querySelector(".card-title").textContent = article.title;
     card.querySelector(".card-summary").textContent = article.summary;
     card.querySelector(".card-footer span").textContent = `${article.source} · ${formatTime(article.published_at)}`;
+
+    const playBtn = card.querySelector(".play-mini");
+    playBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      playFromArticle(article.id);
+    });
 
     const saveBtn = card.querySelector(".save-mini");
     saveBtn.addEventListener("click", (e) => {
@@ -227,6 +243,10 @@ function openModal(article) {
   els.modalSummary.textContent = article.summary;
   els.modalReadLink.href = article.link;
   els.modalSpeakBtn.onclick = () => speakSingle(article);
+  els.modalContinueBtn.onclick = () => {
+    closeModal();
+    playFromArticle(article.id);
+  };
   els.modalSaveBtn.textContent = state.savedIds.has(article.id) ? "Saved ★" : "Save ☆";
   els.modalSaveBtn.onclick = () => {
     toggleSave(article.id);
@@ -396,9 +416,39 @@ function prefetchUpcoming(fromIdx) {
   }
 }
 
+function saveLastReadId(articleId) {
+  state.lastReadId = articleId || null;
+  if (articleId) {
+    localStorage.setItem(STORAGE_LAST_READ, articleId);
+  } else {
+    localStorage.removeItem(STORAGE_LAST_READ);
+  }
+}
+
+function getResumeIndex(list) {
+  if (!state.lastReadId || !list.length) return 0;
+  const found = list.findIndex((a) => a.id === state.lastReadId);
+  return found >= 0 ? found : 0;
+}
+
+function playFromArticle(articleId) {
+  const list = getFilteredArticles();
+  if (!list.length) return;
+  const idx = Math.max(0, list.findIndex((a) => a.id === articleId));
+  speakQueue(list, idx, false);
+}
+
+function clearSkipDebounce() {
+  if (tts.skipDebounceTimer !== null) {
+    clearTimeout(tts.skipDebounceTimer);
+    tts.skipDebounceTimer = null;
+  }
+}
+
 function advanceAfterGap() {
   if (!tts.active) return;
   if (tts.index + 1 >= tts.queue.length) {
+    saveLastReadId(null);
     stopSpeech();
     return;
   }
@@ -433,7 +483,12 @@ function updateTTSUI() {
   els.ttsAutoToggle.textContent = state.autoRead ? "🔔" : "🔇";
   els.ttsAutoToggle.title = `Auto-read on open: ${state.autoRead ? "ON" : "OFF"}`;
   els.ttsPlayAll.classList.toggle("active", tts.active);
-  els.ttsPlayAll.textContent = tts.active ? "⏹ Stop" : "🔊 Listen";
+  if (tts.active) {
+    els.ttsPlayAll.textContent = "⏹ Stop";
+  } else {
+    const resumeIdx = getResumeIndex(getFilteredArticles());
+    els.ttsPlayAll.textContent = resumeIdx > 0 ? `▶ Resume #${resumeIdx + 1}` : "🔊 Listen";
+  }
   els.ttsBar.classList.toggle("hidden", !tts.active);
   els.ttsPause.textContent = tts.paused ? "▶" : "⏸";
   if (tts.active && tts.queue[tts.index]) {
@@ -487,6 +542,9 @@ async function speakCurrentIndex() {
   clearAudioPlayback();
 
   const article = tts.queue[idx];
+  if (!tts.includeSummary) {
+    saveLastReadId(article.id);
+  }
   const text = getSpokenText(article);
   const lang = getEffectiveLang(article, text);
   tts.paused = false;
@@ -537,15 +595,17 @@ async function speakCurrentIndex() {
 
 async function speakQueue(articles, startIndex = 0, includeSummary = false) {
   if (!tts.supported || !articles.length) return;
+  clearSkipDebounce();
   clearGapTimer();
   clearAudioPlayback();
   clearPrefetchCache();
   tts.sessionToken += 1;
   tts.queue = articles;
-  tts.index = startIndex;
+  tts.index = Math.max(0, Math.min(startIndex, articles.length - 1));
   tts.includeSummary = includeSummary;
   tts.active = true;
   tts.paused = false;
+  tts.pausedDuringGap = false;
   if (!tts.piperReady) {
     await checkLocalPiper();
   }
@@ -558,7 +618,9 @@ function speakSingle(article) {
 }
 
 function stopSpeech() {
+  clearSkipDebounce();
   clearGapTimer();
+  tts.sessionToken += 1;
   if (tts.speechSupported) window.speechSynthesis.cancel();
   clearAudioPlayback();
   clearPrefetchCache();
@@ -613,16 +675,48 @@ function togglePauseSpeech() {
   updateTTSUI();
 }
 
+function jumpToStep(delta) {
+  if (!tts.active || !tts.queue.length) return;
+  const target = tts.index + delta;
+  if (target < 0) {
+    tts.index = 0;
+  } else if (target >= tts.queue.length) {
+    saveLastReadId(null);
+    stopSpeech();
+    return;
+  } else {
+    tts.index = target;
+  }
+
+  // Stop any playing audio immediately without advancing extra items
+  clearSkipDebounce();
+  clearGapTimer();
+  tts.sessionToken += 1;
+  if (tts.speechSupported) window.speechSynthesis.cancel();
+  clearAudioPlayback();
+  tts.paused = false;
+  tts.pausedDuringGap = false;
+
+  const targetArticle = tts.queue[tts.index];
+  if (targetArticle && !tts.includeSummary) {
+    saveLastReadId(targetArticle.id);
+  }
+  updateTTSUI();
+  prefetchUpcoming(tts.index - 1);
+
+  // Debounce playback so rapid Next/Prev clicks skip cleanly without playing snippets
+  tts.skipDebounceTimer = setTimeout(() => {
+    tts.skipDebounceTimer = null;
+    if (tts.active) speakCurrentIndex();
+  }, SKIP_DEBOUNCE_MS);
+}
+
 function nextSpeech() {
-  if (!tts.active) return;
-  tts.index += 1;
-  speakCurrentIndex();
+  jumpToStep(1);
 }
 
 function prevSpeech() {
-  if (!tts.active) return;
-  tts.index = Math.max(0, tts.index - 1);
-  speakCurrentIndex();
+  jumpToStep(-1);
 }
 
 async function loadNews() {
@@ -641,10 +735,13 @@ async function loadNews() {
     if (state.autoRead && tts.supported) {
       const list = getFilteredArticles();
       if (list.length) {
-        speakQueue(list, 0);
+        speakQueue(list, getResumeIndex(list), false);
         // Fallback for browsers that block speechSynthesis until first user tap
         const resumeOnGesture = () => {
-          if (state.autoRead && !window.speechSynthesis.speaking && tts.active) {
+          const isSpeaking =
+            (tts.speechSupported && window.speechSynthesis.speaking) ||
+            (tts.audio && !tts.audio.paused);
+          if (state.autoRead && !isSpeaking && tts.active) {
             speakCurrentIndex();
           }
         };
@@ -666,19 +763,22 @@ function initEvents() {
       btn.classList.add("active");
       state.activeLang = btn.dataset.lang;
       renderArticles();
+      updateTTSUI();
     });
   });
 
   els.search.addEventListener("input", (e) => {
     state.search = e.target.value;
     renderArticles();
+    updateTTSUI();
   });
 
   els.ttsPlayAll.addEventListener("click", () => {
     if (tts.active) {
       stopSpeech();
     } else {
-      speakQueue(getFilteredArticles(), 0);
+      const list = getFilteredArticles();
+      speakQueue(list, getResumeIndex(list), false);
     }
   });
 

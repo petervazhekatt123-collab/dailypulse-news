@@ -330,6 +330,13 @@ body::before {
   border-top: 1px solid var(--border);
 }
 
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.play-mini,
 .save-mini {
   background: transparent;
   border: none;
@@ -337,6 +344,10 @@ body::before {
   cursor: pointer;
   font-size: 0.82rem;
   font-weight: 600;
+}
+
+.play-mini:hover {
+  color: var(--accent);
 }
 
 .save-mini.saved {
