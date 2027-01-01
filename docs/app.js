@@ -15,6 +15,8 @@ const state = {
 
 const LOCAL_PIPER_BASE =
   window.location.port === "8765" ? "" : "http://127.0.0.1:8765";
+const HEADLINE_GAP_MS = 1000;
+const PREFETCH_AHEAD = 2;
 
 const tts = {
   supported: "speechSynthesis" in window || typeof Audio !== "undefined",
@@ -24,6 +26,10 @@ const tts = {
   audioUrl: null,
   queue: [],
   index: 0,
+  includeSummary: false,
+  prefetched: new Map(),
+  gapTimer: null,
+  waitingGap: false,
   active: false,
   paused: false,
 };
@@ -306,6 +312,20 @@ async function checkLocalPiper() {
   }
 }
 
+function getSpokenText(article) {
+  return tts.includeSummary
+    ? `${article.title}. ${article.summary}`
+    : article.title;
+}
+
+function clearGapTimer() {
+  if (tts.gapTimer !== null) {
+    clearTimeout(tts.gapTimer);
+    tts.gapTimer = null;
+  }
+  tts.waitingGap = false;
+}
+
 function clearAudioPlayback() {
   if (tts.audio) {
     tts.audio.onended = null;
@@ -313,10 +333,73 @@ function clearAudioPlayback() {
     tts.audio.pause();
     tts.audio = null;
   }
-  if (tts.audioUrl) {
-    URL.revokeObjectURL(tts.audioUrl);
-    tts.audioUrl = null;
+  tts.audioUrl = null;
+}
+
+function clearPrefetchCache() {
+  for (const entry of tts.prefetched.values()) {
+    if (entry.url) URL.revokeObjectURL(entry.url);
   }
+  tts.prefetched.clear();
+}
+
+function evictOldPrefetch(currentIdx) {
+  for (const [idx, entry] of tts.prefetched.entries()) {
+    if (idx < currentIdx - 1) {
+      if (entry.url) URL.revokeObjectURL(entry.url);
+      tts.prefetched.delete(idx);
+    }
+  }
+}
+
+function prefetchPiperIndex(idx) {
+  if (!tts.active || !tts.piperReady) return;
+  if (idx < 0 || idx >= tts.queue.length) return;
+  const article = tts.queue[idx];
+  if (!article || article.lang !== "ml") return;
+  if (tts.prefetched.has(idx)) return;
+
+  const entry = { url: null, promise: null };
+  entry.promise = fetch(`${LOCAL_PIPER_BASE}/api/tts`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ text: getSpokenText(article) }),
+  }).then(async (res) => {
+    if (!res.ok) throw new Error(`Piper HTTP ${res.status}`);
+    const blob = await res.blob();
+    const url = URL.createObjectURL(blob);
+    if (!tts.active || !tts.prefetched.has(idx)) {
+      URL.revokeObjectURL(url);
+      throw new Error("Playback stopped");
+    }
+    entry.url = url;
+    return url;
+  });
+  tts.prefetched.set(idx, entry);
+}
+
+function prefetchUpcoming(fromIdx) {
+  evictOldPrefetch(fromIdx);
+  for (let offset = 1; offset <= PREFETCH_AHEAD; offset += 1) {
+    prefetchPiperIndex(fromIdx + offset);
+  }
+}
+
+function advanceAfterGap() {
+  if (!tts.active) return;
+  if (tts.index + 1 >= tts.queue.length) {
+    stopSpeech();
+    return;
+  }
+  clearGapTimer();
+  tts.waitingGap = true;
+  tts.gapTimer = setTimeout(() => {
+    tts.gapTimer = null;
+    tts.waitingGap = false;
+    if (!tts.active || tts.paused) return;
+    tts.index += 1;
+    speakCurrentIndex();
+  }, HEADLINE_GAP_MS);
 }
 
 function highlightSpeakingCard() {
@@ -348,59 +431,55 @@ function updateTTSUI() {
   highlightSpeakingCard();
 }
 
-async function speakWithPiper(text) {
-  const res = await fetch(`${LOCAL_PIPER_BASE}/api/tts`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ text }),
-  });
-  if (!res.ok) throw new Error(`Piper HTTP ${res.status}`);
-  const blob = await res.blob();
-  if (!tts.active) return;
+async function speakWithPiperAt(idx) {
+  prefetchPiperIndex(idx);
+  const entry = tts.prefetched.get(idx);
+  const url = entry.url || (await entry.promise);
+  if (!tts.active || tts.index !== idx) return;
+
   clearAudioPlayback();
-  tts.audioUrl = URL.createObjectURL(blob);
-  tts.audio = new Audio(tts.audioUrl);
-  tts.audio.onended = () => {
-    if (!tts.active) return;
-    tts.index += 1;
-    speakCurrentIndex();
-  };
-  tts.audio.onerror = () => {
-    if (!tts.active) return;
-    tts.index += 1;
-    speakCurrentIndex();
-  };
+  tts.audioUrl = url;
+  tts.audio = new Audio(url);
+  tts.audio.onended = () => advanceAfterGap();
+  tts.audio.onerror = () => advanceAfterGap();
+
+  // Start synthesizing the next headlines into RAM while this one plays
+  prefetchUpcoming(idx);
   await tts.audio.play();
 }
 
 async function speakCurrentIndex() {
   if (!tts.supported || !tts.active) return;
+  clearGapTimer();
   if (tts.index < 0) tts.index = 0;
   if (tts.index >= tts.queue.length) {
     stopSpeech();
     return;
   }
 
+  const idx = tts.index;
   if (tts.speechSupported) window.speechSynthesis.cancel();
   clearAudioPlayback();
 
-  const article = tts.queue[tts.index];
-  const text = `${article.title}. ${article.summary}`;
+  const article = tts.queue[idx];
+  const text = getSpokenText(article);
   tts.paused = false;
   updateTTSUI();
 
   if (article.lang === "ml" && tts.piperReady) {
     try {
-      await speakWithPiper(text);
+      await speakWithPiperAt(idx);
       return;
     } catch {
       tts.piperReady = false;
     }
   }
 
+  // Also prefetch upcoming Malayalam headlines if queue mixes EN & ML
+  prefetchUpcoming(idx);
+
   if (!tts.speechSupported) {
-    tts.index += 1;
-    speakCurrentIndex();
+    advanceAfterGap();
     return;
   }
 
@@ -410,38 +489,37 @@ async function speakCurrentIndex() {
   if (voice) utter.voice = voice;
   utter.rate = 1.0;
 
-  utter.onend = () => {
-    if (!tts.active) return;
-    tts.index += 1;
-    speakCurrentIndex();
-  };
-  utter.onerror = () => {
-    if (!tts.active) return;
-    tts.index += 1;
-    speakCurrentIndex();
-  };
+  utter.onend = () => advanceAfterGap();
+  utter.onerror = () => advanceAfterGap();
 
   window.speechSynthesis.speak(utter);
 }
 
-function speakQueue(articles, startIndex = 0) {
+function speakQueue(articles, startIndex = 0, includeSummary = false) {
   if (!tts.supported || !articles.length) return;
+  clearGapTimer();
+  clearAudioPlayback();
+  clearPrefetchCache();
   tts.queue = articles;
   tts.index = startIndex;
+  tts.includeSummary = includeSummary;
   tts.active = true;
   tts.paused = false;
   speakCurrentIndex();
 }
 
 function speakSingle(article) {
-  speakQueue([article], 0);
+  speakQueue([article], 0, true);
 }
 
 function stopSpeech() {
+  clearGapTimer();
   if (tts.speechSupported) window.speechSynthesis.cancel();
   clearAudioPlayback();
+  clearPrefetchCache();
   tts.active = false;
   tts.paused = false;
+  tts.pausedDuringGap = false;
   tts.queue = [];
   tts.index = 0;
   updateTTSUI();
@@ -449,8 +527,27 @@ function stopSpeech() {
 
 function togglePauseSpeech() {
   if (!tts.supported || !tts.active) return;
+  if (tts.waitingGap) {
+    clearGapTimer();
+    tts.paused = true;
+    tts.pausedDuringGap = true;
+    updateTTSUI();
+    return;
+  }
+  if (tts.paused && tts.pausedDuringGap) {
+    tts.pausedDuringGap = false;
+    tts.paused = false;
+    tts.index += 1;
+    speakCurrentIndex();
+    return;
+  }
   if (tts.audio) {
     if (tts.paused) {
+      if (tts.audio.ended) {
+        tts.index += 1;
+        speakCurrentIndex();
+        return;
+      }
       tts.audio.play();
       tts.paused = false;
     } else {
