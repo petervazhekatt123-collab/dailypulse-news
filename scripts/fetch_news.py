@@ -215,6 +215,22 @@ def deduplicate_and_corroborate(articles: list[dict[str, Any]]) -> list[dict[str
     return result
 
 
+def fetch_with_retry(url: str, session: requests.Session, retries: int = 2) -> requests.Response:
+    """Fetch a feed URL with polite pacing for Google News and 429 retry backoff."""
+    if "news.google.com" in url:
+        time.sleep(1.5)
+    for attempt in range(retries + 1):
+        resp = session.get(url, timeout=REQUEST_TIMEOUT)
+        if resp.status_code == 429 and attempt < retries:
+            wait_sec = 3 * (attempt + 1)
+            time.sleep(wait_sec)
+            continue
+        resp.raise_for_status()
+        return resp
+    resp.raise_for_status()
+    return resp
+
+
 def fetch_feed_articles(
     feed_cfg: dict[str, Any],
     category_id: str,
@@ -224,8 +240,7 @@ def fetch_feed_articles(
     """Fetch and parse articles from a single RSS/Atom feed configuration."""
     articles: list[dict[str, Any]] = []
     try:
-        resp = session.get(feed_cfg["url"], timeout=REQUEST_TIMEOUT)
-        resp.raise_for_status()
+        resp = fetch_with_retry(feed_cfg["url"], session)
         parsed = feedparser.parse(resp.content)
     except Exception as exc:
         print(f"[WARN] Failed feed {feed_cfg['name']}: {exc}")

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T11:45:57.263357+05:30",
-  "total_articles": 199,
+  "generated_at": "2027-01-01T12:02:15.628456+05:30",
+  "total_articles": 205,
   "categories": [
     {
       "id": "studies_eee",
       "label": "EEE & Studies",
       "icon": "cpu",
-      "count": 34
+      "count": 39
     },
     {
       "id": "jobs_ca",
@@ -30,7 +30,7 @@
       "id": "india",
       "label": "India",
       "icon": "flag",
-      "count": 31
+      "count": 32
     },
     {
       "id": "world",
@@ -47,6 +47,32 @@
   ],
   "articles": [
     {
+      "id": "20ecab3c1f26",
+      "title": "TotalEnergies And Adani Green Expand Renewable Energy Partnership",
+      "summary": "TotalEnergies And Adani Green Expand Renewable Energy Partnership Finimize",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTUNBX2ViY05xUXZqU25PdzhUdDJoQ1hERmFHUV9RVjliRGVMVk01RUpqNFRvV0xjSzc4cjlXWWVjNGstS2ROcDNMajVWWXotRENvb09vbGlEQnB4QlQtelhqTlRwZTlTc1VXV2g2OU5tSFZaWWt1OXNpUWZBWWhBNzA2LUYzZE9KZXB3TXhwcUV2TDB6NjVXRXR3?oc=5",
+      "source": "Finimize",
+      "category": "studies_eee",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:16:35+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "db642decaade",
+      "title": "DIY E-Paper Clamshell Typer",
+      "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …",
+      "link": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "source": "Hackaday",
+      "category": "studies_eee",
+      "lang": "en",
+      "trust_tier": "academic",
+      "published_at": "2027-01-01T06:00:44+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "cf97e091e352",
       "title": "“We Want To Solve EMI At Its Source, Build India’s Own Semiconductor Technology And Become India’s TI On The Global Stage.” - Ranga Raj Bindignavle and Narendar Venugopal, Level Five Cartronics",
       "summary": "“We Want To Solve EMI At Its Source, Build India’s Own Semiconductor Technology And Become India’s TI On The Global Stage.” - Ranga Raj Bindignavle and Narendar Venugopal, Level Five Cartronics Electronics For You BUSINESS",
@@ -60,10 +86,10 @@
       "source_count": 1
     },
     {
-      "id": "afba81f22338",
+      "id": "9578a3b3cc74",
       "title": "Assam to get second semiconductor project in Dibrugarh at Rs 1,618 crore",
       "summary": "Assam to get second semiconductor project in Dibrugarh at Rs 1,618 crore NE NOW",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRU1hTWstcTRNTGpkX1RtQ2NWMVBlWV83UWJkR2dLZDFEc0FoVW4tQ1VWVWRlN0p0WUlyY1VtcGlNSnBFQWNYc29RaFVUWFozclFEdDV0NjFPUWlBVmJvNEI4T1dINFJ6dXhOOHRjM3NYeXFMUy1ESUJXSGgwU2VjNndMaWlCMGdtTlpyQV9JQ0NlQlZja3prQTZIWnhqQnpmVEQ5eG5zUW85UllTXy02RVhJOXFEQdIBtgFBVV95cUxQZUJscVdJSWgxQUd0M2xyVUMwUHl4V3VNTFpPZjduOVh4b3FZT0gyY2xXaXg1ZnZtUTA3TUlOeXR6bzhHOHNNZXFsSFN2ek9pcTB3dVVRUEp4cWZUazVGa1RWbV9kcDVNTV9vMWRxTUF3Y19pSE45SUpnbERYLTdXck5wWG5xMkFOdGRTZWlUZW9UbVUxT3RKZ0l2RjV2QzdtYVE0cG1fR05QOFduR0p6NUlDamlCZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRWZfa3d5c2JvX1A2SmxrYVFVUVU0VDNKRXk4ZEdkRU9idXhJY2x6cWl1UWZqRGRaVnZXclQwektmZHU1dGx1Mko1WXNyZmhsWUR0MU9fODl0WHlzQTlla0pmZFRJdzdqQ0FyZ1laUElIS0dkSkxRMmg5MHcwTjlaRVpWaG9vVWg0MnpMeVEyY2VuUHVwVEw2X3Fxd1hMa0Y5MDk0ZGU2UkRmWnRvZUNBedIBtgFBVV95cUxQZUJscVdJSWgxQUd0M2xyVUMwUHl4V3VNTFpPZjduOVh4b3FZT0gyY2xXaXg1ZnZtUTA3TUlOeXR6bzhHOHNNZXFsSFN2ek9pcTB3dVVRUEp4cWZUazVGa1RWbV9kcDVNTV9vMWRxTUF3Y19pSE45SUpnbERYLTdXck5wWG5xMkFOdGRTZWlUZW9UbVUxT3RKZ0l2RjV2QzdtYVE0cG1fR05QOFduR0p6NUlDamlCZw?oc=5",
       "source": "NE NOW",
       "category": "studies_eee",
       "lang": "en",
@@ -112,6 +138,19 @@
       "source_count": 1
     },
     {
+      "id": "d15757a490a6",
+      "title": "പുതുവര്‍ഷത്തിലും ഇന്ധന സര്‍ചാര്‍ജ് നിരക്കുകള്‍ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി; പുതിയ നിരക്കുകള്‍ ഇതാ",
+      "summary": "പുതുവര്‍ഷത്തിലും ഇന്ധന സര്‍ചാര്‍ജ് നിരക്കുകള്‍ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി; പുതിയ നിരക്കുകള്‍ ഇതാ Samakalika Malayalam",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekVNWi1qQS1yNkFNVDZ1d0lwM3ZiTDRJanMxZk5CRlJsVlJNYVBwZFQyZWo4RzBndWZTN3o2a29Fd1lzTy0wUWhZcHhUT0YtQmlsMDlHbGw0Z2t4azdJejgwX2M4TkkzR3luc3hWTnlmSEdRRUpoRW5uTkExV2R4UnNqOWVRN0pwczhYU3RyaTBrR2wtY0pHazM2blEyY3F0VW15WXZvWXdrYzBoRFhVQ2dVMU9QV2xpNk5DYm80NlDSAc4BQVVfeXFMUEpjYktTLWZhd3dzU1I2UUNza1RkQWlLVlB4VEZybFZ2WGV5eUJqYWl1Y3VtY2VNRm5mWDA1cmVoQnVjSDFyS2tKQ2k5ZEhacEowM1RiWFRLQU1jUkFQTW93eGJBVldHdmNvTjlvemdCa0xienN0R1lUMzljYm0tNjZrdWZqY2ZzY21HanFuZk40enN0RnBJZmVqNWZEempoUzVROTdUQXI1WjBYRnFncGlhdVlqSmlJbHNsZjN2emNOM1VieXdCRHZLTTV6aUE?oc=5",
+      "source": "Samakalika Malayalam",
+      "category": "studies_eee",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T02:36:46+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "36509b03bde8",
       "title": "India should focus on mature-node chips before moving to 2-3 nm technology: IESA chief",
       "summary": "India should focus on mature-node chips before moving to 2-3 nm technology: IESA chief electronics.economictimes.indiatimes.com",
@@ -121,19 +160,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T02:24:25+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "535c63d80476",
-      "title": "The Financing Behind Shell’s Indian Renewable Energy Exit: Three Banks Provide ₹140 Billion-Plus in Project-Level Financing",
-      "summary": "The Financing Behind Shell’s Indian Renewable Energy Exit: Three Banks Provide ₹140 Billion-Plus in Project-Level Financing Royal Dutch Shell Plc .com",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVkpBUVN3R0JpRzZFV3kzcDh4Yl91dDc4azFtN1pRVmNzekRNV3o0WXNELWIzcmM2VExfb1FjeHdMTDRUempOZ2VkdzFKZjRWcHlkUGhoaWd6RVA2N1BaNVZxZW8xNFo4VW1ic1Q4a2hqeGdCbFJjY0ZwM05kcnZwOXU3SXpDRGNLZXQzWFItRjBSSFBJOVV0ZFhaRkljaTNvb3lMcnJvWjRiNy1oYmpqa0pDODJEZ2pfQS1adTB4b0tHSndpUHJWMHU3OHBoX1FsMzBnSDRmNFdFelQyTXo1X0MteER1bFRlRU5qME82MzNjYldUWXdTdC05bk04VVV0anc?oc=5",
-      "source": "Royal Dutch Shell Plc .com",
-      "category": "studies_eee",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T02:03:56+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -229,6 +255,26 @@
       "source_count": 1
     },
     {
+      "id": "74f45fa433d7",
+      "title": "പുതുവർഷത്തിലും വൈദ്യുതി ബിൽ കൂടും; സർചാർജ് ഈടാക്കുമെന്ന് കെഎസ്ഇബി",
+      "summary": "പുതുവർഷത്തിലും വൈദ്യുതി ബിൽ കൂടും; സർചാർജ് ഈടാക്കുമെന്ന് കെഎസ്ഇബി Malabar News",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Kb0FwZkp2S1ZCX0ZqbWRqTm5QdkVoNXltMEdsMjh0TERicFpiN294TTJnYzN1cDY4Y091VWhGTDlCT0wya003NmlkQXR0Z2xWZ004MTVGWDBJZ3pE?oc=5",
+      "source": "Malabar News",
+      "category": "studies_eee",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T14:50:59+05:30",
+      "corroborated_by": [
+        {
+          "source": "Vachakam News",
+          "title": "ജനുവരിയിലെ ഇന്ധന സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xajhkOU9iZTFRQnJwVjB0UG1VaFI3bjMzY29UYnVUUER2czZiWkg2Ym91N19tREhuQW5nN1ZrU1g2M2hLMDdnTDFmSU5mdzB6alpwYk8xYjVlRVViTFpTRw?oc=5",
+          "lang": "ml"
+        }
+      ],
+      "source_count": 2
+    },
+    {
       "id": "485a791d6635",
       "title": "KSEB to levy thermal fuel surcharge on electricity bills",
       "summary": "KSEB to levy thermal fuel surcharge on electricity bills The Hindu",
@@ -268,19 +314,6 @@
       "source_count": 1
     },
     {
-      "id": "da574bb2fab9",
-      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
-      "summary": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with …",
-      "link": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
-      "source": "Hackaday",
-      "category": "studies_eee",
-      "lang": "en",
-      "trust_tier": "academic",
-      "published_at": "2026-12-31T12:00:01+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "11b374fd7889",
       "title": "Why Battery Storage Is Becoming Crucial To India's Renewable Energy Push",
       "summary": "Why Battery Storage Is Becoming Crucial To India's Renewable Energy Push NDTV",
@@ -290,6 +323,19 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T11:46:08+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "19ed5b815b57",
+      "title": "ജനുവരിയിലെ വൈദ്യുതി ബില്ലിൽ എത്ര അധികം നൽകണം? സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ചു | Madhyamam",
+      "summary": "ജനുവരിയിലെ വൈദ്യുതി ബില്ലിൽ എത്ര അധികം നൽകണം? സർചാർജ് നിരക്കുകൾ പ്രഖ്യാപിച്ചു | Madhyamam Madhyamam",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2eEdpenptTVZSYlpsd04zY2ZVNGtRSUlYOXhkRUNoaFJxbnZIa3lFZ0JmYXJ2WnMwZmRmcVpPS2hYczVuMExLZWVQWW4yT1hBempIUXc5NnZSTlZ1YmlDYU1fc2dxNWRzUXZpUDd4QU5wZENzX3NrbDhKYlDSAXxBVV95cUxQNnhHaXp6bU1WUmJabHdOM2NmVTRrUUlJWDl4ZEVDaGhScW52SGt5RWdCZmFydlpzMGZkZnFaT0toWHM1bjBMS2VlUFluMk9YQXpqSFF3OTZ2Uk5WdWJpQ2FNX3NncTVkc1F2aVA3eEFOcGRDc19za2w4SmJQ?oc=5",
+      "source": "Madhyamam",
+      "category": "studies_eee",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T10:59:40+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -355,6 +401,19 @@
       "lang": "en",
       "trust_tier": "academic",
       "published_at": "2026-12-31T06:06:11+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "7dfd352c913c",
+      "title": "അച്ഛനും മക്കളും വൈദ്യുതാഘാതമേറ്റ് മരിച്ച സംഭവം; ആശ്രിതർക്ക് 30 ലക്ഷം രൂപ നഷ്ടപരിഹാരം നൽകി കെഎസ്ഇബി | Father and sons' death: KSEB grants compensation",
+      "summary": "അച്ഛനും മക്കളും വൈദ്യുതാഘാതമേറ്റ് മരിച്ച സംഭവം; ആശ്രിതർക്ക് 30 ലക്ഷം രൂപ നഷ്ടപരിഹാരം നൽകി കെഎസ്ഇബി | Father and sons' death: KSEB grants compensation Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3pDdHRDVXJTV3FJblUyR0VjUlFPMXliZ1JqWVJNZ2tSSTZlcV8xTUxuZzhwQV9sQklhWDBBNHZkclEtQ2w1bzRnS0daWUMweEVYYVBtNFZfVEhlX2tDUnhlOWhHME01VnVWemRRSHBmSVV2Vno4SzRtWjdLajFoQmI2TTNxTWx4M2xSYTR6dXRjUdIBlwFBVV95cUxNLXcwLUdhRzIzaU1GU2ZYN2s3SWE0SFZfS1ZiLWpVcmlsZDAzeDFiOURnbGZ3dFhHQ0RGa2JGVTJOTndNVnY2SVRTN1BuSjRRS3dOdkp0cDhHOTFOSF9aOTUzTHRfc0pyeFl2R21vTUg3enZNOHVzWEFVQlc1MFhKZy1WaTdnbXlMNFk2bFVFNUNfSmdFQWVZ?oc=5",
+      "source": "Mathrubhumi",
+      "category": "studies_eee",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T02:44:35+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -476,6 +535,19 @@
       "source_count": 1
     },
     {
+      "id": "e9e6aa4f9b94",
+      "title": "പിഎം സൂര്യഘര്‍ സോളാര്‍ വച്ചിട്ടും KSEB ബില്‍ കുറയുന്നില്ല; 30% വരെ വൈദ്യുതി നഷ്ടത്തിന് പിന്നില്‍ 4 കാരണങ്ങള്‍",
+      "summary": "പിഎം സൂര്യഘര്‍ സോളാര്‍ വച്ചിട്ടും KSEB ബില്‍ കുറയുന്നില്ല; 30% വരെ വൈദ്യുതി നഷ്ടത്തിന് പിന്നില്‍ 4 കാരണങ്ങള്‍ The Economic Times Malayalam",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3E3S2VsNjVzdXNxR0JqX0RxQW9GLXQwVTlZZFZqVnVtUW9MM0o0TEt1eDNyZHNRaXhqeDVXRkZNVS1SV25oaS1ZNFNNMlRUTGJKTjRqOEtDWTZMcHhFZGRtb083VHdZYkRBMkRCTnBnZXRzalFOc3o2QkZubld3Uzh0QVdxTUxYN29seFhNYjFSS0tCZUJ3NjgtajA0RWR3MTNsWUxRZTB5R1pCZnF2OHF5MFVIUjFkOFl3SFItNmMxbVHSAcgBQVVfeXFMUHF6VkpFNk1ZSmo1NDhDZG1HaGJ2WjVzYmtPUzl6M09ENFBITlFjZnhRbXNnOC1fX0tmLWpnSEYxRFZ4cVZpa0QxOGx0b21VZU1kdm4wcng0NnVxeG9PMmp5QUdsWXFYSnVFX0JNWl9kN25qeWZuSEpBejlIaGRTeDlUai16WjFIN0hQNWlrb080TndoZEZGU1JnNW51M1U3VlFtYnRsbkltWHYyTGhQT3ItakZTQS04UHRuQTJiRndXTkd5SDZObGc?oc=5",
+      "source": "The Economic Times Malayalam",
+      "category": "studies_eee",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-28T08:50:37+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "b28dd0cdb64b",
       "title": "The Next Jisatora KTU is Scheduled for Thursday, January 14th!",
       "summary": "The Next Jisatora KTU is Scheduled for Thursday, January 14th! ASCII.jp",
@@ -489,6 +561,19 @@
       "source_count": 1
     },
     {
+      "id": "8620ddfbc535",
+      "title": "Voluntary Carbon Markets",
+      "summary": "Voluntary Carbon Markets GK Today",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EQ1p3N3dGRVpEeWUxRmxBS1FzSEhDYXdzQ0FhRkJNRTVERmgzRjJaeHFfU1lHSk5MWTBHa0pMbmdOZ3dJQWlHR2IxV0tkT1BCb2VNNDJ6R0hKY2Y4?oc=5",
+      "source": "GK Today",
+      "category": "jobs_ca",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:16:04+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "52f9f368b872",
       "title": "RRB 2027: Notification dates for 11 job categories to be announced soon",
       "summary": "RRB 2027: Notification dates for 11 job categories to be announced soon FlipItMoney",
@@ -498,6 +583,32 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T04:52:01+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "e5b8c0171b81",
+      "title": "NSIC Recruitment 2026 Through GATE 2026: Assistant Manager E-0 Eligibility, Salary And Selection",
+      "summary": "NSIC Recruitment 2026 Through GATE 2026: Assistant Manager E-0 Eligibility, Salary And Selection PW",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUh0TjEwWXRyMkx2SGd4UjN2WkIxRUsyVFIyaW4zUTJHWkh4MHVuWjJRODhMQWhYanEtMmx4dlRpLXcxcnpaOWRuaUg5M1hrdjhsZjZnV0s5UkpLSEd2TV94Xy1zYWhSdXMzYzk2ZjJFOHJ0MHN4Tmc1TG5hSWd4R3R5SQ?oc=5",
+      "source": "PW",
+      "category": "jobs_ca",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T03:57:30+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "d15757a490a6",
+      "title": "പുതുവര്‍ഷത്തിലും ഇന്ധന സര്‍ചാര്‍ജ് നിരക്കുകള്‍ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി; പുതിയ നിരക്കുകള്‍ ഇതാ",
+      "summary": "പുതുവര്‍ഷത്തിലും ഇന്ധന സര്‍ചാര്‍ജ് നിരക്കുകള്‍ പ്രഖ്യാപിച്ച് കെഎസ്ഇബി; പുതിയ നിരക്കുകള്‍ ഇതാ Samakalika Malayalam",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekVNWi1qQS1yNkFNVDZ1d0lwM3ZiTDRJanMxZk5CRlJsVlJNYVBwZFQyZWo4RzBndWZTN3o2a29Fd1lzTy0wUWhZcHhUT0YtQmlsMDlHbGw0Z2t4azdJejgwX2M4TkkzR3luc3hWTnlmSEdRRUpoRW5uTkExV2R4UnNqOWVRN0pwczhYU3RyaTBrR2wtY0pHazM2blEyY3F0VW15WXZvWXdrYzBoRFhVQ2dVMU9QV2xpNk5DYm80NlDSAc4BQVVfeXFMUEpjYktTLWZhd3dzU1I2UUNza1RkQWlLVlB4VEZybFZ2WGV5eUJqYWl1Y3VtY2VNRm5mWDA1cmVoQnVjSDFyS2tKQ2k5ZEhacEowM1RiWFRLQU1jUkFQTW93eGJBVldHdmNvTjlvemdCa0xienN0R1lUMzljYm0tNjZrdWZqY2ZzY21HanFuZk40enN0RnBJZmVqNWZEempoUzVROTdUQXI1WjBYRnFncGlhdVlqSmlJbHNsZjN2emNOM1VieXdCRHZLTTV6aUE?oc=5",
+      "source": "Samakalika Malayalam",
+      "category": "jobs_ca",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T02:36:46+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -528,15 +639,15 @@
       "source_count": 1
     },
     {
-      "id": "e9e5e8c15ab0",
-      "title": "Fiscal Dominance",
-      "summary": "Fiscal Dominance GK Today",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pbDBZUWJVMDFpdXl6UlhVVk0xV0ZyZmZNaV9vUmFBZTVCT3JMUUFjWmlYNkpSeW9IZkpEU1JGQ0ZPNWlXWGhkWWRMVTYwZjdDSEE?oc=5",
-      "source": "GK Today",
+      "id": "74f45fa433d7",
+      "title": "പുതുവർഷത്തിലും വൈദ്യുതി ബിൽ കൂടും; സർചാർജ് ഈടാക്കുമെന്ന് കെഎസ്ഇബി",
+      "summary": "പുതുവർഷത്തിലും വൈദ്യുതി ബിൽ കൂടും; സർചാർജ് ഈടാക്കുമെന്ന് കെഎസ്ഇബി Malabar News",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Kb0FwZkp2S1ZCX0ZqbWRqTm5QdkVoNXltMEdsMjh0TERicFpiN294TTJnYzN1cDY4Y091VWhGTDlCT0wya003NmlkQXR0Z2xWZ004MTVGWDBJZ3pE?oc=5",
+      "source": "Malabar News",
       "category": "jobs_ca",
-      "lang": "en",
+      "lang": "ml",
       "trust_tier": "mainstream",
-      "published_at": "2026-12-31T17:43:56+05:30",
+      "published_at": "2026-12-31T14:50:59+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -684,19 +795,6 @@
       "source_count": 1
     },
     {
-      "id": "4c77e9c71786",
-      "title": "HPWD Recruitment 2027 Through GATE: 130 AE Posts & Apply",
-      "summary": "HPWD Recruitment 2027 Through GATE: 130 AE Posts & Apply PW",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yMkZkZEZ4RUR3Q1hNRno1R3lXSzg4eHFoUUhVSHFmZkZlR1hKbTVmODJPb2p4TzJiUllZTVRLVnRRcE50RmdJaTUzMjV2RVBWU0VjQUpvVkpSTEhQR0g4WTh2U05lQ2tGemVacUNidThVSlE?oc=5",
-      "source": "PW",
-      "category": "jobs_ca",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-29T13:43:34+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "43f24b6b8640",
       "title": "BHEL Exam Date 2026 Out (Tentative) for 415 ET & ST Posts, CBT on 27 January 2027",
       "summary": "BHEL Exam Date 2026 Out (Tentative) for 415 ET & ST Posts, CBT on 27 January 2027 Adda247",
@@ -719,19 +817,6 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-29T07:55:28+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "b30809f9a731",
-      "title": "ജനുവരി ഒന്നുമുതൽ 74 ട്രെയിനുകളുടെ വേഗത വർധിക്കും; മാറ്റങ്ങളുമായി സതേൺ റെയിൽവേ",
-      "summary": "ജനുവരി ഒന്നുമുതൽ 74 ട്രെയിനുകളുടെ വേഗത വർധിക്കും; മാറ്റങ്ങളുമായി സതേൺ റെയിൽവേ Samayam Malayalam",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObFJKWDcwUEM1UGZZYWFicmtnV2h4blQ0M2xybGw2cXNkYkZHN1Vuci1QcDdGOWxQMWFqZV80RVhENWlkV2ZnUEdrdGtoRVF0YUY5QVJRZEpwVWZBMXRoR0NmUm5zZlR4STVpcF85aGZnUGV3MXBMQ3EzRnk1QTZLajh1RzJRcm1MdnpVQXNDczJTenBBWEhYTGEyMWFJVjlPN0xReFZITXE4dVJvZEVKVm0yUkFxTDcwRTRhN19rbW5aQkNLaktQT3lvMjZhODBMYkpFemhvZENvUVlQZkhPbU43QVhpdmdQM3RUUm92bXYyRzjSAfgBQVVfeXFMT2c0VUtuMDFSNUlGVy1BSmpNc2NUVUMtNkl3QkFDai15VE9uam85THg0aWRUTUctRHdqZU80blNJcnplaG9NdGZiemhVbXlKYi1hMVE5LTRvcEgxYWJDRDZKN0VESjBZVWFUTmR1azRIRzE1LTJmSXVvODJXUnp4enRUY0trR2pyb0xtN210TXFuYS1iTU9jUXBwejJTZHhoSTNpOXlKeDl5Skx5dC14OWdYQjhnX2lEaGhiaUJHaW9YelVRRFgwVlFzd3pnd01XanhETmJxakloZlRQZ0RqWHB2QzM2TXFuNGduN2NmWmlRTnRoS1hEVWM?oc=5",
-      "source": "Samayam Malayalam",
-      "category": "jobs_ca",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-29T06:39:42+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -775,11 +860,11 @@
       "source_count": 1
     },
     {
-      "id": "5ce269153ab5",
-      "title": "GATE EE Admit Card 2027: Download Link Soon, Check Steps, Instructions",
-      "summary": "GATE EE Admit Card 2027: Download Link Soon, Check Steps, Instructions Shiksha.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaV9IZVctT2xkN2FYX0NUd0ppWHlJQml5TmlTRkNSMkg1VWNGeng0U3lJSW5odDMtQkpEYU5pNE5kUWk0c3dzd1VXZ2lzSWVscVl6VXlXSWVaVUpHM3duUU10U1h1SjlnamxId0FYOUtOaU93QUY5MFhxVEloc3hDMm9Waw?oc=5",
-      "source": "Shiksha.com",
+      "id": "ba185dfc1e14",
+      "title": "BHEL Recruitment 2026 Out for 415 Trainee Posts, Apply Online",
+      "summary": "BHEL Recruitment 2026 Out for 415 Trainee Posts, Apply Online Career Power",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PbWt1WGRZVjRRTmF5SFVSSU1jSERxeTdTcDFla1RkYXJfMmpZSTI2LS1lQzc3RW0waWVRMmdnelZQYU9HTnJuc1lwSFJtSEJfX1MzVVhtNzc5U2Zzenk0X1lwUQ?oc=5",
+      "source": "Career Power",
       "category": "jobs_ca",
       "lang": "en",
       "trust_tier": "mainstream",
@@ -801,11 +886,11 @@
       "source_count": 1
     },
     {
-      "id": "ba185dfc1e14",
-      "title": "BHEL Recruitment 2026 Out for 415 Trainee Posts, Apply Online",
-      "summary": "BHEL Recruitment 2026 Out for 415 Trainee Posts, Apply Online Career Power",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PbWt1WGRZVjRRTmF5SFVSSU1jSERxeTdTcDFla1RkYXJfMmpZSTI2LS1lQzc3RW0waWVRMmdnelZQYU9HTnJuc1lwSFJtSEJfX1MzVVhtNzc5U2Zzenk0X1lwUQ?oc=5",
-      "source": "Career Power",
+      "id": "5ce269153ab5",
+      "title": "GATE EE Admit Card 2027: Download Link Soon, Check Steps, Instructions",
+      "summary": "GATE EE Admit Card 2027: Download Link Soon, Check Steps, Instructions Shiksha.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaV9IZVctT2xkN2FYX0NUd0ppWHlJQml5TmlTRkNSMkg1VWNGeng0U3lJSW5odDMtQkpEYU5pNE5kUWk0c3dzd1VXZ2lzSWVscVl6VXlXSWVaVUpHM3duUU10U1h1SjlnamxId0FYOUtOaU93QUY5MFhxVEloc3hDMm9Waw?oc=5",
+      "source": "Shiksha.com",
       "category": "jobs_ca",
       "lang": "en",
       "trust_tier": "mainstream",
@@ -849,19 +934,6 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-28T06:44:00+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "8f1903c59920",
-      "title": "കല്ലെറിഞ്ഞാൽ തടവ്; പുതപ്പ് മോഷ്ടിച്ചാൽ പിഴ; റെയിൽവേ നിയമങ്ങള്‍ മാറുന്നു",
-      "summary": "കല്ലെറിഞ്ഞാൽ തടവ്; പുതപ്പ് മോഷ്ടിച്ചാൽ പിഴ; റെയിൽവേ നിയമങ്ങള്‍ മാറുന്നു Manorama News",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWm1xOFZFdWZSejNXZFJHSDE4YTBLdnpPTEktOG5sNFZNZzBnM3BMcnloeXNBYlI4NnQ0QmFiVXVQYzFfMkxSOGtHeDdRbVJudmhPOUc0b2pGdU9DSklTeWdJRVJXRUlRdGd0clVOQnU3VlM4cTVpUi02N2tXN3VtMXpIbUpRbV9yVkVTaC1FTkNwdXAtZEg3bjNsOUxoOW1vajlRY0tKaTlBSHZ6dGh1aVN5YWpQeHhEQnJqWVZMWUlTaEhia0tiZDRUc2U1UVZhdmJKNtIB2gFBVV95cUxOaHgzYURHWkdxVHdUUkdvUEx5YXpvTnVnampaTjhWX0V2RGR1NVNqemMzcGphVVNnMjhaR2xzNXFCNS1UUi1hQWtsR2M0VXpESFAyR0JGUzBCMVNDX1B6bEp2Y1BRcDhtdDFSYTZqaHBUR2pSZkxaaXcyYkM2V0VyQ2haSE4tbXlGbWdtOFN2Z3RySjEtZm01c0s4cERsSjFLb1JDME1yU01kWHQ5RXlKdzQtbU90UEtoZVVzQzhqWlJORDBsYnZjTERUYzNQdzNQY052OThDN0ZiQQ?oc=5",
-      "source": "Manorama News",
-      "category": "jobs_ca",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-27T02:47:54+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -944,19 +1016,6 @@
       "source_count": 1
     },
     {
-      "id": "cf012ccd0026",
-      "title": "ദർശന കോട്ടയം കൾച്ചറൽ ഫെസ്റ്റ് ഇന്നുമുതൽ",
-      "summary": "ദർശന കോട്ടയം കൾച്ചറൽ ഫെസ്റ്റ് ഇന്നുമുതൽ Deepika.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTEttOUJYQkNGT3ozdk1YeGhSTVRSTWozRjdia011d0JsZ1lFRjEzNGhvT0VpM3RmMHU4SGRmVWxWUk1lVy1nVmdrTUpfSFpVRVJHWktuSHNKTTl6ckQxc19LNzI1TktuZ0RtWXVJR2xwd3plVnlLMjhUTXdPVnNZVXg1X2F6MVRwUm5BYUJ0a2tPYnBfYXVZaWpyLWFxc0l6cjhTTV9UM3dMbjc5RDNKR20zWjF6R0JPZThGenlHT3pjN3ZEQUJ3b0RR?oc=5",
-      "source": "Deepika.com",
-      "category": "local",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T20:29:00+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "13097a7ec8b6",
       "title": "Silver Rate Today in Kottayam (31 Dec 2026)",
       "summary": "Silver Rate Today in Kottayam (31 Dec 2026) Kotak Neo",
@@ -970,15 +1029,15 @@
       "source_count": 1
     },
     {
-      "id": "8a7a03693f5c",
-      "title": "BASF Styrenics raises capacity at Dahej plant",
-      "summary": "BASF Styrenics raises capacity at Dahej plant Projects Today",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVTBqTGNBN1R0NWZfUElPY1NUWTFXbVEwb0Z3WjhNaXBYeDV2em9PWG12MzJ5UlFnTF9KMEdNT2RsRFBHeHBvRU0za3hHWl9Eb3Nya0Y1MjRZZ3hjNWNJZjZ1QW9YUUhWcTQyVjNMMU5aS0x0YjNuV2hxamhkV1ZqaEdIX2RydnE0bFhj?oc=5",
-      "source": "Projects Today",
+      "id": "85d0d1263db9",
+      "title": "Kerala teacher turns school bus driver after driver falls ill: Meet Baby Shaji, who is winning hearts for safely dropping students home",
+      "summary": "Kerala teacher turns school bus driver after driver falls ill: Meet Baby Shaji, who is winning hearts for safely dropping students home Education Times",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPcWJ2emRMZy12N2YzYUJGLUtSdEw0Z1ZnQnhKVjhpMllPb211NjE3cVdjWmNTYjVWTDF1RFV0aUJ2NGNHM21GWU9BWTh3Q0p1WF9wanpEelAtNFJFMDYwNXNrMnV5czd5VG5uSEJaVV9YbVNKR2tQYTZVUnpobWZKS2dLOG5KMDVvdEFoWXE0XzVlNWNwSFdiVlhNVE1EbmZJZnFmSW1QeFk1T09uODhMZWlxakZYOGlFZTBvZ2JSSWlkSzJicDlMRVVwSkpnSXh1MEFaWUx2THpRMWpUb3pfZ0lWRDRHWkU1TDN3SENYRGdPZHNTRHdCTURvRVF2U29vU1YtVWk0Z0pJMWZ6aHVMSEJPSWRPWENxX0FsOGtzVmtUbHBaaUHSAasCQVVfeXFMTkpZQ0R6dW9zazVLZW1RajVfNnRlUDJLZU81eHhHTmxqcDB1WkhLR3pSb1pZd2p1OERYZGV4Q1hiYWQySVRsSGkybEMzaVYzcHY3eF9WMjJWZDVWN240d2tFTWhQcVRvX2VYazJBM21wYzg1ZmtZS1RiSmMycWtUNXVnZF9JNDJLODhYRzNsLW81d3E3WkVpTHBoLVJVa25weks1M1VhcG0zeXVGaGhXUDRneUx1SFlvdV9MOFdvWHhiMGRxSWpOaFRHaUVOTjBOeUU5Q2FsMGZvQ3lrVFZBelBtRGdZWDQ2MzBRbU9fWVpkUVA1ci1ZbjNjMmk3S1BzcUZ1Tzk1QmUxZkZXd0ZIM1BfTFloYmxkbTgtQkQyRzY0SGkwSGM1Q3poUFE?oc=5",
+      "source": "Education Times",
       "category": "local",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2026-12-31T17:28:04+05:30",
+      "published_at": "2026-12-31T10:15:08+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1048,6 +1107,19 @@
       "source_count": 1
     },
     {
+      "id": "0f958e107506",
+      "title": "പുതുവർഷപ്പിറവി വർണാഭമാക്കാൻ പാപ്പാഞ്ഞി റെഡി | കോട്ടയം കാർണിവൽ: പുതുവർഷത്തെ വരവേൽക്കാൻ പാപ്പാഞ്ഞി റെഡി",
+      "summary": "പുതുവർഷപ്പിറവി വർണാഭമാക്കാൻ പാപ്പാഞ്ഞി റെഡി | കോട്ടയം കാർണിവൽ: പുതുവർഷത്തെ വരവേൽക്കാൻ പാപ്പാഞ്ഞി റെഡി Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekF0YXhmb3lnNDhzQXcxNGlnUGFhbmlBYUpBRTBkSVBmYnRVdUNXQWpWWGlULTBXdS1DRjQ2S3lwMXdvVmptcUh1THU5dy0yaS1qcWZXUnRmZTdPT0cydWtTWnBma1d4YmsyejR0WTlXUlVIb01fYXdxUl82U0F3YzBEMnVSZ294czRXM0xXclpwXzdjdFhBSXViSUF6bDc2UHZPTW02YkVEU2JrdGhVNzVGQ0x2QdIBuwFBVV95cUxPZjdnMkxaMndvckVhSldJNjgtcmg0ZUk4ai16QjNkMFRnUEFYaU40ZGZWR0FzWEptWktNZUVvUDhjSkV1Z2NOVEVXWGRSNmJrY1JXUlFIQWlpeE90djJKSk80eFpLdVp3cW5IOS1lZ1RvazBPeG9GNHNEc25HMS1FVWRkX19BclBCSDB5bGlBM1Viczh6LUNlb2xjQXdqeHNXS3k0RVBHemdKeFRzdW5KbWMzeVl3NlVKdWlR?oc=5",
+      "source": "Mathrubhumi",
+      "category": "local",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-30T16:27:58+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "a646cbf4b0aa",
       "title": "വീട്ടിലെ ഫ്രിഡ്ജിൽ സൂക്ഷിച്ച മുള്ളൻപന്നിയുടെ ഇറച്ചി പിടികൂടി; പ്രതി ഒളിവിൽ | Nilambur Forest Vigilance",
       "summary": "വീട്ടിലെ ഫ്രിഡ്ജിൽ സൂക്ഷിച്ച മുള്ളൻപന്നിയുടെ ഇറച്ചി പിടികൂടി; പ്രതി ഒളിവിൽ | Nilambur Forest Vigilance Times Kerala",
@@ -1057,19 +1129,6 @@
       "lang": "ml",
       "trust_tier": "mainstream",
       "published_at": "2026-12-30T16:24:59+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "85d0d1263db9",
-      "title": "Kerala teacher turns school bus driver after driver falls ill: Meet Baby Shaji, who is winning hearts for safely dropping students home",
-      "summary": "Kerala teacher turns school bus driver after driver falls ill: Meet Baby Shaji, who is winning hearts for safely dropping students home Education Times",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPcWJ2emRMZy12N2YzYUJGLUtSdEw0Z1ZnQnhKVjhpMllPb211NjE3cVdjWmNTYjVWTDF1RFV0aUJ2NGNHM21GWU9BWTh3Q0p1WF9wanpEelAtNFJFMDYwNXNrMnV5czd5VG5uSEJaVV9YbVNKR2tQYTZVUnpobWZKS2dLOG5KMDVvdEFoWXE0XzVlNWNwSFdiVlhNVE1EbmZJZnFmSW1QeFk1T09uODhMZWlxakZYOGlFZTBvZ2JSSWlkSzJicDlMRVVwSkpnSXh1MEFaWUx2THpRMWpUb3pfZ0lWRDRHWkU1TDN3SENYRGdPZHNTRHdCTURvRVF2U29vU1YtVWk0Z0pJMWZ6aHVMSEJPSWRPWENxX0FsOGtzVmtUbHBaaUHSAasCQVVfeXFMTkpZQ0R6dW9zazVLZW1RajVfNnRlUDJLZU81eHhHTmxqcDB1WkhLR3pSb1pZd2p1OERYZGV4Q1hiYWQySVRsSGkybEMzaVYzcHY3eF9WMjJWZDVWN240d2tFTWhQcVRvX2VYazJBM21wYzg1ZmtZS1RiSmMycWtUNXVnZF9JNDJLODhYRzNsLW81d3E3WkVpTHBoLVJVa25weks1M1VhcG0zeXVGaGhXUDRneUx1SFlvdV9MOFdvWHhiMGRxSWpOaFRHaUVOTjBOeUU5Q2FsMGZvQ3lrVFZBelBtRGdZWDQ2MzBRbU9fWVpkUVA1ci1ZbjNjMmk3S1BzcUZ1Tzk1QmUxZkZXd0ZIM1BfTFloYmxkbTgtQkQyRzY0SGkwSGM1Q3poUFE?oc=5",
-      "source": "Education Times",
-      "category": "local",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-30T06:40:16+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1148,6 +1207,19 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-27T18:03:26+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "5dad50c83025",
+      "title": "Floodlights installed at Oralkatcha forest playground in Baratang",
+      "summary": "Floodlights installed at Oralkatcha forest playground in Baratang ANDAMAN SHEEKHA",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XTl9QeUc1a0dibGhhR0hsVlBNaHNLdzF1T3k2WlQ5ZU1MSFVacmRFYXRJZGxXVzNYTXhqNG9CZlExanhleWtESkdB?oc=5",
+      "source": "ANDAMAN SHEEKHA",
+      "category": "local",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-27T11:36:14+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1250,6 +1322,19 @@
       "source_count": 1
     },
     {
+      "id": "48c264a396bd",
+      "title": "Manarcad Bakery Assault: ഷാർജ ഷേക്കിന് വില കൂടുതലെന്ന് ആരോപണം; കോട്ടയം മണർകാട് ബേക്കറി ജീവനക്കാരന് മൂന്നംഗ സംഘത്തിൻ്റെ ക്രൂരമർദനം | Kottayam Bakery Employee Brutally Assaulted Over Sharjah Shake Price",
+      "summary": "Manarcad Bakery Assault: ഷാർജ ഷേക്കിന് വില കൂടുതലെന്ന് ആരോപണം; കോട്ടയം മണർകാട് ബേക്കറി ജീവനക്കാരന് മൂന്നംഗ സംഘത്തിൻ്റെ ക്രൂരമർദനം | Kottayam Bakery Employee Brutally Assaulted Over Sharjah Shake Price Malayalam TV9",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWXk5VnBvZHcwUWhwVU5fMlRXUHY2cEJTbDFJcHRqRkRyNkIzWWYwdHBKUEY4UFo4RE5LVnJtOXJEZXRvOGI4ZnRlaldmSVNVb0oxNzIwXzNDeDRrLXl0SlBxNmlCRUFvamhwWHhnRk9Ka0YyMXNlM0o5dlhKR2dsbDhrWFFoa3RNbGZhVGpGc2RTMkxlV2Z1UUtKdHkxdjZTMWZQQWY1Vm1ETFJqSEJpVzVUYlprY1ND0gG-AUFVX3lxTFAxbm1xNERUbDNFRV9xTFZtU3VkMFhyRHJqdDJpUkhFZF9udDMxYnZTdzViLXZNeGdMa1RTZUw3WEV4U1hjakdKbWJPc3ZlNFY2a2VxcEFfWWE3SG50TmxsQnlKYW5FN3hXWWdIR2I4eUZ4cUlpZ25QZGVpbkdhTEdVM1E2MkRScXQwRnk2MUZfWnBVTG03T1ZZZGhRNUxlYWsySkdCODM4X3RXcUZLcXRkU2Jzc3dFMFpwTzRwWnc?oc=5",
+      "source": "Malayalam TV9",
+      "category": "local",
+      "lang": "ml",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-26T05:17:10+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "1623ec20e179",
       "title": "WATCH | Kerala teacher turns school bus driver after regular driver falls ill, wins praise",
       "summary": "WATCH | Kerala teacher turns school bus driver after regular driver falls ill, wins praise WION",
@@ -1285,19 +1370,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-25T08:14:39+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "8726f9f8c58a",
-      "title": "കൊല്ലം - കോട്ടയം മെമു ട്രെയിൻ എറണാകുളത്തേക്ക് നീട്ടി; 16 കോച്ചുകൾ, പുതുക്കിയ സമയക്രമം അറിയാം",
-      "summary": "കൊല്ലം - കോട്ടയം മെമു ട്രെയിൻ എറണാകുളത്തേക്ക് നീട്ടി; 16 കോച്ചുകൾ, പുതുക്കിയ സമയക്രമം അറിയാം Samayam Malayalam",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcGc4TGhkRGFRV1gtVXZIMmIxNGtmYmplUVlOcFJEdGVTYW1xSURRalRvWFFlcGsxQjUxcUFNNEtzeGU4MGFhdkVJOFh6Rm5pMGhielpvMjA3eWtYRWZpVVB0QWtheWU3d052YzFOQ1FHZG1hUGhka0RRTThmeVlHYlNTMk5neDl2SERKajJBWGdkNXk2cERGci1iV1VvbG54Q0xkNUItT083UmxPNmhoZ2RfUHN2SnNlbGlzbEN5WkVzQ0ZGZmthb0MyT0NPQUhuUFdvRU5fOUZyOEFhTzY2czlHVG9uZ0hId3lhdGRaNkRkNEZGVC1vMWYtYWN6NENUcmtlRdIBigJBVV95cUxPMXVBMk96NDhSRjVPWWc4bjJTeF9Xb0RqTUFNc3ZHZ2RTRUpmdURxRnF4OUd4YzNTaDhmMWZHYXdCaUVFMVA0d1Yybk5nQXJRUnRxMkgtMlBwYm16QVY1cHNRYjluckRLRHBVOEk4R0VlcHU1dWlRSzFyNTJIYjFVZldqYVdzVWJsODBqMC1scHBNWjBqY01LMXhqQW5KbXg5VlVPdG1sN2lZRWU3US1sNnVpcVdKNGJoTEd3WkRWRUxELWlKaVJzRHV2dEF4QmZaaGhUbGdpcUF1Tlp4YnJmZTJudkt5bG9NTFc3R3lkN1pWMHRQUGd1RHFtTURsX2syaG90NUZaRXp3Zw?oc=5",
-      "source": "Samayam Malayalam",
-      "category": "local",
-      "lang": "ml",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-25T06:21:54+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1634,15 +1706,28 @@
       "source_count": 1
     },
     {
-      "id": "f058daaf9aa5",
-      "title": "AJ McLean On Being A Girl Dad: 'None Of Us Would Be Here Without A Woman'",
-      "summary": "AJ McLean On Being A Girl Dad: 'None Of Us Would Be Here Without A Woman' 104.7 KISS FM Phoenix",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY2NNa3JuY0JQdzNaUXZnLTh0ZmJXWklkNlZ0SkRIdFRRRFRTM2w1MFlmUnlXNVNjakxNQXI4bVJrNmp5dk11WkZMN1RkLU1QWnF0RXI0TGpNcEFZR0hzcnZJYklxUndvSmozMGdYYzVULXNiRjd2TXFhM3pXY0I4ak9yaGFRbnpxS0VhdnNvb1ZkOTlOSWI4UTNaYURzZVpZXzZFTGdHSnVNbVVHaUp5MFllb2s5RGxWUHktMkluME5meHR6UWtKeW1VU2lTZloycFJiejFuSXg1a3NLRi16V3BjVmhKLTI3QllLajQ1NGpabTQ?oc=5",
-      "source": "104.7 KISS FM Phoenix",
+      "id": "8f63eef3846d",
+      "title": "AJ McLean Shares What Being A Girl Dad Really Means To Him",
+      "summary": "AJ McLean Shares What Being A Girl Dad Really Means To Him KOST 103.5",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObHh1d01LT3hQaV9Eb3UzbERldzRyMWw2WHNwVmtNTmRrVDdhUDAxQXhsYlJuUkZlcXIzeU5uMXRuVkxEZXpaQUZZMzE4Y19VT3hEYW9uYzFRWGRocXN4Zmp5OUJGekt4NUVheEg4MXphOGd3WGpEMUdsS0Q0WkJlaVJaVkx0ODZlY2sxNjNoYlhnb3UyeEdfX0NqYUdCbTJSRnVnaVloU1FyVXp2VlRMRHFtVXVVaUlUREE?oc=5",
+      "source": "KOST 103.5",
       "category": "kerala",
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T15:46:00+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "4896625d9b5d",
+      "title": "Keralam: Revenue officials survey AKG Study Centre land - The New Indian Express",
+      "summary": "Keralam: Revenue officials survey AKG Study Centre land The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnFyN1g5YnE4OFhBa2lJTU9kY0ZsN3pSWFpOM1l4WkluQzBpR0d6VFV6U3YzYlZGS1J4WjhKN2JvbVU0MUsxYnNSVHpOUHVxamVVUmNZRmplOUg1MGpkZWhDTjhWa3NON2ZLamxjU19jTU9rZWRpN0g4NVZwNzdwVEN1OS1vaTd2WnBuS0M1cjB2NzdqbjBiNGQtLURPMThwNUpCdHlwNmpxS0w0ZGNyVDgyd9IBwAFBVV95cUxORjYzNGdBSVhfTy1XSmFTRjVnVjZ6aTk2WktQOVRrTVhKWHhJN3g1SGVjUXB3YWVicWFDVG9qLTllOXluYjRaazZBMElTdFZlU1FOR2dtYTZ1czhOUXh0dGJyeXo1dHg4d1J0elp4TC1keGZFdWsyOFZLM1JhcHRhcGo3eHZPM0I1akRZVUFFUm56RzNvZDdxM3JPd0FvejJVUmdqY2Q1YjRVX19VR3d0RlQzejVqSnBYTzFMUUtUc3g?oc=5",
+      "source": "The New Indian Express",
+      "category": "kerala",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T03:15:04+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1656,19 +1741,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T02:26:02+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "d326ae6495e2",
-      "title": "In 2026 | Engaging conversations from interesting personalities in Kerala - The New Indian Express",
-      "summary": "In 2026 | Engaging conversations from interesting personalities in Kerala The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbzJMeEszY3F1YjRJazljUHZXQnBkV2NkbTV5MEhfQXZzeTBlTzJTLTlBSjJyek1DSnUtaHpBUGpYbWxuTy1pZ1FtMlBSQ0lGS05NM1U4UnRhYjJEU25heDVvSTVVQnczUXpJcHUwcXVUa2tiVGxzUDlfOUhuRndXNDNVeml2Q0Z3czFrS1RnZGxNMjc0a0x6MzBrdEg5djhkUW80cGZNZHdjNXo2Z1Y5S0JyLTNYc0NmTnpMWXN0WW5rajNaeklNV3Nn0gHXAUFVX3lxTFB3TFRCMjhoMkpUbkRib2pMd0JCLW5fcFdEVlo4QzZJaWp0dXZudDRjaTlfcTZoYy1xYXlwYTlkamttNFgzVWxKRTlRR2ZKd21sR3VrejN3d2JPTWV2YWE3YnIydnViNWpYZjNibkRkaDNQeS11eDVUMFR2Wl9qSzhxcXJSdHpUNktPeU82UmwyUFpfQURUVGpMWUQ1NnJSb0Jfb084RUlqUnR3dE95UjVlWkVHTGEydEpSdlRSNFAzNXFqMFVBUi1qd2FwNllWR0txcHNpc2VB?oc=5",
-      "source": "The New Indian Express",
-      "category": "kerala",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T01:44:02+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1712,28 +1784,80 @@
       "source_count": 1
     },
     {
-      "id": "59c8074b10fc",
-      "title": "Families of Indians trapped in Russian military service protest at Ramlila Maidan, seek safe return of loved ones",
-      "summary": "Relatives from different parts of the country have gathered for a three-day demonstration from January 1 to 3, demanding the Centre’s intervention to trace missing Indians, secure the release of those recruited into the Russian armed forces and bring them home safely",
+      "id": "1ad595c06c86",
+      "title": "T.N. govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
+      "summary": "This is to be done in the first phase of the scheme, for which the government has given administrative sanction for ₹555 crore",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:27:58+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "d430975407b5",
+      "title": "Suicide by woman in Belagavi triggers demand for action against private finance companies that ‘harass farmers for loan repayment’",
+      "summary": "Shobha Hiremath (52), a resident of Kokatanur village in Belagavi district, was found dead in her home on December 31",
+      "link": "https://www.thehindu.com/news/national/karnataka/suicide-by-woman-in-belagavi-triggers-demand-for-action-against-private-finance-companies-that-harass-farmers-for-loan-repayment/article71876672.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:27:30+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "818b105c3916",
+      "title": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
+      "summary": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, that those deployed in combat zones be immediately withdrawn, and that families be provided regular and transparent information about their whereabouts",
       "link": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece",
       "source": "The Hindu (National)",
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:08:00+05:30",
+      "published_at": "2027-01-01T06:25:32+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
     {
-      "id": "414b86bfa69d",
-      "title": "15-day notice mandatory before removal of immovable encroachments in Tamil Nadu",
-      "summary": "A circular also specifies the penalties for encroachment on public streets, waterbodies and municipal lands. Offenders may face imprisonment of up to three years and a fine of up to ₹50,000. Higher penalties may be imposed in cases of repeat offences.",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/15-day-notice-mandatory-before-removal-of-immovable-encroachments-in-tamil-nadu/article71878820.ece",
+      "id": "03f940c1e4b9",
+      "title": "Bank holiday today: Are banks open or closed on January 1?",
+      "summary": "Bank branches will remain closed in eight states on January 1, 2027. Read further to check the list.",
+      "link": "https://www.thehindu.com/news/national/are-banks-open-or-closed-today-across-india-sbi-icici-hdfc-axis-pnb-rbi-holiday-list-january-1-2027/article71878911.ece",
       "source": "The Hindu (National)",
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:06:19+05:30",
+      "published_at": "2027-01-01T06:25:00+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "feeb82f26818",
+      "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming.",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:20:52+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "685678250004",
+      "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming.",
+      "link": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
+      "source": "The Hindu (National)",
+      "category": "india",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:15:15+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1746,85 +1870,46 @@
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:04:24+05:30",
+      "published_at": "2027-01-01T06:15:03+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
     {
-      "id": "74893e8c84b4",
-      "title": "Cauvery Authority’s latest direction and the responses of Tamil Nadu and Karnataka |Explained",
-      "summary": "The Cauvery Water Management Authority should have stipulated the quantity, instead of letting the States concerned to make their own calculations; it should follow what it had been doing in the past, regardless of the acceptance of its approach by the constituent-States",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/cauvery-authoritys-latest-direction-and-the-responses-of-tamil-nadu-and-karnataka-explained/article71876759.ece",
+      "id": "7f69e944d12a",
+      "title": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
+      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming.",
+      "link": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece",
       "source": "The Hindu (National)",
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T06:03:08+05:30",
+      "published_at": "2027-01-01T06:14:06+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
     {
-      "id": "3c6430851ced",
-      "title": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
-      "summary": "The Chief Minister also sought the immediate deputation of an Inter-Ministerial Central Team to Tamil Nadu to assess the impact and severity of the drought",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece",
+      "id": "f00d69a78637",
+      "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
+      "summary": "The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures",
+      "link": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
       "source": "The Hindu (National)",
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:55:24+05:30",
+      "published_at": "2027-01-01T06:13:11+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
     {
-      "id": "15d18bbbfc6f",
-      "title": "Smothered by crushing traffic, Lucknow residents call for adaptive traffic signals and AI sensors",
-      "summary": "Lucknow is no longer a slow, nawabi city; it is a fast-growing capital with metro, expressways, IT hubs, and lakhs of new vehicles every year; the traffic system though, still runs on a 20-year-old model",
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/lucknow-is-no-longer-a-slow-nawabi-city-it-is-a-fast-growing-capital-with-metro-expressways-it-hubs-and-lakhs-of-new-vehicles-every-year-the-traffic-system-though-still-runs-on-a-20-year-old-model/article71873734.ece",
+      "id": "2d351389eec8",
+      "title": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+      "summary": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+      "link": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
       "source": "The Hindu (National)",
       "category": "india",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:55:05+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "6d72f8677bd6",
-      "title": "Sunetra Pawar, Prakash Ambedkar pay tributes at Koregaon Bhima war memorial",
-      "summary": "This year also marks the centenary of Dr B.R. Ambedkar’s historic visit to the Vijay Stambh on January 1, 1927",
-      "link": "https://www.thehindu.com/news/national/maharashtra/sunetra-pawar-prakash-ambedkar-pay-tributes-at-koregaon-bhima-war-memorial/article71879189.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:54:31+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "a96c177e0bba",
-      "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
-      "summary": "The Greater Chennai Police made elaborate security arrangements across the city to ensure peaceful celebrations. Police Commissioner A. Amalraj inspected the security arrangements at key locations",
-      "link": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:47:25+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "33e152764daf",
-      "title": "Delhi greets new year with chilly morning, low of 6.4 degrees Celsius; air quality 'poor'",
-      "summary": "Safdarjung, the city's base weather station, recorded a minimum temperature of 6.4°C, 0.5 notch below normal, as of 8.30 a.m.",
-      "link": "https://www.thehindu.com/news/cities/Delhi/delhi-greets-new-year-with-chilly-morning-low-of-64-degrees-celsius-air-quality-poor/article71879156.ece",
-      "source": "The Hindu (National)",
-      "category": "india",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T05:37:57+05:30",
+      "published_at": "2027-01-01T06:11:55+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1877,15 +1962,8 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T03:51:54+05:30",
-      "corroborated_by": [
-        {
-          "source": "The Hindu (National)",
-          "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
-          "link": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece",
-          "lang": "en"
-        }
-      ],
-      "source_count": 2
+      "corroborated_by": [],
+      "source_count": 1
     },
     {
       "id": "3e723d4e39c6",
@@ -1966,8 +2044,8 @@
       "source_count": 1
     },
     {
-      "id": "dab16e67cb1c",
-      "title": "Under scanner in Jaipur grooming case: NGO that may have helped American couple enter India",
+      "id": "d83da35b7d00",
+      "title": "No website, no bank account: NGO was a front for US couple who groomed children, cops say",
       "summary": "In 2018, James Brady McKneely was visiting Jaipur’s Albert Hall museum when he ran into a man from Rajasthan’s Behror, who jokingly called him “fat” — a remark James is learnt to have told investigators he found “funny”. The two eventually became friends, with James even attending the man’s wedding in 2022, investigators said. Now, while James (39) and his wife Shelby McKneely (32) are under arrest for allegedly…",
       "link": "https://indianexpress.com/article/india/jaipur-police-us-couple-arrest-child-abuse-case-ngo-probe-11028854/",
       "source": "Indian Express (India)",
@@ -2239,10 +2317,23 @@
       "source_count": 1
     },
     {
-      "id": "1c3e17cabcd8",
+      "id": "cf51f3c264ff",
+      "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+      "summary": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce Reuters Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners The Hindu Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says ThePrint Russia announces 48-hour truce with Ukraine, alleges deadly strike in Kursk Business Standard New Year Ceasefire Between Russia And Ukraine Begins NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+      "source": "Reuters",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T02:45:08+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "fe04a5415981",
       "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
-      "summary": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate NDTV Trump raises US auto tariffs on Canada in trade war escalation BBC Trump to hit Canadian cars with 35% tariff in escalation of trade war Financial Times Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war The Guardian Trump hits Canada with 35% auto tariffs. Americans are set to pay the price CNN",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaNIBrAFBVV95cUxQUXlDdmplZlR3M1U2SHNoekprd0lzMnlWOUdWNDk4dFZTeWgwWUJldDdBbzVKcDhrdmtjY0RubU5WUmlmOURwcHZoN0kzNG1Lemt5NnlSQmdIR0J1c1hFLUhyOGd5ZXhESmt2cjNwTkstM3dXbXo1bmhsSTUzV2p6SVQ0NG12SVV1cm1oNE4waXFadGp5WEhiUkdqMy1ISDdvYzZqYlBmMEJpZmFO?oc=5",
+      "summary": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate NDTV Trump raises US auto tariffs on Canada in trade war escalation BBC US raises tariff on Canadian autos, intensifying trade war Reuters Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war The Guardian Globe at a glance: From New Year celebrations to Trump’s tariff hike on Canada Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaA?oc=5",
       "source": "NDTV",
       "category": "world",
       "lang": "en",
@@ -2291,22 +2382,9 @@
       "source_count": 1
     },
     {
-      "id": "cf51f3c264ff",
-      "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
-      "summary": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce Reuters Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners The Hindu Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says ThePrint Russia announces 48-hour truce with Ukraine, alleges deadly strike in Kursk Business Standard New Year Ceasefire Between Russia And Ukraine Begins NDTV",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-      "source": "Reuters",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T00:31:08+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "c00dbe7b6aee",
       "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-      "summary": "World welcomes 2027 with fireworks, music and traditional ceremonies Al Jazeera 【NEW YEAR'S DAY】++ Relaxing Activities and Meaningful Family Moments to Enjoy on January 1 Steady Photos: World welcomes 2027 with fireworks, music and tradition Al Jazeera New Year’s celebrations around the world, in pictures CNN US, South America, UK and Europe welcome in 2027 as world celebrates New Year’s Eve – live The Guardian",
+      "summary": "World welcomes 2027 with fireworks, music and traditional ceremonies Al Jazeera World welcomes 2027 with fireworks and hopes for peace The Hindu Wars, Disasters, AI Fears: What All May Remain Old This New Year NDTV New Year's Eve celebrations ring in 2027 around the world. See the photos. CBS News Photos: World welcomes 2027 with fireworks, music and tradition Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
       "source": "Al Jazeera",
       "category": "world",
@@ -2417,7 +2495,7 @@
     {
       "id": "4a6bc3bda9d9",
       "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "summary": "Oil prices spike after reports Trump considering new strikes on Iran Al Jazeera Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC Iran ‘ready for war,’ Foreign Minister says, as US considers strikes Deccan Herald Iran says 'loaded, locked' against threat of renewed US attacks The Economic Times Trump Weighs New Round of Major Strikes Against Iran The New York Times",
+      "summary": "Oil prices spike after reports Trump considering new strikes on Iran Al Jazeera Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options Al Jazeera Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes CNBC Trump Tells Advisors He Wants To \"Topple Iran's Regime\": Report NDTV Trump Weighs New Round of Major Strikes Against Iran The New York Times",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
       "source": "Al Jazeera",
       "category": "world",
