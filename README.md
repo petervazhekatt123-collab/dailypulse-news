@@ -6,6 +6,7 @@ A zero-cost, API-key-free daily news & engineering briefing Progressive Web App 
 - **Bilingual (English + Malayalam):** Filter by `All`, `EN`, or `മലയാളം`.
 - **Tailored Categories:**
   - **EEE & Studies:** IEEE Spectrum, Hackaday, Electronics Weekly, arXiv (`eess.SY`), Power Electronics / EV / Smart Grid / Renewable Energy, KSEB & KTU updates.
+  - **Jobs & Current Affairs:** Indian Railways / RRB (JE, ALP, NTPC), Kerala PSC, SSC JE, GATE/PSU (ISRO, DRDO, BHEL), and exam-focused Current Affairs (English + Malayalam).
   - **Local:** **Nilambur** and **Kottayam** (English + Malayalam).
   - **Kerala:** State news & KTU / Kerala engineering updates.
   - **India:** National news + official PIB releases.

@@ -50,6 +50,41 @@
       ]
     },
     {
+      "id": "jobs_ca",
+      "label": "Jobs & Current Affairs",
+      "icon": "briefcase",
+      "feeds": [
+        {
+          "name": "Google News (Indian Railways & RRB)",
+          "url": "https://news.google.com/rss/search?q=(%22Indian+Railways%22+recruitment+OR+%22RRB+JE%22+OR+%22RRB+NTPC%22+OR+%22RRB+ALP%22+OR+%22Railway+recruitment%22)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (EEE, PSU & Kerala PSC)",
+          "url": "https://news.google.com/rss/search?q=(%22Kerala+PSC%22+OR+%22SSC+JE%22+OR+GATE+PSU+OR+ISRO+recruitment+OR+DRDO+recruitment+OR+BHEL+recruitment)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (Current Affairs & Exams)",
+          "url": "https://news.google.com/rss/search?q=(%22current+affairs%22+India+OR+%22UPSC+current+affairs%22+OR+%22SSC+current+affairs%22)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+          "lang": "en",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        },
+        {
+          "name": "Google News (തൊഴിൽ & പിഎസ്‌സി - ML)",
+          "url": "https://news.google.com/rss/search?q=(%E0%B4%B1%E0%B5%86%E0%B4%AF%E0%B4%BF%E0%B5%BD%E0%B4%B5%E0%B5%87+OR+%22Kerala+PSC%22+OR+%E0%B4%AA%E0%B4%BF%E0%B4%8E%E0%B4%B8%E0%B5%8D%E2%80%8C%E0%B4%B8%E0%B4%BF+OR+%E0%B4%A4%E0%B5%8A%E0%B4%B4%E0%B4%BF%E0%B5%BD)+when:7d&hl=ml&gl=IN&ceid=IN:ml",
+          "lang": "ml",
+          "trust_tier": "mainstream",
+          "max_items": 8
+        }
+      ]
+    },
+    {
       "id": "local",
       "label": "Local (Nilambur & Kottayam)",
       "icon": "map-pin",
