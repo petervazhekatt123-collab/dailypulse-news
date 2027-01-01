@@ -333,6 +333,7 @@ body::before {
   display: flex;
   gap: 0.5rem;
   align-items: flex-start;
+  min-width: 0;
   font-size: 0.84rem;
   line-height: 1.45;
   padding: 0.35rem 0.45rem;
@@ -350,6 +351,10 @@ body::before {
   font-size: 0.78rem;
   flex-shrink: 0;
   margin-top: 0.1rem;
+}
+
+.qn-body {
+  min-width: 0;
 }
 
 .qn-body strong {

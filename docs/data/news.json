@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:17:12.169406+05:30",
+  "generated_at": "2027-01-01T13:25:30.773188+05:30",
   "total_articles": 190,
   "categories": [
     {
@@ -18,7 +18,7 @@
       "id": "local",
       "label": "Local (Nilambur & Kottayam)",
       "icon": "map-pin",
-      "count": 22
+      "count": 21
     },
     {
       "id": "kerala",
@@ -36,7 +36,7 @@
       "id": "world",
       "label": "World",
       "icon": "globe",
-      "count": 22
+      "count": 23
     },
     {
       "id": "factcheck",
@@ -46,6 +46,19 @@
     }
   ],
   "articles": [
+    {
+      "id": "f281fec6b6f2",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (World)",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T07:50:49+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
     {
       "id": "e4eca2eff683",
       "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -270,7 +283,7 @@
     {
       "id": "f098db557006",
       "title": "വി.ഡി. സതീശനും സർക്കാരിനുമെതിരെ രൂക്ഷവിമർശനവുമായി സിപിഎം നേതാവ് ഇ.പി ജയരാജൻ; 'ശ്രീനാരായണ ഗുരുവിനെ ആർ.എസ്.എസിന്റെ സന്ദേശവാഹകനാക്കി മാറ്റി'",
-      "summary": "സതീശനെതിരെയും ശബരിമല വിഷയത്തിൽ ദേവസ്വം മന്ത്രിക്കെതിരെയും രൂക്ഷവിമർശനവുമായി ഇ.പി. കണ്ണൂരിലെ പാർട്ടി ഓഫീസ് നിർമ്മാണം പൂർണ്ണമായും നിയമപ്രകാരമാണെന്നും ഉയർന്ന ആരോപണങ്ങൾ രാഷ്ട്രീയ പ്രേരിതമാണെന്നും അദ്ദേഹം വ്യക്തമാക്കി.</p>",
+      "summary": "സതീശനെതിരെയും ശബരിമല വിഷയത്തിൽ ദേവസ്വം മന്ത്രിക്കെതിരെയും രൂക്ഷവിമർശനവുമായി ഇ.പി. കണ്ണൂരിലെ പാർട്ടി ഓഫീസ് നിർമ്മാണം പൂർണ്ണമായും നിയമപ്രകാരമാണെന്നും ഉയർന്ന ആരോപണങ്ങൾ രാഷ്ട്രീയ പ്രേരിതമാണെന്നും അദ്ദേഹം വ്യക്തമാക്കി.",
       "link": "https://www.asianetnews.com/kerala-news/ep-jayarajan-against-vd-satheesan-and-kerala-udf-govt-articleshow-gkpetn4",
       "source": "Asianet News (Kerala - ML)",
       "category": "kerala",
@@ -361,7 +374,7 @@
     {
       "id": "bbd1d57a2b76",
       "title": "കോൺ​ഗ്രസിലെ പോര്; സതീശന് തിരിച്ചടി, ഹൈക്കമാൻ്റ് ഏകോപനസമിതിയിൽ മാറ്റമുണ്ടാകില്ലെന്ന് സൂചന",
-      "summary": "<p>സർക്കാർ പാർട്ടി ഏകോപന സമിതി രൂപീകരണത്തിൽ അതൃപ്തി അറിയിച്ചെങ്കിലും മാറ്റമില്ലെന്ന കർശന നിലപാടിലാണ് എഐസിസി. ഈ മാസം 15-നകം സമിതി യോഗം ചേരണമെന്ന് കെ.സി. വേണുഗോപാൽ നിർദ്ദേശം നൽകി.</p>",
+      "summary": "സർക്കാർ പാർട്ടി ഏകോപന സമിതി രൂപീകരണത്തിൽ അതൃപ്തി അറിയിച്ചെങ്കിലും മാറ്റമില്ലെന്ന കർശന നിലപാടിലാണ് എഐസിസി. ഈ മാസം 15-നകം സമിതി യോഗം ചേരണമെന്ന് കെ.സി. വേണുഗോപാൽ നിർദ്ദേശം നൽകി.",
       "link": "https://www.asianetnews.com/kerala-news/government-party-coordination-committee-chief-minister-expressed-objection-no-change-articleshow-mh6wwg3",
       "source": "Asianet News (Kerala - ML)",
       "category": "kerala",
@@ -491,7 +504,7 @@
     {
       "id": "06d499730b76",
       "title": "വിനോദിനിക്ക് സഹായം നിലയ്ക്കില്ല; ഇടപെട്ട് മന്ത്രി ബിന്ദു കൃഷ്ണ; നാലായിരം രൂപ പഠനസഹായം കിട്ടും",
-      "summary": "<p>ചികിത്സാപിഴവിനെ തുടർന്ന് കൈ മുറിച്ചുമാറ്റേണ്ടി വന്ന വിനോദിനിക്ക് ആറ് മാസമായി സഹായം കിട്ടുന്നില്ല. മന്ത്രിയുടെ ഓഫീസുമായി ബന്ധപ്പെട്ടിട്ടും നടപടി ഉണ്ടായില്ലെന്ന് കുടുംബം. വാർത്ത പുറത്ത് വന്നതിന് പിന്നാലെയാണ് മന്ത്രി ബിന്ദു കൃഷ്ണ ഇടപെട്ടത്</p>",
+      "summary": "ചികിത്സാപിഴവിനെ തുടർന്ന് കൈ മുറിച്ചുമാറ്റേണ്ടി വന്ന വിനോദിനിക്ക് ആറ് മാസമായി സഹായം കിട്ടുന്നില്ല. മന്ത്രിയുടെ ഓഫീസുമായി ബന്ധപ്പെട്ടിട്ടും നടപടി ഉണ്ടായില്ലെന്ന് കുടുംബം. വാർത്ത പുറത്ത് വന്നതിന് പിന്നാലെയാണ് മന്ത്രി ബിന്ദു കൃഷ്ണ ഇടപെട്ടത്",
       "link": "https://www.asianetnews.com/kerala-news/support-for-vinodini-will-not-cease-minister-bindu-krishna-intervenes-will-receive-an-educational-grant-of-4000-rupees-articleshow-f6vt5vs",
       "source": "Asianet News (Kerala - ML)",
       "category": "kerala",
@@ -504,7 +517,7 @@
     {
       "id": "27d14cefecd9",
       "title": "സുപ്രധാന ആവശ്യവുമായി എൻഎസ്എസ്; ആശങ്ക രേഖപ്പെടുത്തി പ്രമേയം; 'സംസ്ഥാനത്ത് പുതിയ മദ്യശാലകൾ അനുവദിക്കുന്നതിലും പ്രവർത്തിക്കുന്നതിലും നിയന്ത്രണം വേണം'",
-      "summary": "<p>സംസ്ഥാനത്ത് മദ്യശാലകൾക്ക് സർക്കാർ കർശന നിയന്ത്രണം ഏർപ്പെടുത്തണമെന്ന് എൻഎസ്എസ്. അഖില കേരള നായർ പ്രതിനിധി സമ്മേളനത്തിൽ പ്രമേയം പാസാക്കി. ലഹരി വസ്തുക്കൾ കുട്ടികൾക്ക് പോലും എളുപ്പത്തിൽ ലഭിക്കുന്ന സാഹചര്യം ഒഴിവാക്കാൻ സർക്കാർ നടപടി സ്വീകരിക്കണമെന്ന് പ്രമേയം ആവശ്യപ്പെട്ടു</p>",
+      "summary": "സംസ്ഥാനത്ത് മദ്യശാലകൾക്ക് സർക്കാർ കർശന നിയന്ത്രണം ഏർപ്പെടുത്തണമെന്ന് എൻഎസ്എസ്. അഖില കേരള നായർ പ്രതിനിധി സമ്മേളനത്തിൽ പ്രമേയം പാസാക്കി. ലഹരി വസ്തുക്കൾ കുട്ടികൾക്ക് പോലും എളുപ്പത്തിൽ ലഭിക്കുന്ന സാഹചര്യം ഒഴിവാക്കാൻ സർക്കാർ നടപടി സ്വീകരിക്കണമെന്ന് പ്രമേയം ആവശ്യപ്പെട്ടു",
       "link": "https://www.asianetnews.com/kerala-news/nss-demands-govt-control-over-new-liquor-shops-and-bar-in-kerala-articleshow-g0z7e13",
       "source": "Asianet News (Kerala - ML)",
       "category": "kerala",
@@ -563,6 +576,19 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T06:17:53+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "1ad2a95e14c4",
+      "title": "Voluntary Carbon Markets",
+      "summary": "Voluntary carbon markets allow companies, institutions and individuals to buy carbon credits to support climate action beyond their legal obligations. A credit generally represents one metric tonne of carbon dioxide equivalent (CO₂e) reduced or removed through an activity assessed under a crediting programme. Whether a purchase produces an additional climate benefit depends…",
+      "link": "https://www.gktoday.in/voluntary-carbon-markets/",
+      "source": "GK Today",
+      "category": "jobs_ca",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T06:16:04+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -686,7 +712,7 @@
     {
       "id": "003415551b95",
       "title": "ബീഹാറിൽ മലയാളി വൈദികനെ കാണാതായ സംഭവം; സ്ഥലത്ത് രക്തക്കറ, സിസിടിവി ദൃശ്യങ്ങൾ പരിശോധിച്ച് പൊലീസ്",
-      "summary": "<p>ബീഹാറിൽ മലയാളി വൈദികനെ കാണാതായ സംഭവത്തിൽ പൊലീസ് അന്വേഷണം തുടരുന്നു. അന്വേഷണത്തിൻ്റെ ഭാ​ഗമായി പൊലീസ് സിസിടിവി ദൃശ്യങ്ങൾ ശേഖരിച്ചു. സ്ഥലത്ത് രക്തക്കറ കണ്ടെത്തിയിരുന്നു</p>",
+      "summary": "ബീഹാറിൽ മലയാളി വൈദികനെ കാണാതായ സംഭവത്തിൽ പൊലീസ് അന്വേഷണം തുടരുന്നു. അന്വേഷണത്തിൻ്റെ ഭാ​ഗമായി പൊലീസ് സിസിടിവി ദൃശ്യങ്ങൾ ശേഖരിച്ചു. സ്ഥലത്ത് രക്തക്കറ കണ്ടെത്തിയിരുന്നു",
       "link": "https://www.asianetnews.com/kerala-news/malayali-priest-missing-in-bihar-bloodstains-found-police-examining-cctv-footage-articleshow-8h0labg",
       "source": "Asianet News (Kerala - ML)",
       "category": "kerala",
@@ -736,6 +762,26 @@
       "source_count": 1
     },
     {
+      "id": "35dee4208a1c",
+      "title": "Two men killed after car plunges into canal in Kottayam",
+      "summary": "Kottayam (Keralam) | Two men were killed after the car in which they were travelling after New Year celebrations plunged into a canal here in the early hours of",
+      "link": "https://english.metrovaartha.com/news/kerala/two-men-killed-after-car-plunges-into-canal-in-kottayam",
+      "source": "Metro Vaartha",
+      "category": "local",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2027-01-01T05:30:34+05:30",
+      "corroborated_by": [
+        {
+          "source": "Mathrubhumi English",
+          "title": "New Year’s Day tragedy: Two killed as car plunges into canal in Kottayam",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkUyajlBblkyaHZBbVNFRjFhTFZIdkpjN21CZFVuVXRqcXYwaVBzWVpkeDdKNHNZbDBoY3RfejVjWmZHZ0VzTjloWXRfT0JINTRTODdtZGZEODlLelNRR1FHX0JYZmpZc0hIODBRRWpLQUFhVUZLMkhTTWxTTXpyWk01SVJIYjFJXzFrdW5DTmwzTjhHWFRTaUF2Y1JFNzJZd1VKY3RMNHNHZU8zUDNLMUxMVDNRRDBjRE15bWM2cnDSAcYBQVVfeXFMTVdXaDhjOTU4alNmZURTYS1IMXJLOGN6cmt3WXVVa1VOeXdJMUhRWUhKS2tFNTByUHpJTHVkNEJqQzllbVFPemk0Wm5jeUVsZDJoQ0lROE9wZ0g3bmNSU3d2YllQczc1UW9iUWJoblBwM3FoaXltQzA1QW1qakkxbHYzSGF6ZDJvakZaRWJQeGl0aDFqRy1wRmFkNHRBSlBkX0pMYTRrbXpZdkpiSnotNkVldXFRMVJXcDJ0bzRvbHUxUG56NFdR?oc=5",
+          "lang": "en"
+        }
+      ],
+      "source_count": 2
+    },
+    {
       "id": "9fabc0b5bd6f",
       "title": "Modi’s first term saw lowest average growth since 1999, new government data show",
       "summary": "New back-series data shows the Modi government’s second term saw the second-slowest growth despite the COVID-19 impact being smaller and the recovery being better than earlier estimated",
@@ -751,7 +797,7 @@
     {
       "id": "d4d45af808cf",
       "title": "യാത്രക്കാർക്ക് പുതുവത്സര സമ്മാനവുമായി റെയിൽവേ; രാജ്യറാണിയിലും കോയമ്പത്തൂർ എക്സ്പ്രസിലും എൽഎച്ച്ബി കോച്ചുകൾ",
-      "summary": "<p>രാജ്യറാണി എക്സ്പ്രസും(16349/16350) നാ​ഗർകോവിൽ-കോയമ്പത്തൂർ എക്സ്പ്രസും(16321/16322) അത്യാധുനിക എൽഎച്ച്ബി(ലിങ്ക് ഹോഫ്മാൻ ബുഷ്) കോച്ചുകളുമായി സർവീസ് ആരംഭിച്ചു. ഡിസംബർ 31-നായിരുന്നു തിരുവനന്തപുരം നോർത്ത്-നിലമ്പൂർ റോഡ് രാജ്യറാണി എക്സ്പ്രസിന്റെ ആദ്യ എൽഎച്ച്ബി യാത്ര.</p>",
+      "summary": "രാജ്യറാണി എക്സ്പ്രസും(16349/16350) നാ​ഗർകോവിൽ-കോയമ്പത്തൂർ എക്സ്പ്രസും(16321/16322) അത്യാധുനിക എൽഎച്ച്ബി(ലിങ്ക് ഹോഫ്മാൻ ബുഷ്) കോച്ചുകളുമായി സർവീസ് ആരംഭിച്ചു. ഡിസംബർ 31-നായിരുന്നു തിരുവനന്തപുരം നോർത്ത്-നിലമ്പൂർ റോഡ് രാജ്യറാണി എക്സ്പ്രസിന്റെ ആദ്യ എൽഎച്ച്ബി യാത്ര.",
       "link": "https://www.asianetnews.com/kerala-news/rajya-rani-express-coimbatore-lhb-run-new-year-gift-for-passengers-articleshow-y3gmwce",
       "source": "Asianet News (Kerala - ML)",
       "category": "kerala",
@@ -764,7 +810,7 @@
     {
       "id": "f8e6adf2cb1d",
       "title": "കരിപ്പൂരിൽ 9 ഇതര സംസ്ഥാന തൊഴിലാളികൾക്ക് മന്തുരോഗം സ്ഥിരീകരിച്ചു; പ്രതിരോധ പ്രവർത്തനം ഊർജ്ജിതമാക്കി ആരോഗ്യവകുപ്പ്",
-      "summary": "<p>കരിപ്പൂർ വിമാനത്താവളത്തിലെ റൺവേ സുരക്ഷാ മേഖലയായ റെസ (RESA) വിപുലീകരണ ജോലികൾക്കെത്തിയ 9 ഇതര സംസ്ഥാന തൊഴിലാളികൾക്ക് മന്തുരോഗം സ്ഥിരീകരിച്ചു.</p>",
+      "summary": "കരിപ്പൂർ വിമാനത്താവളത്തിലെ റൺവേ സുരക്ഷാ മേഖലയായ റെസ (RESA) വിപുലീകരണ ജോലികൾക്കെത്തിയ 9 ഇതര സംസ്ഥാന തൊഴിലാളികൾക്ക് മന്തുരോഗം സ്ഥിരീകരിച്ചു.",
       "link": "https://www.asianetnews.com/kerala-news/nine-migrant-workers-test-positive-for-filariasis-in-karipur-articleshow-v6tvaxy",
       "source": "Asianet News (Kerala - ML)",
       "category": "kerala",
@@ -777,26 +823,13 @@
     {
       "id": "ef2c5298bf2d",
       "title": "China vows countermeasures over US law banning Chinese cars",
-      "summary": "China vows countermeasures over US law banning Chinese cars Reuters Trump signs legislation to ban Chinese cars from US market BBC China vows countermeasures over U.S. law banning Chinese cars The Hindu China voices opposition to US vehicle security act, vows response CGTN The U.S. Here Are Five Things to Know.",
+      "summary": "China vows countermeasures over US law banning Chinese cars Reuters Why has the US banned Chinese cars? BBC China vows countermeasures over U.S. law banning Chinese cars The Hindu Trump signs law banning Chinese cars from US for 15 years CNN China voices opposition to US vehicle security act, vows response CGTN",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
       "source": "Reuters",
       "category": "world",
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T05:07:29+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "12208ddb8e6b",
-      "title": "New Year’s Day tragedy: Two killed as car plunges into canal in Kottayam",
-      "summary": "Two men died in Kottayam after their car plunged into a canal on the Komakki-Cherumthadam road early on New Year's Day. Monippally (Kottayam): Two men died after a car plunged into a canal along the Kallidukki-Cherumthadam route. The deceased have been identified as Martin Thomas (37) of Mundiyanippuram house in Kuryanad, and Sojan Thomas (38) of Kannanthanam House in…",
-      "link": "https://english.mathrubhumi.com/news/kerala/new-years-day-tragedy-two-killed-as-car-plunges-into-canal-in-kottayam-lcht1wdw",
-      "source": "Mathrubhumi English",
-      "category": "local",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T04:56:44+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -931,15 +964,15 @@
       "source_count": 1
     },
     {
-      "id": "533d8e3f6233",
-      "title": "One Killed, Another Critical in Lake Town Road Accident on First Day of New Year",
-      "summary": "Kolkata, 01 January (H.S.): One person was killed and another occupant of the vehicle was injured in a road accident in Kolkata''s Lake Town area on Friday morning, the first day of the New Year. The accident occurred around 6 am on VIP Road in fro",
-      "link": "https://english.hindusthansamachar.in/Encyc/2027/1/1/One-Killed-Another-Critical-i.php",
-      "source": "Hindusthan Samachar English",
-      "category": "studies_eee",
+      "id": "c9ff79ecb488",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (World)",
+      "category": "world",
       "lang": "en",
       "trust_tier": "mainstream",
-      "published_at": "2027-01-01T04:11:32+05:30",
+      "published_at": "2027-01-01T04:10:27+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -953,19 +986,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T04:06:32+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "44c6577a1dda",
-      "title": "India’s Extended Neighbourhood",
-      "summary": "India’s extended neighbourhood is a foreign policy expression for regions beyond its immediate neighbours that have close economic, strategic and historical links with India. It commonly includes Southeast Asia, Central Asia, West Asia and the wider Indian Ocean region. Its geographical scope varies with the issue under discussion, from access to energy supplies to the…",
-      "link": "https://www.gktoday.in/indias-extended-neighbourhood/",
-      "source": "GK Today",
-      "category": "jobs_ca",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T04:02:27+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1037,22 +1057,15 @@
     {
       "id": "1c3e17cabcd8",
       "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
-      "summary": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate NDTV Trump raises US auto tariffs on Canada in trade war escalation BBC Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war The Guardian Trump to hit Canadian cars with 35% tariff in escalation of trade war Financial Times Trump to Raise Tariffs on Canadian Cars…",
+      "summary": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate NDTV Trump raises US auto tariffs on Canada in trade war escalation BBC Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war The Guardian US raises tariff on Canadian autos, intensifying trade war Reuters Globe at a glance: From New Year celebrations to Trump’s tariff hike…",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaNIBrAFBVV95cUxQUXlDdmplZlR3M1U2SHNoekprd0lzMnlWOUdWNDk4dFZTeWgwWUJldDdBbzVKcDhrdmtjY0RubU5WUmlmOURwcHZoN0kzNG1Lemt5NnlSQmdIR0J1c1hFLUhyOGd5ZXhESmt2cjNwTkstM3dXbXo1bmhsSTUzV2p6SVQ0NG12SVV1cm1oNE4waXFadGp5WEhiUkdqMy1ISDdvYzZqYlBmMEJpZmFO?oc=5",
       "source": "NDTV",
       "category": "world",
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T02:17:00+05:30",
-      "corroborated_by": [
-        {
-          "source": "BBC News (World)",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "lang": "en"
-        }
-      ],
-      "source_count": 2
+      "corroborated_by": [],
+      "source_count": 1
     },
     {
       "id": "5bf7f5737253",
@@ -1103,19 +1116,6 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2027-01-01T01:46:45+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
-      "id": "a8c8015be283",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News (World)",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2027-01-01T01:43:18+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1224,19 +1224,6 @@
       "source_count": 1
     },
     {
-      "id": "8478faa6fd57",
-      "title": "World welcomes 2027 with fireworks, music and riots",
-      "summary": "World welcomes 2027 with fireworks, music and riots Al Jazeera World welcomes 2027 with fireworks and hopes for peace The Hindu 【WISHES 2027】++ Heartfelt Messages to Share With Family, Friends and Colleagues Steady Wars, Disasters, AI Fears: What All May Remain Old This New Year NDTV Around the world in fireworks: Hello, 2027!",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
-      "source": "Al Jazeera",
-      "category": "world",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T23:59:53+05:30",
-      "corroborated_by": [],
-      "source_count": 1
-    },
-    {
       "id": "b546fbb6502a",
       "title": "Delimitation Commission set up: rules and safeguards against gerrymandering",
       "summary": "The December 31 issue reports that the Centre set up a Delimitation Commission on 30 December 2026 for a two-year term to redraw Lok Sabha and Assembly constituencies. Retired Supreme Court judge Justice Satish Chandra Sharma chairs it. Chief Election Commissioner Gyanesh Kumar and the State Election Commissioners concerned are ex officio members.",
@@ -1265,7 +1252,7 @@
     {
       "id": "5a2f04e5ca9b",
       "title": "ഗ്രാമത്തെ തകർത്തെറിഞ്ഞ് ഹിമപാതം: ജമ്മു കശ്മീരിലും ലഡാക്കിലും 24 മണിക്കൂർ റെഡ് അലർട്ട്; ഹിമാചലിലും ഉത്തരാഖണ്ഡിലും ജാഗ്രത",
-      "summary": "<p>ജമ്മു കശ്മീരിലെയും ലഡാക്കിലെയും വിവിധ ജില്ലകളിൽ അതീവ അപകടകരമായ ഹിമപാത മുന്നറിയിപ്പ് പുറപ്പെടുവിച്ചു. ജമ്മു കശ്മീരിലെ ബന്ദിപ്പോറയിലുള്ള ഗുറെസ് താഴ്വരയിലുണ്ടായ വൻ ഹിമപാതത്തിന് പിന്നാലെയാണ് അധികൃതരുടെ മുന്നറിയിപ്പ്.</p>",
+      "summary": "ജമ്മു കശ്മീരിലെയും ലഡാക്കിലെയും വിവിധ ജില്ലകളിൽ അതീവ അപകടകരമായ ഹിമപാത മുന്നറിയിപ്പ് പുറപ്പെടുവിച്ചു. ജമ്മു കശ്മീരിലെ ബന്ദിപ്പോറയിലുള്ള ഗുറെസ് താഴ്വരയിലുണ്ടായ വൻ ഹിമപാതത്തിന് പിന്നാലെയാണ് അധികൃതരുടെ മുന്നറിയിപ്പ്.",
       "link": "https://www.asianetnews.com/india-news/red-alert-issued-in-several-districts-of-jammu-and-kashmir-and-ladakh-over-avalanche-risk-articleshow-6a7ugws",
       "source": "Asianet News (India - ML)",
       "category": "india",
@@ -1380,10 +1367,10 @@
       "source_count": 1
     },
     {
-      "id": "c1da1b7a6e07",
+      "id": "13097a7ec8b6",
       "title": "Silver Rate Today in Kottayam (31 Dec 2026)",
-      "summary": "Today’s silver price in Kottayam is ₹1,60,400/kg or ₹1,604/10g. Retail rates can vary with purity, market movements, demand, GST, and dealer charges. The following checks can help buyers make a more informed purchase decision: Global bullion market trends and fluctuations in the Indian rupee against the US dollar primarily influence silver prices.",
-      "link": "https://www.kotakneo.com/silver-rates/silver-rate-today-in-kottayam/",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GaV9EYzV6emk4UGZfVG16M1oyMHdhTWJwTGhhYkxhQTNDSGJmYTZ3dVp1VFpZU3pqQldoVV9HbU40RVM4dFd5Y1o0QXlyNGU0SVJ2dUl5eUhkTllsMGpKaXV1d3hENGRDWWNQSnhIWE9ucm9zNFJN?oc=5",
       "source": "Kotak Neo",
       "category": "local",
       "lang": "en",
@@ -1424,19 +1411,6 @@
         }
       ],
       "source_count": 2
-    },
-    {
-      "id": "f8f0725807bb",
-      "title": "BASF Styrenics raises capacity at Dahej plant",
-      "summary": "BASF Styrenics raises capacity at Dahej plant. Infrastructure and project updates from India.",
-      "link": "https://www.projectstoday.ai/our-news/basf-styrenics-raises-capacity-at-dahej-plant",
-      "source": "Projects Today",
-      "category": "local",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-31T17:28:04+05:30",
-      "corroborated_by": [],
-      "source_count": 1
     },
     {
       "id": "de034c7afa8f",
@@ -1571,7 +1545,7 @@
     {
       "id": "4c303267cc6b",
       "title": "ജമ്മു കശ്മീരിലെ ഗുരേസ് മേഖലയിൽ വൻ ഹിമപാതം; സൈനിക താവളം അടക്കം മഞ്ഞിനടിയിൽ, 28 പേരുടെ മൃതദേഹം കണ്ടെത്തി, രക്ഷാപ്രവർത്തനം തുടരുന്നു",
-      "summary": "<p>ജമ്മു കശ്മീരിലെ ഗുരേസ് മേഖലയിലുണ്ടായ വൻ ഹിമപാതത്തിൽ സൈനിക താവളം മഞ്ഞിനടിയിലായി. 28 പേരുടെ മൃതദേഹം കണ്ടെത്തി. നിരവധി പേർ കുടുങ്ങിക്കിടക്കുന്നതായാണ് വിവരം.</p>",
+      "summary": "ജമ്മു കശ്മീരിലെ ഗുരേസ് മേഖലയിലുണ്ടായ വൻ ഹിമപാതത്തിൽ സൈനിക താവളം മഞ്ഞിനടിയിലായി. 28 പേരുടെ മൃതദേഹം കണ്ടെത്തി. നിരവധി പേർ കുടുങ്ങിക്കിടക്കുന്നതായാണ് വിവരം.",
       "link": "https://www.asianetnews.com/india-news/jammu-kashmir-massive-avalanche-in-gurez-sector-of-jammu-and-kashmir-army-post-buried-under-snow-28-bodies-recovered-articleshow-2ivn3ii",
       "source": "Asianet News (India - ML)",
       "category": "india",
@@ -1617,6 +1591,19 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-31T13:34:31+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "04422bd8cf4b",
+      "title": "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
+      "summary": "Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit The Times of India Statement on developments in Cuba Ministry of External Affairs Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help BBC US intelligence has not found that Cuba is developing missiles cited by Trump, sources say Reuters Cuban…",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlQ1U19rR1dDMXlXNTgyQktoQWVBS3dJdndNVFQyM0RjNVdlLVlxZkw3R2VnZ1pFZk1QaTg2M0pvRzl1TmZ5cHBmQjU0YW9jXy0xelpQaXRBcTNpR056azZQNWRYQmtDSFNtcjlYZVZvZUJ0R3FtaG1CaG1QT3oyaFk4eThwZ2lRbHl4ZjdsNmlwMFhkOVRYNWl1YTVFZ0RGMGlCMWw1MXpqZHV6Nm1pdE16SmxSX1Zpam1CLTdyeUVFTTlTaHFnSFRvemJPVVRBTXpfRHhyQXpyTkR3VEQ0MFRhXzgyb25qb1UwS0hqRGRacmVQUDhV0gH8AUFVX3lxTFBiN0lJeVd6MElYRkdsa2h3NGlidHFSaElTVlVjLU1XSzZKdjFWT2hvby1tTDNCbWtkVGx6QUtwQW50TG1UNXFIN3hoS3I4QTY4VDZZX1hGaUJGek52YVRGZHVvRG9sYTJmOW9GVUJYaWV6WWFNTldMMlE0QncyMjdrbEt5S1lwcDc5cTg4Q0NrUFZsMjgtdTVVOUxkd2Zad3M4NEdJRFc0V2xGcUxVRW4xX2s4UHRJNzlWS3JpVTRidUJ3ay1MYVdybm10a2RPTk92SVVvaG55M296VVJ0bDlfM3ZSakxiUjJVTWdtcU5nLXVtQkNUWnl4RVhwbg?oc=5",
+      "source": "The Times of India",
+      "category": "world",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-31T13:30:00+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -1701,7 +1688,7 @@
     {
       "id": "50ad6961f724",
       "title": "UPSC CURRENT AFFAIRS – 31 DECEMBER 2026",
-      "summary": "",
+      "summary": "Context: The constitution of the Delimitation Commission under the Delimitation Act, 2026, has renewed concerns over gerrymandering, political manipulation of electoral boundaries and the need to safeguard equitable representation through an impartial and transparent delimitation process. About Guarding against Gerrymandering in India Factors Creating Scope for Gerrymandering…",
       "link": "https://www.insightsonindia.com/2026/12/31/upsc-current-affairs-31-december-2026/",
       "source": "INSIGHTS IAS",
       "category": "jobs_ca",
@@ -1825,7 +1812,7 @@
     {
       "id": "da8b25c4beff",
       "title": "കോൺഗ്രസ് ഏകോപന സമിതി: നടപടികളിലേക്ക് വേഗത്തിൽ കടന്ന് ഹൈക്കമാൻഡ്, ജനറൽ സെക്രട്ടറിമാരുടെ യോഗം ഉടൻ ചേരും",
-      "summary": "<p>കോൺഗ്രസ് ഏകോപന സമിതിയുടെ നടപടികളിലേക്ക് വേഗത്തിൽ കടന്ന് ഹൈക്കമാൻഡ്. കൺവീനർമാരായ ജനറൽ സെക്രട്ടറിമാരുടെ യോഗം ഉടൻ ചേരും. സമിതിയുടെ പ്രവർത്തന രീതി ഹൈക്കമാൻഡ് കൺവീനർമാരോട് വിശദീകരിക്കും</p>",
+      "summary": "കോൺഗ്രസ് ഏകോപന സമിതിയുടെ നടപടികളിലേക്ക് വേഗത്തിൽ കടന്ന് ഹൈക്കമാൻഡ്. കൺവീനർമാരായ ജനറൽ സെക്രട്ടറിമാരുടെ യോഗം ഉടൻ ചേരും. സമിതിയുടെ പ്രവർത്തന രീതി ഹൈക്കമാൻഡ് കൺവീനർമാരോട് വിശദീകരിക്കും",
       "link": "https://www.asianetnews.com/india-news/aicc-moves-forward-with-actions-on-coordination-committees-in-ruling-states-articleshow-4uwm52y",
       "source": "Asianet News (India - ML)",
       "category": "india",
@@ -1864,7 +1851,7 @@
     {
       "id": "bf3fa991a2f1",
       "title": "യോഗ്യരായ വനിതകളില്ലെങ്കിൽ ഒഴിവുകൾ പുരുഷന്മാർക്ക് നൽകാൻ മന്ത്രിസഭാ തീരുമാനം; ബീഹാറിലെ വനിതാ സംവരണ നിയമത്തിൽ ഭേദഗതി",
-      "summary": "<p>ബീഹാറിലെ സർക്കാർ നിയമനങ്ങളിലെ 35 ശതമാനം വനിതാ സംവരണവുമായി ബന്ധപ്പെട്ട നിയമത്തിൽ സംസ്ഥാന മന്ത്രിസഭ ഭേദഗതി വരുത്തി.</p>",
+      "summary": "ബീഹാറിലെ സർക്കാർ നിയമനങ്ങളിലെ 35 ശതമാനം വനിതാ സംവരണവുമായി ബന്ധപ്പെട്ട നിയമത്തിൽ സംസ്ഥാന മന്ത്രിസഭ ഭേദഗതി വരുത്തി.",
       "link": "https://www.asianetnews.com/india-news/bihar-changes-women-quota-rule-unfilled-posts-to-go-to-men-from-same-category-articleshow-0kdvd0g",
       "source": "Asianet News (India - ML)",
       "category": "india",
@@ -2151,7 +2138,7 @@
     {
       "id": "fff96d75cb85",
       "title": "പ്രതിഷേധങ്ങളുടെ ഫണ്ടിംഗ്; അന്വേഷണം നടത്താൻ കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം",
-      "summary": "<p>രാജ്യത്ത് നടന്ന പ്രതിഷേധങ്ങളുടെ ഫണ്ടിംഗിനെ കുറിച്ച് അന്വേഷണം നടത്താൻ കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം തയ്യാറെടുക്കുന്നു.മന്ത്രാലയത്തിന് കീഴിലുള്ള ബ്യുറോ ഓഫ് പൊലീസ് റിസർച്ച് ആൻഡ് ഡെവലപ്മെന്റ് ആണ് അന്വേഷണം നടത്തുക</p>",
+      "summary": "രാജ്യത്ത് നടന്ന പ്രതിഷേധങ്ങളുടെ ഫണ്ടിംഗിനെ കുറിച്ച് അന്വേഷണം നടത്താൻ കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം തയ്യാറെടുക്കുന്നു.മന്ത്രാലയത്തിന് കീഴിലുള്ള ബ്യുറോ ഓഫ് പൊലീസ് റിസർച്ച് ആൻഡ് ഡെവലപ്മെന്റ് ആണ് അന്വേഷണം നടത്തുക",
       "link": "https://www.asianetnews.com/india-news/union-home-ministry-to-conduct-an-investigation-on-the-funding-of-protests-articleshow-0c96kgf",
       "source": "Asianet News (India - ML)",
       "category": "india",
@@ -2417,10 +2404,10 @@
       "source_count": 1
     },
     {
-      "id": "d57cb2aa0d94",
+      "id": "cbd22845f023",
       "title": "61 നോട്ടിഫിക്കേഷനുകൾ കാത്തിരിക്കുന്നു; ഈ വർഷം ഇനി അയക്കാവുന്ന പിഎസ്സി വിജ്ഞാപനങ്ങൾ | Kerala PSC Year-End Recruitment 2026: 61 Active Vacancies Open; How to Apply",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWVITXFFUGI5S1NwSENsb0ItX1lrWlZvWkhwWUZraGFNR0JMSkIxSUd6MTRtVWtJTjljTlNFR2tmZ1QzSVBQMnRia3NqRjJOMmducTZYTXRVV0FKZWhsVTZGSzBKN2wzVmFHMWhhUUZQTVBOYWp6Nkp2M2lXODZXdDAyTTg0Mm16R2M3anY1MUNjZS1qeDFWWFZSeUpWclo5U2tYLXQzQ2VJN0kzRFZXYXQ5SDhRZThMSnJjS1NhZHJHTmZS0gHKAUFVX3lxTFA3UGE4T21pVWgzZ1BHVVN0UllJb3gxWVA2cTlPY25tNk5MMXNneGxoRHNXMXFkVUgzR2c0MVdSRXh6T2x2WnhTdW5VZ2w5NUcxU0pxMGFhYzhYRzFFY1lBVlcxVmJmcXdzT3plVHVsQnlpZ1Jfc2JBUUNGSnZpcTVHeUxONUVHOE1DNWIyQ3hJQnNBWXN6SW5UOVk1dmdXS0VlWGJtUi1vZTE4cmNWS2tlZmo0WnJlRUNSMVI2WnpwR3R1QU83bnRZOEE?oc=5",
+      "summary": "Kerala PSC Notification 2026: ഇന്ന് ഡിസംബർ 28. ഇന്നും കൂടി കണക്കിലെടുത്താൽ 2026 അവസാനിക്കാൻ ഇനി വെറും നാലു ദിവസം മാത്രമാണ് ബാക്കി. കേരള പബ്ലിക് സർവീസ് കമ്മീഷൻ (പിഎസ്സി) ഉദ്യോഗാർത്ഥികൾക്ക് ഈ വർഷം ഇനി എത്ര തസ്തികയിൽ കൂടി അപേക്ഷിക്കാനാകുമെന്ന് പരിശോധിക്കാം.",
+      "link": "https://www.malayalamtv9.com/education/kerala-psc-year-end-recruitment-2026-61-active-vacancies-open-how-to-apply-2260501.html",
       "source": "Malayalam TV9",
       "category": "jobs_ca",
       "lang": "ml",
@@ -2443,10 +2430,10 @@
       "source_count": 1
     },
     {
-      "id": "76e8cb255a66",
+      "id": "ce9877bae719",
       "title": "PSU Jobs Through GATE 2027, Eligibility, Age Limit & GATE Score",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtb0ZRNnhac1VSODVRWEcyU0oteVVnbjU3T2M4cW1PUUxJQjltQkhzUU1QMG45QkFnLVNmVnRKWGwtM3JrZHJZN0pWLUhoN2tGV0ZfVk1CYng4QkV3Nmd3ZUlLVURrNjh6ZFFz?oc=5",
+      "summary": "Check PSU Jobs Through GATE 2027 eligibility, age limit, required GATE score, recruiting PSUs, cutoff, salary and selection process.",
+      "link": "https://www.pw.live/gate/exams/psu-recruitment-through-gate",
       "source": "PW",
       "category": "jobs_ca",
       "lang": "en",
@@ -2469,10 +2456,10 @@
       "source_count": 1
     },
     {
-      "id": "07c3e272eb4d",
+      "id": "7d8379d3f214",
       "title": "NPCIL GATE Cut off Marks 2027 - Branch & Category-Wise Update",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tSEdORkpjSktCb1pmYlp6Y0o0OEg4R1VVdDBiNk5xZy1yUlVlLXgwZGRhem9GLXlrbXBQUzFWRWNDVDZyOTBqVXpLUHhTV0FwQkxZUzVYc1pZT1NfeGJ5dTFLbWE2blNIVGxDYlh6aw?oc=5",
+      "link": "https://engineering.careers360.com/articles/npcil-gate-cut-off",
       "source": "Careers360",
       "category": "jobs_ca",
       "lang": "en",
@@ -2508,6 +2495,19 @@
       "source_count": 1
     },
     {
+      "id": "bd9ccb9330c0",
+      "title": "Our Rights Organization Seeks Inquiry After Commuters Stranded Five Hours at Middle Strait Ferry",
+      "summary": "Sri Vijaya Puram, December 26: Our Rights Organization has written to the Chief Secretary of the Andaman and Nicobar Administration seeking immediate intervention over alleged mismanagement and inadequate vehicle ferry services between Middle Strait and Nilambur Jetty, Baratang, after hundreds of passengers were reportedly stranded for nearly five hours on December 24. In the…",
+      "link": "https://andamansheekha.com/168660/",
+      "source": "ANDAMAN SHEEKHA",
+      "category": "local",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-27T18:03:26+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
       "id": "d606126c62c2",
       "title": "Karnataka SSLC Result 2027: KSEAB 10th Result Date and Time at karresults.nic.in",
       "summary": "Karnataka SSLC Result 2027: The Karnataka School Examination and Assessment Board (KSEAB) is expected to release the Karnataka SSLC Result 2027 in April 2027. Students who will appear for the upcoming Secondary School Leaving Certificate (SSLC) examinations can check their results online through the official websites at karresults.nic.in and kseab.karnataka.gov.in . The…",
@@ -2530,6 +2530,19 @@
       "lang": "en",
       "trust_tier": "mainstream",
       "published_at": "2026-12-27T11:36:14+05:30",
+      "corroborated_by": [],
+      "source_count": 1
+    },
+    {
+      "id": "b2adba05933d",
+      "title": "41-tonne lithium-ion battery container stuck at Thamarassery Ghat for a week",
+      "summary": "The China-imported batteries, meant for a KSEB energy storage project, can store 5,016 units of electricity. Kalpetta: A container carrying lithium-ion batteries imported from China remains at the roadside on Thamarassery Ghat a week after a truck accident, despite an unsuccessful attempt to move it using three cranes. The batteries are meant for a Battery Energy Storage…",
+      "link": "https://english.mathrubhumi.com/news/kerala/thamarassery-ghat-lithium-ion-battery-container-stuck-svlepb9a",
+      "source": "Mathrubhumi English",
+      "category": "studies_eee",
+      "lang": "en",
+      "trust_tier": "mainstream",
+      "published_at": "2026-12-27T09:59:12+05:30",
       "corroborated_by": [],
       "source_count": 1
     },
@@ -2565,19 +2578,6 @@
         }
       ],
       "source_count": 2
-    },
-    {
-      "id": "ef3347b17375",
-      "title": "Proposed Kottayam-Ernakulam corridor set to be placed before Prime Minister for approval",
-      "summary": "",
-      "link": "https://english.hindusthansamachar.in/Encyc/2026/12/27/Kottayam-Ernakulam-corridor-PM.php",
-      "source": "Hindusthan Samachar English",
-      "category": "local",
-      "lang": "en",
-      "trust_tier": "mainstream",
-      "published_at": "2026-12-27T06:54:02+05:30",
-      "corroborated_by": [],
-      "source_count": 1
     },
     {
       "id": "e696e8a3ed6e",

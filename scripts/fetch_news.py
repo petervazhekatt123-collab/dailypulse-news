@@ -96,10 +96,11 @@ def normalize_malayalam_text(text: str) -> str:
 
 
 def clean_html_text(raw_html: str) -> str:
-    """Strip HTML tags, unescape entities, and normalize whitespace/Malayalam."""
+    """Strip single- or double-escaped HTML tags and normalize whitespace/Malayalam."""
     if not raw_html:
         return ""
-    soup = BeautifulSoup(raw_html, "html.parser")
+    unescaped = html.unescape(html.unescape(raw_html))
+    soup = BeautifulSoup(unescaped, "html.parser")
     for tag in soup(["script", "style", "noscript"]):
         tag.decompose()
     text = soup.get_text(" ", strip=True)

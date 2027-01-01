@@ -233,6 +233,12 @@ class TestFetchNews(unittest.TestCase):
             )
         )
 
+    def test_clean_html_strips_double_escaped_tags(self):
+        raw = "&lt;p&gt;കേരള വാർത്ത.&lt;/p&gt;"
+        cleaned = fetch_news.clean_html_text(raw)
+        self.assertEqual(cleaned, "കേരള വാർത്ത.")
+        self.assertNotIn("<p>", cleaned)
+
     @patch("fetch_news.requests.Session.get")
     def test_fetch_feed_graceful_failure(self, mock_get):
         mock_get.side_effect = RuntimeError("Network down")

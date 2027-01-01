@@ -267,8 +267,8 @@ function renderQuickNotes() {
         <span></span>
       </div>
     `;
-    li.querySelector("strong").textContent = article.title;
-    li.querySelector("span").textContent = snippet;
+    li.querySelector(".qn-body strong").textContent = article.title;
+    li.querySelector(".qn-body span").textContent = snippet;
     li.addEventListener("click", () => openModal(article));
     els.qnList.appendChild(li);
   });
